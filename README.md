@@ -1,6 +1,9 @@
 # Weave QIS — Quantum Instruction Set & QSL Toolchain
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/yuhang997613/weave-qis/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/weave-qis/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> Part of the **WeaveSummer** research portfolio — [all repositories](https://github.com/yuhang997613?tab=repositories).
+
 
 **QIS-1** is a variable-length instruction set for a hybrid quantum / wave-field
 accelerator; **QSL** (Quantum-wavefield Scripting Language) is its programming
@@ -122,7 +125,7 @@ pytest for the test suites. No package installation is needed or performed;
 the repository is used from its root directory.
 
 ```bash
-git clone https://github.com/weavesummer/weave-qis.git && cd weave-qis
+git clone https://github.com/yuhang997613/weave-qis.git && cd weave-qis
 
 # 1. Repository self-check: provenance hashes, Python syntax, README links.
 python verify.py
