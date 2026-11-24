@@ -1,12 +1,65 @@
+# CI for qis-isa.
+#
+# Policy: every command in this file has had its exit status observed to be 0 in a
+# clean checkout. Deliberately excluded, with reasons recorded in docs/REVIEW.md:
+#   qis_llvm_validate.py, qis_llvm_backend/validate_tablegen.py  -> exit 1 (no .td layer)
+#   python -m llvm_qis_backend.qis_llvm_emitter.demo             -> exit 1 (# comments)
+#   pytest                                                       -> tests/ and tests_joint/
+#                                                                  import unexported monorepo
+#                                                                  modules; pytest itself is
+#                                                                  broken in the dev environment
 name: ci
-on: [push, pull_request]
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
 jobs:
-  verify:
+  gate:
+    name: hash gate, validators, reference scripts
     runs-on: ubuntu-latest
+    env:
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Repository self-check
+
+      - name: Repository self-check (provenance hashes, compile, README links)
         run: python verify.py
+
+      - name: Static ISA validators
+        run: |
+          python qis_isel_validate.py
+          python qis_emit_validate.py
+          python qis_ra_validate.py
+          python qis_linker_validate.py
+
+      - name: Self-checking reference scripts
+        run: |
+          python qis_llvm_backend/isel_patterns.py
+          python qis_llvm_backend/qis_lto_validate.py
+          python qis_llvm_backend/test_qsl_to_qis2_e2e.py
+
+      - name: Import smoke tests
+        run: |
+          python -c "import qis_spec.qis_spec_build"
+          python -c "import gcc_qis_backend.qis_gcc_emitter, gcc_qis_backend.qis_gcc_emitter.peephole"
+          python -c "import llvm_qis_backend.qis_llvm_emitter, llvm_qis_backend.qis_llvm_emitter.instr_emitter, llvm_qis_backend.qis_llvm_emitter.pattern_match"
+
+  wop-llvm:
+    name: rust target sketch (cargo test)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: wop-llvm
+    steps:
+      - uses: actions/checkout@v4
+      - name: cargo test
+        run: cargo test --offline
