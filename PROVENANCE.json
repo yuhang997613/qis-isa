@@ -1,0 +1,899 @@
+{
+ "repo": "qis-isa",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-25T00:47:50+0800",
+ "file_count": 127,
+ "total_bytes": 1119535,
+ "files": [
+  {
+   "path": "perf_report.json",
+   "source_path": "perf_report.json",
+   "size": 14914,
+   "source_sha256": "3efe4b41656d59ccf926ea5047f1df813496549f03182c81a7d3da4d1ad3a386",
+   "sha256": "46581bad4fde379225827fd3923406dfaf11ab8709938e328e5dcefaa258036e"
+  },
+  {
+   "path": "qis_emit_validate.py",
+   "source_path": "qis_emit_validate.py",
+   "size": 14257,
+   "source_sha256": "75b5f2babfb4895117078cc5ed39c18045c555a16cd22b5ed584dc43bc89bb61",
+   "sha256": "75b5f2babfb4895117078cc5ed39c18045c555a16cd22b5ed584dc43bc89bb61"
+  },
+  {
+   "path": "qis_isel_validate.py",
+   "source_path": "qis_isel_validate.py",
+   "size": 9102,
+   "source_sha256": "535c58e5845dca48c8150d4d406e1c938846be2f9ea66c01859720bcbc8ef277",
+   "sha256": "535c58e5845dca48c8150d4d406e1c938846be2f9ea66c01859720bcbc8ef277"
+  },
+  {
+   "path": "qis_linker_validate.py",
+   "source_path": "qis_linker_validate.py",
+   "size": 12953,
+   "source_sha256": "647a2fee7cd7f1697109d0007d7ece436d099bf56cbf246767dd9bd404599e2d",
+   "sha256": "647a2fee7cd7f1697109d0007d7ece436d099bf56cbf246767dd9bd404599e2d"
+  },
+  {
+   "path": "qis_llvm_validate.py",
+   "source_path": "qis_llvm_validate.py",
+   "size": 10138,
+   "source_sha256": "e780bd73caee4ecad94e4d014d04ba2489e9a64a389bc235d4c4cd7c89302204",
+   "sha256": "e780bd73caee4ecad94e4d014d04ba2489e9a64a389bc235d4c4cd7c89302204"
+  },
+  {
+   "path": "qis_patches.py",
+   "source_path": "qis_patches.py",
+   "size": 12421,
+   "source_sha256": "f5464280a993667dbe7099d13ce7d2a010d63b3502359b8941dc38c53e3a6e80",
+   "sha256": "f5464280a993667dbe7099d13ce7d2a010d63b3502359b8941dc38c53e3a6e80"
+  },
+  {
+   "path": "qis_ra_validate.py",
+   "source_path": "qis_ra_validate.py",
+   "size": 11053,
+   "source_sha256": "122e04ebb3207fe88123bb00b255ad48447a545f9e891579dedc319c2f38781b",
+   "sha256": "122e04ebb3207fe88123bb00b255ad48447a545f9e891579dedc319c2f38781b"
+  },
+  {
+   "path": "verify_integration_report.json",
+   "source_path": "verify_integration_report.json",
+   "size": 7274,
+   "source_sha256": "ba850c83cfd2ef3961552618570d7dbdd28a3ee4e1e4ba3967e01e47b16b46de",
+   "sha256": "01cfff8bbeb7989b1b49fd8d7e64dd898c60d65d9f58ac2705cccaacd355493f"
+  },
+  {
+   "path": "gcc_qis_backend/README.md",
+   "source_path": "gcc_qis_backend/README.md",
+   "size": 2140,
+   "source_sha256": "77c6de661b3de84d70c535c0cfeecee15f35f0c373da208cc4527519e1bfba32",
+   "sha256": "77c6de661b3de84d70c535c0cfeecee15f35f0c373da208cc4527519e1bfba32"
+  },
+  {
+   "path": "gcc_qis_backend/gcc/config/riscv/qis-base.md",
+   "source_path": "gcc_qis_backend/gcc/config/riscv/qis-base.md",
+   "size": 11042,
+   "source_sha256": "36e601d1107ae83ea8c8c6ffadca0fd47d89d20605445fa029f21c9e84fc7702",
+   "sha256": "36e601d1107ae83ea8c8c6ffadca0fd47d89d20605445fa029f21c9e84fc7702"
+  },
+  {
+   "path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.c",
+   "source_path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.c",
+   "size": 6995,
+   "source_sha256": "0a009eef463919387a9afe058eec83ac4606ffb9f07ac8ac3902dd493b9fd46e",
+   "sha256": "0a009eef463919387a9afe058eec83ac4606ffb9f07ac8ac3902dd493b9fd46e"
+  },
+  {
+   "path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.h",
+   "source_path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.h",
+   "size": 2141,
+   "source_sha256": "0cc8b7928fc0d51e723a605db576dde1b3a7633728322bae85b289ae2d669b5e",
+   "sha256": "0cc8b7928fc0d51e723a605db576dde1b3a7633728322bae85b289ae2d669b5e"
+  },
+  {
+   "path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.md",
+   "source_path": "gcc_qis_backend/gcc/config/riscv/riscv-qiswave.md",
+   "size": 12178,
+   "source_sha256": "adf1f5188ade243ac5c6c747ada0fa0b8f696e6dba41c6b087f42f2316f5c08c",
+   "sha256": "adf1f5188ade243ac5c6c747ada0fa0b8f696e6dba41c6b087f42f2316f5c08c"
+  },
+  {
+   "path": "gcc_qis_backend/qis_gcc_emitter/demo.py",
+   "source_path": "gcc_qis_backend/qis_gcc_emitter/demo.py",
+   "size": 2982,
+   "source_sha256": "99615f24924abd85457fd605e089c751010d7dca322c256ff68441d757d22ac3",
+   "sha256": "99615f24924abd85457fd605e089c751010d7dca322c256ff68441d757d22ac3"
+  },
+  {
+   "path": "gcc_qis_backend/qis_gcc_emitter/peephole.py",
+   "source_path": "gcc_qis_backend/qis_gcc_emitter/peephole.py",
+   "size": 15670,
+   "source_sha256": "1d09a5f5e4f70109997ff229d1f64760a753bd648439e4682093efa9282d4d6c",
+   "sha256": "1d09a5f5e4f70109997ff229d1f64760a753bd648439e4682093efa9282d4d6c"
+  },
+  {
+   "path": "gcc_qis_backend/qis_gcc_emitter/__init__.py",
+   "source_path": "gcc_qis_backend/qis_gcc_emitter/__init__.py",
+   "size": 833,
+   "source_sha256": "7b89f17b4955449965779dfc4a9032186ef3b346c72facfb0bf23b36ae5ed7cb",
+   "sha256": "7b89f17b4955449965779dfc4a9032186ef3b346c72facfb0bf23b36ae5ed7cb"
+  },
+  {
+   "path": "gcc_qis_backend/tests/test_peephole.py",
+   "source_path": "gcc_qis_backend/tests/test_peephole.py",
+   "size": 6936,
+   "source_sha256": "0af2ed1eb8c4d347664054efb9098409006cebd9d8fb477bcc6446456185347e",
+   "sha256": "0af2ed1eb8c4d347664054efb9098409006cebd9d8fb477bcc6446456185347e"
+  },
+  {
+   "path": "llvm_qis_backend/README.md",
+   "source_path": "llvm_qis_backend/README.md",
+   "size": 2331,
+   "source_sha256": "cd7ee7aa41288d1cb349cb94652bb094631ded1cce9f4cf40ac00857c5d723ed",
+   "sha256": "cd7ee7aa41288d1cb349cb94652bb094631ded1cce9f4cf40ac00857c5d723ed"
+  },
+  {
+   "path": "llvm_qis_backend/clang/RISCVXqiswave.cpp",
+   "source_path": "llvm_qis_backend/clang/RISCVXqiswave.cpp",
+   "size": 985,
+   "source_sha256": "439c550d4c8fcfe8cecde64e0c95d57d073698bad03ad3418e88521af4e2e330",
+   "sha256": "439c550d4c8fcfe8cecde64e0c95d57d073698bad03ad3418e88521af4e2e330"
+  },
+  {
+   "path": "llvm_qis_backend/qis_llvm_emitter/demo.py",
+   "source_path": "llvm_qis_backend/qis_llvm_emitter/demo.py",
+   "size": 5517,
+   "source_sha256": "3448a4cfcce7dc935d05c4da990fce8c313418d4de6e40339703a06145be002b",
+   "sha256": "3448a4cfcce7dc935d05c4da990fce8c313418d4de6e40339703a06145be002b"
+  },
+  {
+   "path": "llvm_qis_backend/qis_llvm_emitter/instr_emitter.py",
+   "source_path": "llvm_qis_backend/qis_llvm_emitter/instr_emitter.py",
+   "size": 15621,
+   "source_sha256": "fe4176edd3b71c96fe9bb824d318643b962dfc8a038c3737c5eefb1f7d2ff79b",
+   "sha256": "fe4176edd3b71c96fe9bb824d318643b962dfc8a038c3737c5eefb1f7d2ff79b"
+  },
+  {
+   "path": "llvm_qis_backend/qis_llvm_emitter/pattern_match.py",
+   "source_path": "llvm_qis_backend/qis_llvm_emitter/pattern_match.py",
+   "size": 7345,
+   "source_sha256": "7426d58025030e73843a976073e25eadd9cac1b007b76f2211cb72b89343941c",
+   "sha256": "7426d58025030e73843a976073e25eadd9cac1b007b76f2211cb72b89343941c"
+  },
+  {
+   "path": "llvm_qis_backend/qis_llvm_emitter/__init__.py",
+   "source_path": "llvm_qis_backend/qis_llvm_emitter/__init__.py",
+   "size": 1097,
+   "source_sha256": "15cc74ece0e70561fa9ec2d165487bb37afd61041efa0a7e2e08fd7e291fcaf4",
+   "sha256": "15cc74ece0e70561fa9ec2d165487bb37afd61041efa0a7e2e08fd7e291fcaf4"
+  },
+  {
+   "path": "llvm_qis_backend/RISCV/RISCVSubtargetXqiswave.cpp",
+   "source_path": "llvm_qis_backend/RISCV/RISCVSubtargetXqiswave.cpp",
+   "size": 1755,
+   "source_sha256": "244d673cb5c52b31deadde1a3a317caa1ee39512fede9a1327ad8a5af3952edf",
+   "sha256": "244d673cb5c52b31deadde1a3a317caa1ee39512fede9a1327ad8a5af3952edf"
+  },
+  {
+   "path": "llvm_qis_backend/RISCV/RISCVSubtargetXqiswave.h",
+   "source_path": "llvm_qis_backend/RISCV/RISCVSubtargetXqiswave.h",
+   "size": 1180,
+   "source_sha256": "85e6d4f539c2b85425112438fce6be41d97b4547284ccad05cc28aa75b15151a",
+   "sha256": "85e6d4f539c2b85425112438fce6be41d97b4547284ccad05cc28aa75b15151a"
+  },
+  {
+   "path": "llvm_qis_backend/tests/test_emit.py",
+   "source_path": "llvm_qis_backend/tests/test_emit.py",
+   "size": 10892,
+   "source_sha256": "fa1ecc575aaad94b7af0033103a482c6a166dd6389d07d4bfc4258624b995875",
+   "sha256": "fa1ecc575aaad94b7af0033103a482c6a166dd6389d07d4bfc4258624b995875"
+  },
+  {
+   "path": "qis_llvm_backend/emit_test.s",
+   "source_path": "qis_llvm_backend/emit_test.s",
+   "size": 12897,
+   "source_sha256": "a5a9db07dae39a896d6edc87e92d0b3957d6a545af14763f814096f7600a85c4",
+   "sha256": "a5a9db07dae39a896d6edc87e92d0b3957d6a545af14763f814096f7600a85c4"
+  },
+  {
+   "path": "qis_llvm_backend/isel_patterns.py",
+   "source_path": "qis_llvm_backend/isel_patterns.py",
+   "size": 19698,
+   "source_sha256": "3fed6a913611073b6993f480cee33ff90def25d306671dc7c3eed3f2c2879d3f",
+   "sha256": "3fed6a913611073b6993f480cee33ff90def25d306671dc7c3eed3f2c2879d3f"
+  },
+  {
+   "path": "qis_llvm_backend/jit_api.c",
+   "source_path": "qis_llvm_backend/jit_api.c",
+   "size": 2144,
+   "source_sha256": "9cded100f0709adef87d29373028921e56fd06fc29ef53073b20cf92a3fdfe24",
+   "sha256": "9cded100f0709adef87d29373028921e56fd06fc29ef53073b20cf92a3fdfe24"
+  },
+  {
+   "path": "qis_llvm_backend/jit_test.c",
+   "source_path": "qis_llvm_backend/jit_test.c",
+   "size": 4199,
+   "source_sha256": "ccb3dc885a7e58502b29d3f3f3f5a937b6c477c88842f467b9e7daaa5d416fcf",
+   "sha256": "ccb3dc885a7e58502b29d3f3f3f5a937b6c477c88842f467b9e7daaa5d416fcf"
+  },
+  {
+   "path": "qis_llvm_backend/legal_test.c",
+   "source_path": "qis_llvm_backend/legal_test.c",
+   "size": 8101,
+   "source_sha256": "0947d167e111596ef4d9004ee14d0c45c190f708fbcfb5678f6c7e129f948c6f",
+   "sha256": "0947d167e111596ef4d9004ee14d0c45c190f708fbcfb5678f6c7e129f948c6f"
+  },
+  {
+   "path": "qis_llvm_backend/loader.c",
+   "source_path": "qis_llvm_backend/loader.c",
+   "size": 9752,
+   "source_sha256": "25221d23fddcd84c9ae7edd9229135e11ee791d1aaff74761706c8c78ab8279e",
+   "sha256": "25221d23fddcd84c9ae7edd9229135e11ee791d1aaff74761706c8c78ab8279e"
+  },
+  {
+   "path": "qis_llvm_backend/lto_test.s",
+   "source_path": "qis_llvm_backend/lto_test.s",
+   "size": 1839,
+   "source_sha256": "1c69dd48096a89e79e3d6b628038860c0f0a92a5582349f718ffd3d3eb846f59",
+   "sha256": "1c69dd48096a89e79e3d6b628038860c0f0a92a5582349f718ffd3d3eb846f59"
+  },
+  {
+   "path": "qis_llvm_backend/pop_isa_map.py",
+   "source_path": "qis_llvm_backend/pop_isa_map.py",
+   "size": 20048,
+   "source_sha256": "d3e2d9d4134567f04968b35fc65dd33df5f3e1815b08419b904f0425bb55bdaa",
+   "sha256": "d3e2d9d4134567f04968b35fc65dd33df5f3e1815b08419b904f0425bb55bdaa"
+  },
+  {
+   "path": "qis_llvm_backend/QISWave.h",
+   "source_path": "qis_llvm_backend/QISWave.h",
+   "size": 2348,
+   "source_sha256": "4a234f7062fda0ff3e22ac1d6be3f1a47860bb23e7c4a454c4c3b7399ab1a69b",
+   "sha256": "4a234f7062fda0ff3e22ac1d6be3f1a47860bb23e7c4a454c4c3b7399ab1a69b"
+  },
+  {
+   "path": "qis_llvm_backend/qiswave.ld",
+   "source_path": "qis_llvm_backend/qiswave.ld",
+   "size": 3171,
+   "source_sha256": "eb2ac31c296de70771e3eed7cf7b3eb9af0f08055d019f45cfcb76a5f08b19bb",
+   "sha256": "eb2ac31c296de70771e3eed7cf7b3eb9af0f08055d019f45cfcb76a5f08b19bb"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveAsmPrinter.cpp",
+   "source_path": "qis_llvm_backend/QISWaveAsmPrinter.cpp",
+   "size": 5824,
+   "source_sha256": "992d36d9f03d6506d7c191ee0188da8b936baeada2710de485cf3ff3fbff0554",
+   "sha256": "992d36d9f03d6506d7c191ee0188da8b936baeada2710de485cf3ff3fbff0554"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveAsmPrinter.h",
+   "source_path": "qis_llvm_backend/QISWaveAsmPrinter.h",
+   "size": 2117,
+   "source_sha256": "154e39a77469e50bb01cd4e633f0407c313d0f15a92aa501fb3fea8777396825",
+   "sha256": "154e39a77469e50bb01cd4e633f0407c313d0f15a92aa501fb3fea8777396825"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveDisassembler.cpp",
+   "source_path": "qis_llvm_backend/QISWaveDisassembler.cpp",
+   "size": 15945,
+   "source_sha256": "4f8817a519f563a212bb26f63a2ffd41be7422cd37a4ab5d9d6bd78ddf44dd31",
+   "sha256": "4f8817a519f563a212bb26f63a2ffd41be7422cd37a4ab5d9d6bd78ddf44dd31"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveDisassembler.h",
+   "source_path": "qis_llvm_backend/QISWaveDisassembler.h",
+   "size": 2107,
+   "source_sha256": "6407a5e0d312e72197c1b7ee61c33a4855dfed88c45afcbd13c71824c48b471f",
+   "sha256": "6407a5e0d312e72197c1b7ee61c33a4855dfed88c45afcbd13c71824c48b471f"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFObjectReader.cpp",
+   "source_path": "qis_llvm_backend/QISWaveELFObjectReader.cpp",
+   "size": 9788,
+   "source_sha256": "025962a15120d8802fba76d78872c0fa0e90d005fab3e60d7f837f00f2c15b61",
+   "sha256": "025962a15120d8802fba76d78872c0fa0e90d005fab3e60d7f837f00f2c15b61"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFObjectReader.h",
+   "source_path": "qis_llvm_backend/QISWaveELFObjectReader.h",
+   "size": 3149,
+   "source_sha256": "ff33b928a634b7fe479f899e092631d33af0fd2d9d65e4125cbd021f647fae28",
+   "sha256": "ff33b928a634b7fe479f899e092631d33af0fd2d9d65e4125cbd021f647fae28"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFObjectWriter.cpp",
+   "source_path": "qis_llvm_backend/QISWaveELFObjectWriter.cpp",
+   "size": 5008,
+   "source_sha256": "02c5ad6c15df6bd5636c5827f936a977df69e34a8daa718aa63b4dbb72774352",
+   "sha256": "02c5ad6c15df6bd5636c5827f936a977df69e34a8daa718aa63b4dbb72774352"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFObjectWriter.h",
+   "source_path": "qis_llvm_backend/QISWaveELFObjectWriter.h",
+   "size": 1567,
+   "source_sha256": "2fd0c7d16cc7e2959e5c88d6269ceb8311cb5584009edcd5406be619efe0e1ba",
+   "sha256": "2fd0c7d16cc7e2959e5c88d6269ceb8311cb5584009edcd5406be619efe0e1ba"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFSymbolParser.cpp",
+   "source_path": "qis_llvm_backend/QISWaveELFSymbolParser.cpp",
+   "size": 11882,
+   "source_sha256": "f7cd36c650d5a14a2d37d2afe8e7438346f3988032568d6564b78a1885acbe85",
+   "sha256": "f7cd36c650d5a14a2d37d2afe8e7438346f3988032568d6564b78a1885acbe85"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveELFSymbolParser.h",
+   "source_path": "qis_llvm_backend/QISWaveELFSymbolParser.h",
+   "size": 4742,
+   "source_sha256": "b44185a95e3145e5b4127a736b8268f43a801e096eefc863476bad2f33d4e414",
+   "sha256": "b44185a95e3145e5b4127a736b8268f43a801e096eefc863476bad2f33d4e414"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveEncoding.h",
+   "source_path": "qis_llvm_backend/QISWaveEncoding.h",
+   "size": 12109,
+   "source_sha256": "cee163ddb314371c277d59a7144a4f26180f51378fd95aa4f7901d209ec3130d",
+   "sha256": "cee163ddb314371c277d59a7144a4f26180f51378fd95aa4f7901d209ec3130d"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveFrameLowering.cpp",
+   "source_path": "qis_llvm_backend/QISWaveFrameLowering.cpp",
+   "size": 2107,
+   "source_sha256": "c47682207d2658d41d5e2605705dcffdaa1fadc020177520ac41227a7e19e862",
+   "sha256": "c47682207d2658d41d5e2605705dcffdaa1fadc020177520ac41227a7e19e862"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveFrameLowering.h",
+   "source_path": "qis_llvm_backend/QISWaveFrameLowering.h",
+   "size": 1627,
+   "source_sha256": "763fc9caa401789d1d4daa6f782bbf3b268e22d1aee3ad8404f803fcfb40b1aa",
+   "sha256": "763fc9caa401789d1d4daa6f782bbf3b268e22d1aee3ad8404f803fcfb40b1aa"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveGCSections.cpp",
+   "source_path": "qis_llvm_backend/QISWaveGCSections.cpp",
+   "size": 16141,
+   "source_sha256": "a7fbac8f85bd86711f3fdf60d2340f7aab629d416b3ef21b95e55abbaeed7a59",
+   "sha256": "a7fbac8f85bd86711f3fdf60d2340f7aab629d416b3ef21b95e55abbaeed7a59"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveGCSections.h",
+   "source_path": "qis_llvm_backend/QISWaveGCSections.h",
+   "size": 4323,
+   "source_sha256": "ce0052b6eb7cd1f16c120fa4d40a2c1fe9bc609a7a802e0dd69c978edc9f1b40",
+   "sha256": "ce0052b6eb7cd1f16c120fa4d40a2c1fe9bc609a7a802e0dd69c978edc9f1b40"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveInstrInfo.cpp",
+   "source_path": "qis_llvm_backend/QISWaveInstrInfo.cpp",
+   "size": 8318,
+   "source_sha256": "4fe1fc05dcf445f97da4888b3fe63bb29462ea278204bce366580455246164fd",
+   "sha256": "4fe1fc05dcf445f97da4888b3fe63bb29462ea278204bce366580455246164fd"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveInstrInfo.h",
+   "source_path": "qis_llvm_backend/QISWaveInstrInfo.h",
+   "size": 2884,
+   "source_sha256": "da77d0c23630bf45afd289fbbe8e6e8a3570b9ab920cda3911a74553c55e12f3",
+   "sha256": "da77d0c23630bf45afd289fbbe8e6e8a3570b9ab920cda3911a74553c55e12f3"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveISelDAGToDAG.cpp",
+   "source_path": "qis_llvm_backend/QISWaveISelDAGToDAG.cpp",
+   "size": 17360,
+   "source_sha256": "a1d44016b4f08de154150db879752de14f84d50d2eba89e434997eaf5c34bcdd",
+   "sha256": "a1d44016b4f08de154150db879752de14f84d50d2eba89e434997eaf5c34bcdd"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveISelLowering.cpp",
+   "source_path": "qis_llvm_backend/QISWaveISelLowering.cpp",
+   "size": 26207,
+   "source_sha256": "cb246672fe7b3da6968f66d7be91fc7562caf2cafc0fb0bedafb4d22ebdaef28",
+   "sha256": "cb246672fe7b3da6968f66d7be91fc7562caf2cafc0fb0bedafb4d22ebdaef28"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveISelLowering.h",
+   "source_path": "qis_llvm_backend/QISWaveISelLowering.h",
+   "size": 7233,
+   "source_sha256": "dd0138ad50a838aa3ae9b65fe0e8dbb7ed4a79385e7e2ace450c3afcf9a49d05",
+   "sha256": "dd0138ad50a838aa3ae9b65fe0e8dbb7ed4a79385e7e2ace450c3afcf9a49d05"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveJIT.cpp",
+   "source_path": "qis_llvm_backend/QISWaveJIT.cpp",
+   "size": 18099,
+   "source_sha256": "13e833f704e3802e74cb0c1680fe05c95238ea9c36d54a137a443bcb6d58b204",
+   "sha256": "13e833f704e3802e74cb0c1680fe05c95238ea9c36d54a137a443bcb6d58b204"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveJIT.h",
+   "source_path": "qis_llvm_backend/QISWaveJIT.h",
+   "size": 6082,
+   "source_sha256": "fb8b51b603a4b6ef407719df1e4f000d63d6aec6e686662de5a604a07d1c9476",
+   "sha256": "fb8b51b603a4b6ef407719df1e4f000d63d6aec6e686662de5a604a07d1c9476"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveJITExec.cpp",
+   "source_path": "qis_llvm_backend/QISWaveJITExec.cpp",
+   "size": 17154,
+   "source_sha256": "2954288478c879772cf241e6de824d3861c6cbb68f5a38c37508fbcda782ad6f",
+   "sha256": "2954288478c879772cf241e6de824d3861c6cbb68f5a38c37508fbcda782ad6f"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveJITExec.h",
+   "source_path": "qis_llvm_backend/QISWaveJITExec.h",
+   "size": 4623,
+   "source_sha256": "fde42f8ec039b649f0b1382a419bc5c0132ef64b98b6040e0365f2c739358536",
+   "sha256": "fde42f8ec039b649f0b1382a419bc5c0132ef64b98b6040e0365f2c739358536"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLinker.cpp",
+   "source_path": "qis_llvm_backend/QISWaveLinker.cpp",
+   "size": 12586,
+   "source_sha256": "1af24571d3bacd8299ddaf0229874e687d9486e18c879f001244c853b8ab97ee",
+   "sha256": "1af24571d3bacd8299ddaf0229874e687d9486e18c879f001244c853b8ab97ee"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLinker.h",
+   "source_path": "qis_llvm_backend/QISWaveLinker.h",
+   "size": 3751,
+   "source_sha256": "a0f3b3e9ed9b55dfbf1cac894632be8be08335a540ef9f1c2c8c2046f42f7b09",
+   "sha256": "a0f3b3e9ed9b55dfbf1cac894632be8be08335a540ef9f1c2c8c2046f42f7b09"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLTO.cpp",
+   "source_path": "qis_llvm_backend/QISWaveLTO.cpp",
+   "size": 11492,
+   "source_sha256": "70f747c20a8407a48f6cdcf1bbb1ee6d5a0f2c269d60fbb1463b8dd257253d9b",
+   "sha256": "70f747c20a8407a48f6cdcf1bbb1ee6d5a0f2c269d60fbb1463b8dd257253d9b"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLTO.h",
+   "source_path": "qis_llvm_backend/QISWaveLTO.h",
+   "size": 4230,
+   "source_sha256": "65f31a8f95a9168f778acdeb291323161c1000b062bab147caf191a0600b5035",
+   "sha256": "65f31a8f95a9168f778acdeb291323161c1000b062bab147caf191a0600b5035"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLTOReal.cpp",
+   "source_path": "qis_llvm_backend/QISWaveLTOReal.cpp",
+   "size": 11821,
+   "source_sha256": "b9e837955c69df588548e4344ba4ce5267182e2a026ac1e0e35d7e95886177ef",
+   "sha256": "b9e837955c69df588548e4344ba4ce5267182e2a026ac1e0e35d7e95886177ef"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveLTOReal.h",
+   "source_path": "qis_llvm_backend/QISWaveLTOReal.h",
+   "size": 3924,
+   "source_sha256": "6d44bfb90801756073b6fea6e5743c44bbf3be9f1dd79761ca70a1dd1929b73c",
+   "sha256": "6d44bfb90801756073b6fea6e5743c44bbf3be9f1dd79761ca70a1dd1929b73c"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveMachineFunctionInfo.h",
+   "source_path": "qis_llvm_backend/QISWaveMachineFunctionInfo.h",
+   "size": 1384,
+   "source_sha256": "0db0f06bf5ad619c4c49d59147f01bd9a8a23c99ab9455d893e50ae468e16c90",
+   "sha256": "0db0f06bf5ad619c4c49d59147f01bd9a8a23c99ab9455d893e50ae468e16c90"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveMCCodeEmitter.cpp",
+   "source_path": "qis_llvm_backend/QISWaveMCCodeEmitter.cpp",
+   "size": 13618,
+   "source_sha256": "60840f39e2aa754019296ac588b6b8110607c70d35087829943f856ae3883b19",
+   "sha256": "60840f39e2aa754019296ac588b6b8110607c70d35087829943f856ae3883b19"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveMCCodeEmitter.h",
+   "source_path": "qis_llvm_backend/QISWaveMCCodeEmitter.h",
+   "size": 2674,
+   "source_sha256": "223f3057ef247cd6acb06da8f2eb1eb9ed94ab67d06bc67c5623faf85e23c009",
+   "sha256": "223f3057ef247cd6acb06da8f2eb1eb9ed94ab67d06bc67c5623faf85e23c009"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveMCInstLower.cpp",
+   "source_path": "qis_llvm_backend/QISWaveMCInstLower.cpp",
+   "size": 11314,
+   "source_sha256": "551d1934d353025f0cd41823e021fb8b599241e624890bc4279c56f78abab6cb",
+   "sha256": "551d1934d353025f0cd41823e021fb8b599241e624890bc4279c56f78abab6cb"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveMCInstLower.h",
+   "source_path": "qis_llvm_backend/QISWaveMCInstLower.h",
+   "size": 2674,
+   "source_sha256": "b832390bff3df75476f77197580c99a2615af63ed22789438f0a3da1b08ec6bd",
+   "sha256": "b832390bff3df75476f77197580c99a2615af63ed22789438f0a3da1b08ec6bd"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveRegisterAllocator.cpp",
+   "source_path": "qis_llvm_backend/QISWaveRegisterAllocator.cpp",
+   "size": 21039,
+   "source_sha256": "1a49d7a109bf01d5af70431645ca1b62c58bd768977eed3f4f5f71dce99fb852",
+   "sha256": "1a49d7a109bf01d5af70431645ca1b62c58bd768977eed3f4f5f71dce99fb852"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveRegisterAllocator.h",
+   "source_path": "qis_llvm_backend/QISWaveRegisterAllocator.h",
+   "size": 7838,
+   "source_sha256": "fec3af3accc6d59ede8857ff51f71bfc8cc4b23a2689ddac9768c390b8e8c879",
+   "sha256": "fec3af3accc6d59ede8857ff51f71bfc8cc4b23a2689ddac9768c390b8e8c879"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveRegisterInfo.cpp",
+   "source_path": "qis_llvm_backend/QISWaveRegisterInfo.cpp",
+   "size": 2436,
+   "source_sha256": "43ddbc40f78685f68dd1822c073f83c7a7b7c8af54f1e048a8735254e1793dbe",
+   "sha256": "43ddbc40f78685f68dd1822c073f83c7a7b7c8af54f1e048a8735254e1793dbe"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveRegisterInfo.h",
+   "source_path": "qis_llvm_backend/QISWaveRegisterInfo.h",
+   "size": 3664,
+   "source_sha256": "250ed7c6e9580a613ab5fdd4830385538cd4565a6598004bb9c8c7175965d534",
+   "sha256": "250ed7c6e9580a613ab5fdd4830385538cd4565a6598004bb9c8c7175965d534"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveSubtarget.cpp",
+   "source_path": "qis_llvm_backend/QISWaveSubtarget.cpp",
+   "size": 2998,
+   "source_sha256": "e8e16e6621436be657eb4af80a6df49d5340a2755cac509239fccb84c64e818e",
+   "sha256": "e8e16e6621436be657eb4af80a6df49d5340a2755cac509239fccb84c64e818e"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveSubtarget.h",
+   "source_path": "qis_llvm_backend/QISWaveSubtarget.h",
+   "size": 3710,
+   "source_sha256": "ede70a55697254897c76df5db8c45b429aa77cd23dfdd998dd9749cbe223d6f2",
+   "sha256": "ede70a55697254897c76df5db8c45b429aa77cd23dfdd998dd9749cbe223d6f2"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveTargetMachine.cpp",
+   "source_path": "qis_llvm_backend/QISWaveTargetMachine.cpp",
+   "size": 5307,
+   "source_sha256": "2d50d49edd2988f03ae2d12091bc0a2e4d2f0707b60f2e55a4b920866841a248",
+   "sha256": "2d50d49edd2988f03ae2d12091bc0a2e4d2f0707b60f2e55a4b920866841a248"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveTargetMachine.h",
+   "source_path": "qis_llvm_backend/QISWaveTargetMachine.h",
+   "size": 1217,
+   "source_sha256": "3883e89b6e8d666b5e258458fb1434a89d21861c5cef3f644819e02ab19a4ffd",
+   "sha256": "3883e89b6e8d666b5e258458fb1434a89d21861c5cef3f644819e02ab19a4ffd"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveThinLTO.cpp",
+   "source_path": "qis_llvm_backend/QISWaveThinLTO.cpp",
+   "size": 5274,
+   "source_sha256": "417c105b46925963f6519cbfca93e5bd4eba4772b37a61c6a870ff7d4af6c345",
+   "sha256": "417c105b46925963f6519cbfca93e5bd4eba4772b37a61c6a870ff7d4af6c345"
+  },
+  {
+   "path": "qis_llvm_backend/QISWaveThinLTO.h",
+   "source_path": "qis_llvm_backend/QISWaveThinLTO.h",
+   "size": 2529,
+   "source_sha256": "4340aed3bc129ed792ae17c79ad643e4b86ae11ad79f0b201e5a7490e3e8a9f6",
+   "sha256": "4340aed3bc129ed792ae17c79ad643e4b86ae11ad79f0b201e5a7490e3e8a9f6"
+  },
+  {
+   "path": "qis_llvm_backend/QISWAVE_EMIT_DESIGN.md",
+   "source_path": "qis_llvm_backend/QISWAVE_EMIT_DESIGN.md",
+   "size": 7036,
+   "source_sha256": "972181d7dfb8475ef797416f90408718c72118238de2592a68b493fa64d23f4f",
+   "sha256": "972181d7dfb8475ef797416f90408718c72118238de2592a68b493fa64d23f4f"
+  },
+  {
+   "path": "qis_llvm_backend/QISWAVE_LINKER_DESIGN.md",
+   "source_path": "qis_llvm_backend/QISWAVE_LINKER_DESIGN.md",
+   "size": 6086,
+   "source_sha256": "c42a0fa31c06b10b17a2746e0b240be810e74ad3cf0c31f65da4d3c7a0f575fc",
+   "sha256": "c42a0fa31c06b10b17a2746e0b240be810e74ad3cf0c31f65da4d3c7a0f575fc"
+  },
+  {
+   "path": "qis_llvm_backend/QISWAVE_LTO_DESIGN.md",
+   "source_path": "qis_llvm_backend/QISWAVE_LTO_DESIGN.md",
+   "size": 9685,
+   "source_sha256": "f73bd0e181189b6e63b602b3dd7a47e5b31687830f3ff74f40823dc7863d4cca",
+   "sha256": "f73bd0e181189b6e63b602b3dd7a47e5b31687830f3ff74f40823dc7863d4cca"
+  },
+  {
+   "path": "qis_llvm_backend/QISWAVE_REGALLOC_DESIGN.md",
+   "source_path": "qis_llvm_backend/QISWAVE_REGALLOC_DESIGN.md",
+   "size": 4521,
+   "source_sha256": "756c3a1683069bd1de33fae9e29852977d49a7b37772126d9a80cf16a21bb868",
+   "sha256": "756c3a1683069bd1de33fae9e29852977d49a7b37772126d9a80cf16a21bb868"
+  },
+  {
+   "path": "qis_llvm_backend/QIS_LLVM_LEGEND_PLAN.md",
+   "source_path": "qis_llvm_backend/QIS_LLVM_LEGEND_PLAN.md",
+   "size": 15521,
+   "source_sha256": "7b0fc2a5c4189c41443cc22ae137496e2d1bf20cb8ef971f05aa0ca7aa816be3",
+   "sha256": "7b0fc2a5c4189c41443cc22ae137496e2d1bf20cb8ef971f05aa0ca7aa816be3"
+  },
+  {
+   "path": "qis_llvm_backend/qis_lto_validate.py",
+   "source_path": "qis_llvm_backend/qis_lto_validate.py",
+   "size": 16665,
+   "source_sha256": "84bcef6ae1f8ffe2c64f487bc4a18deb9333a87b5ddb8bd659811b695fc2f8e8",
+   "sha256": "84bcef6ae1f8ffe2c64f487bc4a18deb9333a87b5ddb8bd659811b695fc2f8e8"
+  },
+  {
+   "path": "qis_llvm_backend/ra_test.c",
+   "source_path": "qis_llvm_backend/ra_test.c",
+   "size": 11205,
+   "source_sha256": "25b1b2fe9b964478c41fa98864d3fa0e22ddf37aff2bc745fbbeeec8661de535",
+   "sha256": "25b1b2fe9b964478c41fa98864d3fa0e22ddf37aff2bc745fbbeeec8661de535"
+  },
+  {
+   "path": "qis_llvm_backend/runtime_stub.c",
+   "source_path": "qis_llvm_backend/runtime_stub.c",
+   "size": 5977,
+   "source_sha256": "5b222f1bda517e5116d52b0c6d694a010346cf317aa79ec9d2d3f5f08aa1954b",
+   "sha256": "5b222f1bda517e5116d52b0c6d694a010346cf317aa79ec9d2d3f5f08aa1954b"
+  },
+  {
+   "path": "qis_llvm_backend/test_qsl_to_qis2_e2e.py",
+   "source_path": "qis_llvm_backend/test_qsl_to_qis2_e2e.py",
+   "size": 35104,
+   "source_sha256": "23ec26f91b6c6ae42e76766d11914959f3dfe24582ad17b4aeac6cce48821c1d",
+   "sha256": "23ec26f91b6c6ae42e76766d11914959f3dfe24582ad17b4aeac6cce48821c1d"
+  },
+  {
+   "path": "qis_llvm_backend/validate_tablegen.py",
+   "source_path": "qis_llvm_backend/validate_tablegen.py",
+   "size": 22804,
+   "source_sha256": "8a3ad7dff14d3c4a37ff8c2d6652a7c8deffd1136f890493e19c7d273670b80d",
+   "sha256": "8a3ad7dff14d3c4a37ff8c2d6652a7c8deffd1136f890493e19c7d273670b80d"
+  },
+  {
+   "path": "qis_pytorch_backend/qis_ops.py",
+   "source_path": "qis_pytorch_backend/qis_ops.py",
+   "size": 13979,
+   "source_sha256": "35bf9cae4629da39457aa0e2517ad9e7138f9b68e395fb98a969cf089599b814",
+   "sha256": "35bf9cae4629da39457aa0e2517ad9e7138f9b68e395fb98a969cf089599b814"
+  },
+  {
+   "path": "qis_pytorch_backend/qis_resnet_mnist.py",
+   "source_path": "qis_pytorch_backend/qis_resnet_mnist.py",
+   "size": 14251,
+   "source_sha256": "b2065c54635ff03a1d4e36a29754500f2e4a4c4f88e65362a3c196c80c8401e2",
+   "sha256": "b2065c54635ff03a1d4e36a29754500f2e4a4c4f88e65362a3c196c80c8401e2"
+  },
+  {
+   "path": "qis_spec/QIS-1_v1.0_spec.html",
+   "source_path": "qis_spec/QIS-1_v1.0_spec.html",
+   "size": 37537,
+   "source_sha256": "2a2ecb84d8189bbf942651207553136e93fca6ce80248ecebaa4a2182552bc8e",
+   "sha256": "f1275c8d69ab1b5ae53fedc3d4ea49ef3e77da75bdb7e7401043f99dea92fc49"
+  },
+  {
+   "path": "qis_spec/QIS-1_v1.0_spec.md",
+   "source_path": "qis_spec/QIS-1_v1.0_spec.md",
+   "size": 14550,
+   "source_sha256": "2e406d47b32b6ad29659d022417c6edb6c1c5c3b0669c97c0459b3a25cfce026",
+   "sha256": "2e406d47b32b6ad29659d022417c6edb6c1c5c3b0669c97c0459b3a25cfce026"
+  },
+  {
+   "path": "qis_spec/qis_spec.css",
+   "source_path": "qis_spec/qis_spec.css",
+   "size": 2796,
+   "source_sha256": "841bb4dc885660e26b28254f0ecb30da9a9e05dd2924aed68055e800c3fbd8a8",
+   "sha256": "841bb4dc885660e26b28254f0ecb30da9a9e05dd2924aed68055e800c3fbd8a8"
+  },
+  {
+   "path": "qis_spec/qis_spec_build.py",
+   "source_path": "qis_spec/qis_spec_build.py",
+   "size": 11701,
+   "source_sha256": "bce9e9220b01e8fe0ad2d2ce9c17ecd0bdb50cceff1027d5aace6981a2bf553f",
+   "sha256": "bce9e9220b01e8fe0ad2d2ce9c17ecd0bdb50cceff1027d5aace6981a2bf553f"
+  },
+  {
+   "path": "qis_spec/README.md",
+   "source_path": "qis_spec/README.md",
+   "size": 3171,
+   "source_sha256": "3117e4101168fc29a258f091a8d1c48d2bad40f9b79dbe3f9363e36696bf75bb",
+   "sha256": "3117e4101168fc29a258f091a8d1c48d2bad40f9b79dbe3f9363e36696bf75bb"
+  },
+  {
+   "path": "tests/conftest.py",
+   "source_path": "tests/conftest.py",
+   "size": 5874,
+   "source_sha256": "902820577c9bee0674b902e5ea7f69e65ed63edfb3feaf60801e08a14b83419d",
+   "sha256": "902820577c9bee0674b902e5ea7f69e65ed63edfb3feaf60801e08a14b83419d"
+  },
+  {
+   "path": "tests/test_isa_encoder_crosscheck.py",
+   "source_path": "tests/test_isa_encoder_crosscheck.py",
+   "size": 31709,
+   "source_sha256": "f413664ca42e78fa840c0afd5994629a04ad05de0cb74181997a8cc622ccd2cd",
+   "sha256": "f413664ca42e78fa840c0afd5994629a04ad05de0cb74181997a8cc622ccd2cd"
+  },
+  {
+   "path": "tests/test_pcu_v3_cross_verify.py",
+   "source_path": "tests/test_pcu_v3_cross_verify.py",
+   "size": 12040,
+   "source_sha256": "0d3353cb586bdaea3244df00e54a47f6ee63d3f9caa8bbef2e9088f553968084",
+   "sha256": "f654bfef6290602e188e6c70cd006417c6505c60c4ec18b80ea4548b37b959f4"
+  },
+  {
+   "path": "tests/test_qis_debugger.py",
+   "source_path": "tests/test_qis_debugger.py",
+   "size": 15563,
+   "source_sha256": "1e1c689df63b21d9f3ee499a68abfe2c5a8d774925bd6f16e014ccb943e217a3",
+   "sha256": "1e1c689df63b21d9f3ee499a68abfe2c5a8d774925bd6f16e014ccb943e217a3"
+  },
+  {
+   "path": "tests/test_qis_wave_unit.py",
+   "source_path": "tests/test_qis_wave_unit.py",
+   "size": 9919,
+   "source_sha256": "26de558bb99ca5793307beda84f00472ff4be1041a9665898e7c15bca93bd67c",
+   "sha256": "0e5a2110a7e01dbf66bf66630261cdc07516a221905ba3bf2d5bf6cf9fcfa552"
+  },
+  {
+   "path": "tests/test_qsl_compiler.py",
+   "source_path": "tests/test_qsl_compiler.py",
+   "size": 14683,
+   "source_sha256": "fea2c72763e0f19c3618ac69a69139e73d58f863f91881839a07196db8087c60",
+   "sha256": "fea2c72763e0f19c3618ac69a69139e73d58f863f91881839a07196db8087c60"
+  },
+  {
+   "path": "tests/test_qsl_qrn_default_rate.py",
+   "source_path": "tests/test_qsl_qrn_default_rate.py",
+   "size": 6764,
+   "source_sha256": "7b0fc4486582afa310ec224e9bdd103f68c5d69b72ba341f249300333082ab86",
+   "sha256": "7b0fc4486582afa310ec224e9bdd103f68c5d69b72ba341f249300333082ab86"
+  },
+  {
+   "path": "tests_joint/conftest.py",
+   "source_path": "tests_joint/conftest.py",
+   "size": 1058,
+   "source_sha256": "6e1e03160fc951eba5f29a7fc3f375fbb6204dc0ae34e289cabb8088f3883f42",
+   "sha256": "6e1e03160fc951eba5f29a7fc3f375fbb6204dc0ae34e289cabb8088f3883f42"
+  },
+  {
+   "path": "tests_joint/test_new_modules_e2e.py",
+   "source_path": "tests_joint/test_new_modules_e2e.py",
+   "size": 24487,
+   "source_sha256": "c869b86888828806c95a652634f8bf96ac704461b81c92cc9d4e2f7dd2f0f88f",
+   "sha256": "c869b86888828806c95a652634f8bf96ac704461b81c92cc9d4e2f7dd2f0f88f"
+  },
+  {
+   "path": "tests_joint/test_p2_reversible_meta.py",
+   "source_path": "tests_joint/test_p2_reversible_meta.py",
+   "size": 12539,
+   "source_sha256": "66ef251be2a4214f92cef45837ca0e0b0b91d98119d98f85b57c7dca2b3d7303",
+   "sha256": "66ef251be2a4214f92cef45837ca0e0b0b91d98119d98f85b57c7dca2b3d7303"
+  },
+  {
+   "path": "tests_joint/test_p3_chrono_thermo.py",
+   "source_path": "tests_joint/test_p3_chrono_thermo.py",
+   "size": 9573,
+   "source_sha256": "c4d7663cad0813e180bcb483695868ca6a61e9fbbb855b4447604cd60269ab8f",
+   "sha256": "c4d7663cad0813e180bcb483695868ca6a61e9fbbb855b4447604cd60269ab8f"
+  },
+  {
+   "path": "tests_joint/test_p4_integrations.py",
+   "source_path": "tests_joint/test_p4_integrations.py",
+   "size": 16559,
+   "source_sha256": "7e05db727acd20507a8da17924d628c2663e7032884fc6f5d0abfadcc45aab6f",
+   "sha256": "7e05db727acd20507a8da17924d628c2663e7032884fc6f5d0abfadcc45aab6f"
+  },
+  {
+   "path": "tests_joint/test_paradigm_e2e.py",
+   "source_path": "tests_joint/test_paradigm_e2e.py",
+   "size": 19423,
+   "source_sha256": "a4bf87f4a889925c89b16cb5de09286d85ab70d361e67f3fef1a47743237c696",
+   "sha256": "a4bf87f4a889925c89b16cb5de09286d85ab70d361e67f3fef1a47743237c696"
+  },
+  {
+   "path": "tests_joint/__init__.py",
+   "source_path": "tests_joint/__init__.py",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "tests_qis_spec/test_qis_spec_build.py",
+   "source_path": "tests_qis_spec/test_qis_spec_build.py",
+   "size": 6059,
+   "source_sha256": "05ba888827b6b21fdb1678d1e780e49938420bd11a937de50ef22ba80c53edec",
+   "sha256": "05ba888827b6b21fdb1678d1e780e49938420bd11a937de50ef22ba80c53edec"
+  },
+  {
+   "path": "wop-llvm/Cargo.toml",
+   "source_path": "wop-llvm/Cargo.toml",
+   "size": 156,
+   "source_sha256": "58788111ec5b4a1dea8e15749924ab3167cb0be346387b4e69efa5d2fefd27b9",
+   "sha256": "58788111ec5b4a1dea8e15749924ab3167cb0be346387b4e69efa5d2fefd27b9"
+  },
+  {
+   "path": "wop-llvm/src/asm_printer.rs",
+   "source_path": "wop-llvm/src/asm_printer.rs",
+   "size": 1799,
+   "source_sha256": "2f45a15e480a511b9855ebe9bf6c138a85cb455ddc4564b0b91f763d152b734a",
+   "sha256": "2f45a15e480a511b9855ebe9bf6c138a85cb455ddc4564b0b91f763d152b734a"
+  },
+  {
+   "path": "wop-llvm/src/code_emitter.rs",
+   "source_path": "wop-llvm/src/code_emitter.rs",
+   "size": 2134,
+   "source_sha256": "9b6a44cce73b54f82dd6d3648f12aa273f98b04f35b398dd5a088f85a2a358da",
+   "sha256": "9b6a44cce73b54f82dd6d3648f12aa273f98b04f35b398dd5a088f85a2a358da"
+  },
+  {
+   "path": "wop-llvm/src/inst_sel.rs",
+   "source_path": "wop-llvm/src/inst_sel.rs",
+   "size": 12935,
+   "source_sha256": "cf894be592a5d6eda84d8cb708f2d2c3e2ba84f2c6c2d8344976f506f805f197",
+   "sha256": "cf894be592a5d6eda84d8cb708f2d2c3e2ba84f2c6c2d8344976f506f805f197"
+  },
+  {
+   "path": "wop-llvm/src/isel_patterns.rs",
+   "source_path": "wop-llvm/src/isel_patterns.rs",
+   "size": 4134,
+   "source_sha256": "585ea53e393308c4b689c39e208901b0de86f206d92c339490405dd2a9aa61f1",
+   "sha256": "585ea53e393308c4b689c39e208901b0de86f206d92c339490405dd2a9aa61f1"
+  },
+  {
+   "path": "wop-llvm/src/lib.rs",
+   "source_path": "wop-llvm/src/lib.rs",
+   "size": 8766,
+   "source_sha256": "968db207d25a7771b509a5270f4512bbefef89189e387a036b727e88ce42a583",
+   "sha256": "968db207d25a7771b509a5270f4512bbefef89189e387a036b727e88ce42a583"
+  },
+  {
+   "path": "wop-llvm/src/llir.rs",
+   "source_path": "wop-llvm/src/llir.rs",
+   "size": 9322,
+   "source_sha256": "abcb3d78f6fa4cd3f72d4c2e30775488c0281a0692f83e9fa2d179c84fb00d67",
+   "sha256": "abcb3d78f6fa4cd3f72d4c2e30775488c0281a0692f83e9fa2d179c84fb00d67"
+  },
+  {
+   "path": "wop-llvm/src/main.rs",
+   "source_path": "wop-llvm/src/main.rs",
+   "size": 4830,
+   "source_sha256": "0a1e6394fae399e31641766650048e54e646d4d131cebb161fa9aab7a434f9e7",
+   "sha256": "0a1e6394fae399e31641766650048e54e646d4d131cebb161fa9aab7a434f9e7"
+  },
+  {
+   "path": "wop-llvm/src/pass_manager.rs",
+   "source_path": "wop-llvm/src/pass_manager.rs",
+   "size": 7264,
+   "source_sha256": "8dc874529914bce95af980a311bbc25fa7a2fd5ad30270ef9023d9e569bab9bb",
+   "sha256": "8dc874529914bce95af980a311bbc25fa7a2fd5ad30270ef9023d9e569bab9bb"
+  },
+  {
+   "path": "wop-llvm/src/registers.rs",
+   "source_path": "wop-llvm/src/registers.rs",
+   "size": 4920,
+   "source_sha256": "f7179597f7148f0b2baa36be3db5aa1ee9ae2933890d0e24252be9c8791cf00c",
+   "sha256": "f7179597f7148f0b2baa36be3db5aa1ee9ae2933890d0e24252be9c8791cf00c"
+  },
+  {
+   "path": "wop-llvm/src/reg_alloc.rs",
+   "source_path": "wop-llvm/src/reg_alloc.rs",
+   "size": 5661,
+   "source_sha256": "a355649773ca638ccf36df256da5db24d460f3ed69678890976f7ef8e591484f",
+   "sha256": "a355649773ca638ccf36df256da5db24d460f3ed69678890976f7ef8e591484f"
+  },
+  {
+   "path": "wop-llvm/src/scheduler.rs",
+   "source_path": "wop-llvm/src/scheduler.rs",
+   "size": 5813,
+   "source_sha256": "30d64bc4d086b5ea9d28366e427fb1be570979f276ce06754e1b2bb724d325a4",
+   "sha256": "30d64bc4d086b5ea9d28366e427fb1be570979f276ce06754e1b2bb724d325a4"
+  },
+  {
+   "path": "wop-llvm/src/target.rs",
+   "source_path": "wop-llvm/src/target.rs",
+   "size": 3666,
+   "source_sha256": "a028741962694b11e57ea8ee8561e74dfd92f06521f5bbb209892202924f4f3c",
+   "sha256": "a028741962694b11e57ea8ee8561e74dfd92f06521f5bbb209892202924f4f3c"
+  },
+  {
+   "path": "wop-llvm/src/verify.rs",
+   "source_path": "wop-llvm/src/verify.rs",
+   "size": 3471,
+   "source_sha256": "28f9ee4c31ee43c53ef9f3aa52f861425fcf8a025479ddf9a2a802c7503fef08",
+   "sha256": "28f9ee4c31ee43c53ef9f3aa52f861425fcf8a025479ddf9a2a802c7503fef08"
+  }
+ ]
+}

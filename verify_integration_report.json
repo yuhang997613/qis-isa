@@ -1,0 +1,242 @@
+{
+  "started_at": "2026-07-04T02:13:38.778374",
+  "url": "http://127.0.0.1:8765/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "reduced_motion": "no-preference",
+  "apps": {
+    "terminal": {
+      "ok": true,
+      "id": "w109",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "files": {
+      "ok": true,
+      "id": "w111",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "processes": {
+      "ok": true,
+      "id": "w113",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "monitor": {
+      "ok": true,
+      "id": "w115",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "qsl": {
+      "ok": true,
+      "id": "w117",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "bridge": {
+      "ok": true,
+      "id": "w119",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "wave": {
+      "ok": true,
+      "id": "w121",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "settings": {
+      "ok": true,
+      "id": "w123",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "about": {
+      "ok": true,
+      "id": "w125",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "ai": {
+      "ok": true,
+      "id": "w127",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "cpbl": {
+      "ok": true,
+      "id": "w129",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "td": {
+      "ok": true,
+      "id": "w131",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    },
+    "qcomm": {
+      "ok": true,
+      "id": "w133",
+      "width": 720,
+      "height": 460,
+      "visible": true
+    }
+  },
+  "quantum_apis": {
+    "GET /api/qc/status": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'container': {'container_id': 'quantum_app_1', 'n_microservices': 0, 'n_entanglements': 0, 'entanglement_entropy': 0.0, 'quantum_state_norm': 1.0, 'n_snapshots': 0, 'image': 'quantum:late"
+    },
+    "GET /api/qc/container/info": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'info': {'container_id': 'quantum_app_1', 'n_microservices': 0, 'n_entanglements': 0, 'entanglement_entropy': 0.0, 'quantum_state_norm': 1.0, 'n_snapshots': 0}, 'entanglement': [], 'snaps"
+    },
+    "GET /api/qc/protocol/status": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'stats': {'packets_sent': 0, 'packets_received': 0, 'errors': 0, 'retransmissions': 0, 'layer_status': {'L1_physical': 'READY', 'L2_datalink': 'READY', 'L3_network': 'READY', 'L4_transpor"
+    },
+    "GET /api/qc/sql/stats": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'stats': {'db_name': 'papercrane_quantum_db', 'n_tables': 4, 'tables': {'embeddings': {'n_rows': 0, 'n_qubits': 3}, 'agent_memory': {'n_rows': 0, 'n_qubits': 3}, 'training_log': {'n_rows'"
+    },
+    "GET /api/qc/tx/stats": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'stats': {'total_transmissions': 0, 'total_bytes': 0, 'errors_corrected': 0, 'protocol_switches': 0, 'active_channels': 0, 'n_channels': 8, 'config': 'adaptive', 'history_size': 0}, 'chan"
+    },
+    "GET /api/qc/vc/log": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'log': [], 'branches': ['main'], 'current': 'main', 'stats': {'repo_name': 'papercrane_checkpoints', 'n_commits': 0, 'n_branches': 1, 'current_branch': 'main', 'n_remote_commits': 0, 'che"
+    },
+    "POST /api/qc/container/create": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'stats': {'container_id': 'quantum_app_1', 'n_microservices': 2, 'n_entanglements': 0, 'entanglement_entropy': 0.0, 'quantum_state_norm': 0.9999999999999999, 'n_snapshots': 0, 'image': 'q"
+    },
+    "POST /api/qc/protocol/send": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'result': {'tx_result': {'success': True, 'session_id': 'e20d2eac', 'attempts': 1, 'packet_id': '658d240e'}, 'received': {'source': 'crane-01', 'type': 'inference', 'payload': {'text': 'h"
+    }
+  },
+  "render_apis": {
+    "GET /api/render/status": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'status': {'running': True, 'frame_count': 0, 'width': 320, 'height': 180}, 'stats': {'running': True, 'frame_count': 0, 'width': 320, 'height': 180}}"
+    },
+    "GET /api/render/frame": {
+      "status": 200,
+      "ok": true,
+      "re_shape": [
+        45,
+        80
+      ],
+      "im_shape": [
+        45,
+        80
+      ],
+      "energy": 6331.94189453125
+    },
+    "GET /api/render/bloch?qubit=0": {
+      "status": 200,
+      "ok": true,
+      "bloch": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "qubit": 0
+    }
+  },
+  "qsl_bridge_apis": {
+    "POST /api/qsl/compile": {
+      "status": 400,
+      "ok": false,
+      "body": "{\"ok\":false,\"error\":\"QSLCompiler.compile_and_run() missing 2 required positional arguments: 'src_path' and 'executor'\"}"
+    },
+    "GET /api/bridge/history": {
+      "status": 200,
+      "ok": true,
+      "history_len": 50,
+      "cross_call_count": 0,
+      "broadcast_count": 252
+    },
+    "POST /api/bridge/broadcast": {
+      "status": 200,
+      "ok": true,
+      "body": "{'ok': True, 'broadcast_count': 252}"
+    }
+  },
+  "progress_bar": {
+    "ok": true,
+    "exists": true,
+    "visible": true,
+    "has_qsl": true,
+    "has_crane": true,
+    "text": "QSL: 5 例 · HXTSCNOT 门 · LIR/MIR/CFG ✓·Crane: 128 鹤 · 6 组件 · 0 次调用·QComm: 容器 2 · SQL 4 表 · 传输 0 次 · 协议 1/1·渲染: 1 帧 · 运行中"
+  },
+  "qcomm_app": {
+    "ok": true,
+    "tabs": 5,
+    "expected_tabs": 5,
+    "text": "⚛量子通信#w135─◻×初始化…容器化协议栈QuantumSQL并发传输版本控制容器操作⚡ 创建容器📸 快照↺ 恢复快照snapshot_id容器信息(等待加载)纠缠网络(等待加载)快照列表(等待",
+    "has_window": true
+  },
+  "wave_backend": {
+    "ok": true,
+    "hasBtn": true,
+    "text": "🌌 后端渲染",
+    "has_window": true
+  },
+  "screenshots": {
+    "v9_dark_desktop.png": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\screenshots\\v9_dark_desktop.png",
+    "v9_qcomm_app.png": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\screenshots\\v9_qcomm_app.png",
+    "v9_wave_backend.png": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\screenshots\\v9_wave_backend.png",
+    "v9_three_apps.png": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\screenshots\\v9_three_apps.png"
+  },
+  "page_errors_count": 0,
+  "console_errors_count": 0,
+  "initial_body_class": "season-summer theme-dark accent-zhi",
+  "page_errors": [],
+  "console_errors": [],
+  "request_failed": [],
+  "finished_at": "2026-07-04T02:14:07.153878",
+  "bugs_count": 0,
+  "warnings_count": 0,
+  "summary_counts": {
+    "apps_ok": 13,
+    "apps_total": 13,
+    "quantum_apis_ok": 8,
+    "quantum_apis_total": 8,
+    "render_apis_ok": 3,
+    "render_apis_total": 3,
+    "qsl_bridge_apis_ok": 2,
+    "qsl_bridge_apis_total": 3,
+    "progress_bar_ok": true,
+    "qcomm_tabs_ok": true,
+    "wave_backend_ok": true
+  }
+}
