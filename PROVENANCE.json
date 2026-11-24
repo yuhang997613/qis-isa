@@ -11,7 +11,7 @@
    "source_path": "benchmark_results.json",
    "size": 37931,
    "source_sha256": "5807fbf48cea07f5276dcbd33f931f968290546507426f13453a279b15f8ca6e",
-   "sha256": "5807fbf48cea07f5276dcbd33f931f968290546507426f13453a279b15f8ca6e"
+   "sha256": "b1202dcdd03f8607d9abbb2b87b20240402cd7830c954c600a5d4e929659fb7d"
   },
   {
    "path": "build_rv32i_surface.py",
@@ -25,7 +25,7 @@
    "source_path": "cmd_eval_result.json",
    "size": 890,
    "source_sha256": "b8e83f530f85b423ead9e0da496bbb2171b64cdec9113046427b7a458a390585",
-   "sha256": "b8e83f530f85b423ead9e0da496bbb2171b64cdec9113046427b7a458a390585"
+   "sha256": "70bb8f4ee1add0dfd453d0b72ef06c608be28db424d4d26d18f48ba2e8014bdd"
   },
   {
    "path": "coverage_all.qis2",
@@ -172,35 +172,35 @@
    "source_path": "full_results.json",
    "size": 30148,
    "source_sha256": "645ac5dc94f032cf01f38dbf09952dcd28956a9ea2c19a8cf3609b8a19d63c79",
-   "sha256": "645ac5dc94f032cf01f38dbf09952dcd28956a9ea2c19a8cf3609b8a19d63c79"
+   "sha256": "3176a7f3d4de98ff8bed3d938f6a100493d369e8bd7488830460a23e5e6786a5"
   },
   {
    "path": "hyper_eval_E4_result.json",
    "source_path": "hyper_eval_E4_result.json",
    "size": 2857,
    "source_sha256": "cfaec067ffa08556a38c4c0b7f43ba906873d36ad038fab8d93e0570f8bd9137",
-   "sha256": "cfaec067ffa08556a38c4c0b7f43ba906873d36ad038fab8d93e0570f8bd9137"
+   "sha256": "5f0f39d5b70ed0a596162ec6a958b42b535277cddd8e88c328a350d4caf18fa6"
   },
   {
    "path": "hyper_eval_result.json",
    "source_path": "hyper_eval_result.json",
    "size": 3610,
    "source_sha256": "e9a6031ff15a278a8be0a15afea01c3c0e8f362121e9784e85c90189606e46fd",
-   "sha256": "e9a6031ff15a278a8be0a15afea01c3c0e8f362121e9784e85c90189606e46fd"
+   "sha256": "d2fa6a8a906714c9610f8346a8b3cbbd6b4d6471f7e86135cbd5cec58c09e3db"
   },
   {
    "path": "hyper_eval_V2_result.json",
    "source_path": "hyper_eval_V2_result.json",
    "size": 2862,
    "source_sha256": "13b41be563b3f3edec777066702366b4d4f93108359b7a8d551c6ae7f3d24702",
-   "sha256": "13b41be563b3f3edec777066702366b4d4f93108359b7a8d551c6ae7f3d24702"
+   "sha256": "6c22bb927ac787ef5e603ad775dea17a464fe31673bb239ba2a14d555addb4f4"
   },
   {
    "path": "hyper_program_cover.json",
    "source_path": "hyper_program_cover.json",
    "size": 409,
    "source_sha256": "dcf8391fc12cdd51d0ffd4fc5ecc0902d0f3e4a580aeb4daabe525da257be253",
-   "sha256": "dcf8391fc12cdd51d0ffd4fc5ecc0902d0f3e4a580aeb4daabe525da257be253"
+   "sha256": "ea3194d5db7b73fdcd37990c85e94ad250e64c306dcfb4069f5f5ce923494a08"
   },
   {
    "path": "lm_frontend_result_20260906.json",
@@ -214,28 +214,28 @@
    "source_path": "lm_qis_e2e_semantic_result.json",
    "size": 13142,
    "source_sha256": "dec5c99e243408d1d8d30e2f40b8ec03df2fee967a1b0021a72442cb82f8b744",
-   "sha256": "dec5c99e243408d1d8d30e2f40b8ec03df2fee967a1b0021a72442cb82f8b744"
+   "sha256": "457af262cc8f76b051b7441a5c53afd7eabfe5a0aa761113ba4345db2299fb3c"
   },
   {
    "path": "lm_qis_f1_result.json",
    "source_path": "lm_qis_f1_result.json",
    "size": 324,
    "source_sha256": "5b7d952d3de8d4c7327c2d101073e93b970bff796296f10564361f3f43c872d5",
-   "sha256": "5b7d952d3de8d4c7327c2d101073e93b970bff796296f10564361f3f43c872d5"
+   "sha256": "416c1812e9a0103610bb8c2e4e37fa6c182625e9e95a4a5ad3ef35c743a8c3ab"
   },
   {
    "path": "loto_domain_route_demo.json",
    "source_path": "loto_domain_route_demo.json",
    "size": 908,
    "source_sha256": "85d27345360a3c0673902c3c145d288600ca73083a86951ae4be6027e09d3bd8",
-   "sha256": "85d27345360a3c0673902c3c145d288600ca73083a86951ae4be6027e09d3bd8"
+   "sha256": "d384b9fa11001551d1e37f957a2b0030d844e7cf8aac758c055a0c09684682ee"
   },
   {
    "path": "loto_eval_result.json",
    "source_path": "loto_eval_result.json",
    "size": 17282,
    "source_sha256": "5bcbe18efacd884df6ede96752600d86c9165ebff668f64c19704bba194f8acc",
-   "sha256": "5bcbe18efacd884df6ede96752600d86c9165ebff668f64c19704bba194f8acc"
+   "sha256": "650542f45c412c769408a1d92f7e38d0bd7f8baceeac10ea5fad30e4e009eb8a"
   },
   {
    "path": "math.qs",
@@ -249,7 +249,7 @@
    "source_path": "neural_cross_stack_result.json",
    "size": 4878,
    "source_sha256": "e3230fc732b9834c3b8066aad1432d7df6f7208e0fa42895d6c0a33d9d4d6c0d",
-   "sha256": "e3230fc732b9834c3b8066aad1432d7df6f7208e0fa42895d6c0a33d9d4d6c0d"
+   "sha256": "1c78b6ffc2940b47f1c26d040f1432b8099996799b4ec98ebfa69817ba5d7b3a"
   },
   {
    "path": "os_kernel_b.qis2",
@@ -270,7 +270,7 @@
    "source_path": "perf_report.json",
    "size": 15544,
    "source_sha256": "3efe4b41656d59ccf926ea5047f1df813496549f03182c81a7d3da4d1ad3a386",
-   "sha256": "3efe4b41656d59ccf926ea5047f1df813496549f03182c81a7d3da4d1ad3a386"
+   "sha256": "46581bad4fde379225827fd3923406dfaf11ab8709938e328e5dcefaa258036e"
   },
   {
    "path": "qis2mem.py",
@@ -375,7 +375,7 @@
    "source_path": "qsl_compiler.py",
    "size": 10904,
    "source_sha256": "d6f381d1baceda285c1fdf3679617072b7a874c8533d818e3d564a001e3c3124",
-   "sha256": "d6f381d1baceda285c1fdf3679617072b7a874c8533d818e3d564a001e3c3124"
+   "sha256": "0068bc0152472a0ad28e0236c947de89df5e794a222db177ab9a9d7f80ed9393"
   },
   {
    "path": "qsl_compiler_prod.py",
@@ -396,7 +396,7 @@
    "source_path": "qsl_compiler_v3.py",
    "size": 178215,
    "source_sha256": "ccd872713f79e18c64c8eba12ce34c7696b1e69df6310ac21e350fc633b73b76",
-   "sha256": "ccd872713f79e18c64c8eba12ce34c7696b1e69df6310ac21e350fc633b73b76"
+   "sha256": "03f690c5bfdfd207791c71728cc4db7c085facc9dbf1b9469419ca6f52621e18"
   },
   {
    "path": "qsl_optimizer.py",
@@ -417,7 +417,7 @@
    "source_path": "regression_report.json",
    "size": 3822,
    "source_sha256": "5b6dac101461b7e037bc9de35bbb07cb17c1c08d38ac3764fd4689f0fcc43994",
-   "sha256": "5b6dac101461b7e037bc9de35bbb07cb17c1c08d38ac3764fd4689f0fcc43994"
+   "sha256": "4edc0375891d83456001ca61afd23c53ae685ac77a32e75532025a741e3e327a"
   },
   {
    "path": "run_e2e_v3.py",
@@ -606,7 +606,7 @@
    "source_path": "verify_integration_report.json",
    "size": 7515,
    "source_sha256": "ba850c83cfd2ef3961552618570d7dbdd28a3ee4e1e4ba3967e01e47b16b46de",
-   "sha256": "ba850c83cfd2ef3961552618570d7dbdd28a3ee4e1e4ba3967e01e47b16b46de"
+   "sha256": "01cfff8bbeb7989b1b49fd8d7e64dd898c60d65d9f58ac2705cccaacd355493f"
   },
   {
    "path": "vertex_VSMain.qis2",
@@ -690,7 +690,7 @@
    "source_path": "weave_llm.qs",
    "size": 601,
    "source_sha256": "caf7e7d4bdc10f55099a1791f73a45092d7e11dcd94e45981b5027b932c91fdb",
-   "sha256": "caf7e7d4bdc10f55099a1791f73a45092d7e11dcd94e45981b5027b932c91fdb"
+   "sha256": "a19387ebc929e15f5a82714274749342aafc413c94c5da68b74601b2efdfe528"
   },
   {
    "path": "x.qis2",
@@ -837,168 +837,168 @@
    "source_path": "atomic_printer_chain/outputs/apqi_eda.json",
    "size": 2556,
    "source_sha256": "51cc3dd95344d3292b46306d32dfb60a3a6d396a88f49c1d5106b9fe57341748",
-   "sha256": "51cc3dd95344d3292b46306d32dfb60a3a6d396a88f49c1d5106b9fe57341748"
+   "sha256": "66a130ef42cd088dea1b13065a9860cde8eee430e92f45b4e64ac0823ab96f09"
   },
   {
    "path": "atomic_printer_chain/outputs/apqi_eda_report.md",
    "source_path": "atomic_printer_chain/outputs/apqi_eda_report.md",
    "size": 2834,
    "source_sha256": "4b41aee019bf1a1713326c576b809ee10375bb0cdc23c1eafd3f97e87409432c",
-   "sha256": "4b41aee019bf1a1713326c576b809ee10375bb0cdc23c1eafd3f97e87409432c"
+   "sha256": "46c357ec9ea5dd8640ef14478275373498a75693372b3a06f930d67e2db0cebd"
   },
   {
    "path": "atomic_printer_chain/outputs/apqi_spec.json",
    "source_path": "atomic_printer_chain/outputs/apqi_spec.json",
    "size": 2861,
    "source_sha256": "d708d3a684e5c64d94fcd46e0ad25cf30f6e6de30ebd96cd85f393cf7e93af6e",
-   "sha256": "d708d3a684e5c64d94fcd46e0ad25cf30f6e6de30ebd96cd85f393cf7e93af6e"
+   "sha256": "9687d93ce890b16138ea00f1431d5c8def0dc1f08ee593e2336dc234ec2c3030"
   },
   {
    "path": "atomic_printer_chain/outputs/apqi_spec_report.md",
    "source_path": "atomic_printer_chain/outputs/apqi_spec_report.md",
    "size": 3318,
    "source_sha256": "2feb6a365eccc0204f4060d8b5efa90e4465aa430ba246ffbaa2d4389376a90f",
-   "sha256": "2feb6a365eccc0204f4060d8b5efa90e4465aa430ba246ffbaa2d4389376a90f"
+   "sha256": "b296dcb533c7febb9da825dba60be2d323d3412b9e5901ccf9291a682dac344c"
   },
   {
    "path": "atomic_printer_chain/outputs/bom_detail.json",
    "source_path": "atomic_printer_chain/outputs/bom_detail.json",
    "size": 23657,
    "source_sha256": "19b8af37c4a46731c80be6de1b910ea819e84c0f114c9a7fef2d9379ec713d0a",
-   "sha256": "19b8af37c4a46731c80be6de1b910ea819e84c0f114c9a7fef2d9379ec713d0a"
+   "sha256": "fa2ab669d839a27e3006f58cb69bea74bfdcd50368275ba5a5aaa99c4e7d6b33"
   },
   {
    "path": "atomic_printer_chain/outputs/bom_detail.md",
    "source_path": "atomic_printer_chain/outputs/bom_detail.md",
    "size": 11967,
    "source_sha256": "9aefa6680250238490245fd0a1c8796da9e38955e1412c9bfc7b324b08471b71",
-   "sha256": "9aefa6680250238490245fd0a1c8796da9e38955e1412c9bfc7b324b08471b71"
+   "sha256": "e840ea7e8d6e84c64e4d07d8a3116184a664de7d474a437eddebe6c50fb22f36"
   },
   {
    "path": "atomic_printer_chain/outputs/chain_model_report.md",
    "source_path": "atomic_printer_chain/outputs/chain_model_report.md",
    "size": 3761,
    "source_sha256": "e9d4663643e12599de72335982b75bdfb8ad23117923b8b3bb682c5d3fb0ce7e",
-   "sha256": "e9d4663643e12599de72335982b75bdfb8ad23117923b8b3bb682c5d3fb0ce7e"
+   "sha256": "77d845efb9963a837ec2ba77f50eb71a1b57085f9afc4a168d6fab1b6ce357eb"
   },
   {
    "path": "atomic_printer_chain/outputs/chain_recipe.json",
    "source_path": "atomic_printer_chain/outputs/chain_recipe.json",
    "size": 12645,
    "source_sha256": "4473547229e270d898fe3e404e1219dedcaed3916fd4a4dd383b15f88f08b3da",
-   "sha256": "4473547229e270d898fe3e404e1219dedcaed3916fd4a4dd383b15f88f08b3da"
+   "sha256": "f4f8a43a9b3a577b8787f98176cccc9993ffd3472c6645c925174024b608e17a"
   },
   {
    "path": "atomic_printer_chain/outputs/eda_flow.json",
    "source_path": "atomic_printer_chain/outputs/eda_flow.json",
    "size": 4614,
    "source_sha256": "a96be5ff442614aa8a8020dab2ccb41bc98247f0d8f6375fd83c5ec0a3882da6",
-   "sha256": "a96be5ff442614aa8a8020dab2ccb41bc98247f0d8f6375fd83c5ec0a3882da6"
+   "sha256": "44065ddae0e7b9b94fd12bee4e4198a59d6816355730942fdef49f9263f65db8"
   },
   {
    "path": "atomic_printer_chain/outputs/eda_flow_report.md",
    "source_path": "atomic_printer_chain/outputs/eda_flow_report.md",
    "size": 2303,
    "source_sha256": "f76a4869552cbd686b0ac33a0b52c17d4db5683a540d9f5fdc3b46b94a0d0f25",
-   "sha256": "f76a4869552cbd686b0ac33a0b52c17d4db5683a540d9f5fdc3b46b94a0d0f25"
+   "sha256": "c4125a1108a48a6b4a1997b2f869abf47e658e37d419c5d7cfd095cb037c2c7b"
   },
   {
    "path": "atomic_printer_chain/outputs/printer_build.json",
    "source_path": "atomic_printer_chain/outputs/printer_build.json",
    "size": 7625,
    "source_sha256": "ed20d9ca36ce254178b7b62c90cfa2eef0f1c204c9b0c9640486a2fc13163ba7",
-   "sha256": "ed20d9ca36ce254178b7b62c90cfa2eef0f1c204c9b0c9640486a2fc13163ba7"
+   "sha256": "f11c18b36f80656f97922bc273822502e3b7414abdc7990baa6c5ee65d83d20b"
   },
   {
    "path": "atomic_printer_chain/outputs/printer_build_report.md",
    "source_path": "atomic_printer_chain/outputs/printer_build_report.md",
    "size": 4544,
    "source_sha256": "b8c1df44c99d13810c71c5950c2670402fd27ded0f8fdf0500e8233ffd0dc4dd",
-   "sha256": "b8c1df44c99d13810c71c5950c2670402fd27ded0f8fdf0500e8233ffd0dc4dd"
+   "sha256": "767423f7a3394f31b18dc2958fb89b4239e9d130649499ddc3b9d0d2b12d6e96"
   },
   {
    "path": "atomic_printer_chain/outputs/printer_eda.json",
    "source_path": "atomic_printer_chain/outputs/printer_eda.json",
    "size": 6033,
    "source_sha256": "13a0cc7e8f1d09b5eefe28a8f7470983382c5811cb76b008d7b558df68ddfe3b",
-   "sha256": "13a0cc7e8f1d09b5eefe28a8f7470983382c5811cb76b008d7b558df68ddfe3b"
+   "sha256": "026ace257a1051dee93d112acee8fae1d6b6728280cd998f64b54638a182faa2"
   },
   {
    "path": "atomic_printer_chain/outputs/printer_eda_report.md",
    "source_path": "atomic_printer_chain/outputs/printer_eda_report.md",
    "size": 3365,
    "source_sha256": "1c0a8b01ffc7a24f643e2fa7488f32735a9146e5d73dfd1d1cba5c4879306378",
-   "sha256": "1c0a8b01ffc7a24f643e2fa7488f32735a9146e5d73dfd1d1cba5c4879306378"
+   "sha256": "14fc0da20fdc2e22e9dc66b37adf1d30805a39fbebcfe672ef178a1274f16d90"
   },
   {
    "path": "atomic_printer_chain/outputs/selfcheck.json",
    "source_path": "atomic_printer_chain/outputs/selfcheck.json",
    "size": 6905,
    "source_sha256": "8378b41ff4718a66558a219e5f0fa8cda8ca37947f1ebb2b704fdb11fd2e98bd",
-   "sha256": "8378b41ff4718a66558a219e5f0fa8cda8ca37947f1ebb2b704fdb11fd2e98bd"
+   "sha256": "e2aa53f5a5849194dbf4a41869a4d022eff2d65b2517595508d1b830cf47acc3"
   },
   {
    "path": "atomic_printer_chain/outputs/selfcheck_report.md",
    "source_path": "atomic_printer_chain/outputs/selfcheck_report.md",
    "size": 4312,
    "source_sha256": "caa372d29c50c7a81e38048c28a973b5b71d884b6c7dfd418bd692e55029630e",
-   "sha256": "caa372d29c50c7a81e38048c28a973b5b71d884b6c7dfd418bd692e55029630e"
+   "sha256": "404ebe83ccbaae525f1efb9146b81dca00881b0f063c5104541b724a0d601e15"
   },
   {
    "path": "atomic_printer_chain/outputs/weda_alignment.json",
    "source_path": "atomic_printer_chain/outputs/weda_alignment.json",
    "size": 9084,
    "source_sha256": "7aeaf28f3ecba64af5275302c95a476336d64562ff8fcc94a68e4959852ddd64",
-   "sha256": "7aeaf28f3ecba64af5275302c95a476336d64562ff8fcc94a68e4959852ddd64"
+   "sha256": "e751066bf2e6a448c79b43c5bbdd0d516bead424ad82c18058b3898e16fbcdc9"
   },
   {
    "path": "atomic_printer_chain/outputs/weda_full_report.md",
    "source_path": "atomic_printer_chain/outputs/weda_full_report.md",
    "size": 4365,
    "source_sha256": "33394f56ca1971e6030d1d5748388b92ee71691551aaac545f1aae4e830694c3",
-   "sha256": "33394f56ca1971e6030d1d5748388b92ee71691551aaac545f1aae4e830694c3"
+   "sha256": "a292e75ac540ea0881b59a5449501cd914742ee97e5b80c782b47d9ebf51a694"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_preview_report.md",
    "source_path": "atomic_printer_chain/outputs/wrl_preview_report.md",
    "size": 2608,
    "source_sha256": "a1b170afeb497169cbb3b7e5b780794e639a89a8539165043c84b9f270025099",
-   "sha256": "a1b170afeb497169cbb3b7e5b780794e639a89a8539165043c84b9f270025099"
+   "sha256": "e8353688ff1aaa5da92ac068070bcbbb361e61fdd04f63583c0c3b0535d2652b"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_compiled/C04-MTJ-PILLAR-70NM.json",
    "source_path": "atomic_printer_chain/outputs/wrl_compiled/C04-MTJ-PILLAR-70NM.json",
    "size": 1748,
    "source_sha256": "4ff3b4e4e7e7bb83a247fe1d39659fd9e990e15dd9e10696c2a833b0d38fb1d6",
-   "sha256": "4ff3b4e4e7e7bb83a247fe1d39659fd9e990e15dd9e10696c2a833b0d38fb1d6"
+   "sha256": "3f06bfc4d2e7670bb5847411e17536493229a0dc625645e92eea5df6891864e3"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_compiled/C05-ALE-BARRIER-FINISH.json",
    "source_path": "atomic_printer_chain/outputs/wrl_compiled/C05-ALE-BARRIER-FINISH.json",
    "size": 1320,
    "source_sha256": "b3f9d0bf45f68c18a58c80b450878d2db7a312fa3c11d682a6ff8c5795ded006",
-   "sha256": "b3f9d0bf45f68c18a58c80b450878d2db7a312fa3c11d682a6ff8c5795ded006"
+   "sha256": "59a6554ba26a57ac75d6fa60e834ffab3e5ddeed40a692dfda32ee99a11eaf10"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_compiled/P04-LITHO-CD25.json",
    "source_path": "atomic_printer_chain/outputs/wrl_compiled/P04-LITHO-CD25.json",
    "size": 1507,
    "source_sha256": "51ffa7b6387f05d6345d429724db84a95c57631331f00672d809d11191f8d243",
-   "sha256": "51ffa7b6387f05d6345d429724db84a95c57631331f00672d809d11191f8d243"
+   "sha256": "a2d53071168f21fb52d0023872f2c9e7aa96fc9a32422067fa663365fb8dcda0"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_compiled/P05-MTJ-STACK-DUALMGO.json",
    "source_path": "atomic_printer_chain/outputs/wrl_compiled/P05-MTJ-STACK-DUALMGO.json",
    "size": 1970,
    "source_sha256": "ef4b8aa00648469e9c7db7b1ed4ac4ee943e7ebe39faaa52ef3e034c6dfa5207",
-   "sha256": "ef4b8aa00648469e9c7db7b1ed4ac4ee943e7ebe39faaa52ef3e034c6dfa5207"
+   "sha256": "e8bffbc132a5e1aac5396f2f58796ae660230dd2c430dbc75b25859af449b120"
   },
   {
    "path": "atomic_printer_chain/outputs/wrl_compiled/P06-BARRIER-ALD-05NM.json",
    "source_path": "atomic_printer_chain/outputs/wrl_compiled/P06-BARRIER-ALD-05NM.json",
    "size": 1952,
    "source_sha256": "9238ff726cca3c5e4ccb07fd94e49ffacadd87b4f50d3bf72ddcf51886b09031",
-   "sha256": "9238ff726cca3c5e4ccb07fd94e49ffacadd87b4f50d3bf72ddcf51886b09031"
+   "sha256": "ed0983f8ff7f0bd67096f77c0a1df632bd4b64b30413225d2355c807dc60edb3"
   },
   {
    "path": "atomic_printer_chain/scripts/apqi_eda_integration.py",
@@ -1215,7 +1215,7 @@
    "source_path": "qis_formal/coq_cross_verify_report.json",
    "size": 13719,
    "source_sha256": "c12109a5f3721fe92fa235979c10f2edd4db64eab3fee2e403a6c685479cb227",
-   "sha256": "c12109a5f3721fe92fa235979c10f2edd4db64eab3fee2e403a6c685479cb227"
+   "sha256": "655ef8931448883eafd1733c2e5d6bf3f3e6f242283fe9be8f577abff51fd03e"
   },
   {
    "path": "qis_formal/coq_verify.py",
@@ -1229,7 +1229,7 @@
    "source_path": "qis_formal/full_stack_report.json",
    "size": 3628,
    "source_sha256": "12fd736b7c4474dc06ac6b8063f2c5b9d297bfb592ca3dbc46a7df3464a1a54f",
-   "sha256": "12fd736b7c4474dc06ac6b8063f2c5b9d297bfb592ca3dbc46a7df3464a1a54f"
+   "sha256": "d817299a372b3cf45755e85ebf512ca9020ec45fb7ce58cab3b958dc312987e0"
   },
   {
    "path": "qis_formal/full_stack_verify.py",
@@ -1250,21 +1250,21 @@
    "source_path": "qis_formal/QIS_5Domain_Invariance.v",
    "size": 36093,
    "source_sha256": "3437425c41f3301e15da14b09a3d7226983649d45c754cc065c97d3e0aeec0f6",
-   "sha256": "3437425c41f3301e15da14b09a3d7226983649d45c754cc065c97d3e0aeec0f6"
+   "sha256": "4e5b3593545f6c33ec238e15ea420cf229ab7472a446088f4ac6b3bccc006996"
   },
   {
    "path": "qis_formal/QIS_Contract_Predicates.v",
    "source_path": "qis_formal/QIS_Contract_Predicates.v",
    "size": 2003,
    "source_sha256": "d8847e60af3347e67af4a6851558b6561b2f92b30cb2ee35e59cdf2114af357c",
-   "sha256": "d8847e60af3347e67af4a6851558b6561b2f92b30cb2ee35e59cdf2114af357c"
+   "sha256": "9f67f4ac30da4d06f7918f67eb53a51e9a5bbd7544c2c672967bd8e7d65d00c1"
   },
   {
    "path": "qis_formal/QIS_Energy_Budget.v",
    "source_path": "qis_formal/QIS_Energy_Budget.v",
    "size": 1653,
    "source_sha256": "b6ee62168e7ea72a3f9b9afd0f0c6f7705f23a4e5c4943c7da6b14286d5bd14f",
-   "sha256": "b6ee62168e7ea72a3f9b9afd0f0c6f7705f23a4e5c4943c7da6b14286d5bd14f"
+   "sha256": "37a334f831776945c0d2e1b3234795331e79ec67cbe64ccc87d5a388998eecb6"
   },
   {
    "path": "qis_formal/QIS_Extension_Instructions_Coq.v",
@@ -1306,7 +1306,7 @@
    "source_path": "qis_formal/QIS_Qext_Semantics.v",
    "size": 2687,
    "source_sha256": "8d4268a876f25a2cc07d155d4a8579a5ada1e7415a6a7559c335b0ea6548cd41",
-   "sha256": "8d4268a876f25a2cc07d155d4a8579a5ada1e7415a6a7559c335b0ea6548cd41"
+   "sha256": "52ccfe7a492ec768cc84c1f887a6292062fd2cf8615103b6936870e4ae2cf7bf"
   },
   {
    "path": "qis_formal/QIS_Refinement_v4.v",
@@ -1327,7 +1327,7 @@
    "source_path": "qis_formal/QSL_Lowering_Refinement.v",
    "size": 8641,
    "source_sha256": "8fde01695043d843db60fcee99419649917de9da38e787dbaf612a0294ac1bed",
-   "sha256": "8fde01695043d843db60fcee99419649917de9da38e787dbaf612a0294ac1bed"
+   "sha256": "ae648bf1e6c034d9e41639607fa5350351b853a798617db32bba8520e38fabf1"
   },
   {
    "path": "qis_formal/reference.py",
@@ -1341,14 +1341,14 @@
    "source_path": "qis_formal/VERIFIED_TARGET.json",
    "size": 3147,
    "source_sha256": "a0b75c0c5af4a5ca01a33cb55db14902af2643c05fb98c69e52d3a9adad1874c",
-   "sha256": "a0b75c0c5af4a5ca01a33cb55db14902af2643c05fb98c69e52d3a9adad1874c"
+   "sha256": "ec59d9f644bb21ead2bfc5387f9375a370d56126e1b2106114ea9531790753c3"
   },
   {
    "path": "qis_formal/verify_target.py",
    "source_path": "qis_formal/verify_target.py",
    "size": 3727,
    "source_sha256": "c1dbe84299cd732f0061cd1e71896f6e262859364cb572b4014f3233dd68ec27",
-   "sha256": "c1dbe84299cd732f0061cd1e71896f6e262859364cb572b4014f3233dd68ec27"
+   "sha256": "ee6c7b4dfb0eab0f06908dd89182849e23a4521ea32101e6b5ad6f44fc60e223"
   },
   {
    "path": "qis_formal/__init__.py",
@@ -1383,7 +1383,7 @@
    "source_path": "qis_formal/scratch/_search_land.v",
    "size": 74,
    "source_sha256": "7dce3f4a70ce9ddb075a2231d348e55ee391e327d9ec37aecac9a87bc69cfcbc",
-   "sha256": "7dce3f4a70ce9ddb075a2231d348e55ee391e327d9ec37aecac9a87bc69cfcbc"
+   "sha256": "27074e178dc5ddd5d028e39cdfc5a65351bf9de80adb3777b57a669542eb0267"
   },
   {
    "path": "qis_formal/scratch/_search_lemmas.v",
@@ -1957,7 +1957,7 @@
    "source_path": "qis_spec/QIS-1_v1.0_spec.html",
    "size": 38556,
    "source_sha256": "2a2ecb84d8189bbf942651207553136e93fca6ce80248ecebaa4a2182552bc8e",
-   "sha256": "2a2ecb84d8189bbf942651207553136e93fca6ce80248ecebaa4a2182552bc8e"
+   "sha256": "f1275c8d69ab1b5ae53fedc3d4ea49ef3e77da75bdb7e7401043f99dea92fc49"
   },
   {
    "path": "qis_spec/QIS-1_v1.0_spec.md",
@@ -2020,63 +2020,63 @@
    "source_path": "qsl_viz_engine/out/engine_report.json",
    "size": 1946,
    "source_sha256": "e06869f672761e866d60b950246e0f859baa5b24cc1886e72c69dc6df5a0c82f",
-   "sha256": "e06869f672761e866d60b950246e0f859baa5b24cc1886e72c69dc6df5a0c82f"
+   "sha256": "d2708cad7980e8d808e77324a59767cb00e5776afb20da8903faec886a8c29c7"
   },
   {
    "path": "qsl_viz_engine/out/builtin_wave/circuit.spec.txt",
    "source_path": "qsl_viz_engine/out/builtin_wave/circuit.spec.txt",
    "size": 306,
    "source_sha256": "e5caab710253a1ad4bc2caea096eb168c21d2e09f4655582fc0dbe5fe2dc5e31",
-   "sha256": "e5caab710253a1ad4bc2caea096eb168c21d2e09f4655582fc0dbe5fe2dc5e31"
+   "sha256": "ee2656698432179fd4d34e52aab7ca673f7156d4cfd6777bcd3ffbdd43cf24ea"
   },
   {
    "path": "qsl_viz_engine/out/builtin_wave/viewer.html",
    "source_path": "qsl_viz_engine/out/builtin_wave/viewer.html",
    "size": 5074,
    "source_sha256": "d2394b125931935b193cdf5a6f79eee30a979cce281a5285fe99b9f70978e060",
-   "sha256": "d2394b125931935b193cdf5a6f79eee30a979cce281a5285fe99b9f70978e060"
+   "sha256": "fdbaa524f4fdaf07e822d418c12474e5c54ae97a2726de12a22306818aa991f3"
   },
   {
    "path": "qsl_viz_engine/out/qis_os_kernel/circuit.spec.txt",
    "source_path": "qsl_viz_engine/out/qis_os_kernel/circuit.spec.txt",
    "size": 322,
    "source_sha256": "a3f3a7e1670197ce3717e28cef5cdbc4ea621526505079fff62fd938048ac0ab",
-   "sha256": "a3f3a7e1670197ce3717e28cef5cdbc4ea621526505079fff62fd938048ac0ab"
+   "sha256": "a9c2f29f6575c177e5fd97936b7368e1b2515785fae325f6917a5d5107d42b15"
   },
   {
    "path": "qsl_viz_engine/out/qis_os_kernel/viewer.html",
    "source_path": "qsl_viz_engine/out/qis_os_kernel/viewer.html",
    "size": 4791,
    "source_sha256": "4c75f52476cd4e576220ec38fdc713f9c0c7b43ef9f9d27318dd8c89c1ece14e",
-   "sha256": "4c75f52476cd4e576220ec38fdc713f9c0c7b43ef9f9d27318dd8c89c1ece14e"
+   "sha256": "2c60522f9737789eb3544a01f00deab97d117c383a10cd75026be7650ad99d0c"
   },
   {
    "path": "qsl_viz_engine/out/qs_os_kernel/circuit.spec.txt",
    "source_path": "qsl_viz_engine/out/qs_os_kernel/circuit.spec.txt",
    "size": 319,
    "source_sha256": "b1030171ec18a15c5eceada7f93288e8e2e03776af4ffcc7d7f13107c6a9be62",
-   "sha256": "b1030171ec18a15c5eceada7f93288e8e2e03776af4ffcc7d7f13107c6a9be62"
+   "sha256": "05dd582eaf167717fec77d2f8c527233f6c65ba3e88a9f1d0ed3996dbedcd15d"
   },
   {
    "path": "qsl_viz_engine/out/qs_os_kernel/viewer.html",
    "source_path": "qsl_viz_engine/out/qs_os_kernel/viewer.html",
    "size": 4785,
    "source_sha256": "d98f289539566e926bd3bcbf53f6b545f6b77fe622772a7469607354be22ed39",
-   "sha256": "d98f289539566e926bd3bcbf53f6b545f6b77fe622772a7469607354be22ed39"
+   "sha256": "fa038efd26506139745f316bb8ae341016c2f09f505b3832c3b604f4c207da94"
   },
   {
    "path": "qsl_viz_engine/out/shader_vs/circuit.spec.txt",
    "source_path": "qsl_viz_engine/out/shader_vs/circuit.spec.txt",
    "size": 120,
    "source_sha256": "16a053402adf4e1ea7718b0565b07479b984b274f570cfb4c8309ad2cf348008",
-   "sha256": "16a053402adf4e1ea7718b0565b07479b984b274f570cfb4c8309ad2cf348008"
+   "sha256": "b49bf13dd80758898ae3c98c098847d99f6de8c866c2c1f8d73f7cf2221a73d1"
   },
   {
    "path": "qsl_viz_engine/out/shader_vs/viewer.html",
    "source_path": "qsl_viz_engine/out/shader_vs/viewer.html",
    "size": 1778,
    "source_sha256": "301a614ad67fc3f4034f84c9b696c285a0deb947822cf9cf5715c405b5c5b342",
-   "sha256": "301a614ad67fc3f4034f84c9b696c285a0deb947822cf9cf5715c405b5c5b342"
+   "sha256": "9e90eff89fcf6b0e5f083f12000718077e016272ed9aed72887884f29f914a9b"
   },
   {
    "path": "qsl_viz_engine/out/_tmp/qs_os_kernel.qis2",
@@ -2125,7 +2125,7 @@
    "source_path": "tests/test_pcu_v3_cross_verify.py",
    "size": 12338,
    "source_sha256": "0d3353cb586bdaea3244df00e54a47f6ee63d3f9caa8bbef2e9088f553968084",
-   "sha256": "0d3353cb586bdaea3244df00e54a47f6ee63d3f9caa8bbef2e9088f553968084"
+   "sha256": "f654bfef6290602e188e6c70cd006417c6505c60c4ec18b80ea4548b37b959f4"
   },
   {
    "path": "tests/test_qis_debugger.py",
@@ -2139,7 +2139,7 @@
    "source_path": "tests/test_qis_wave_unit.py",
    "size": 10187,
    "source_sha256": "26de558bb99ca5793307beda84f00472ff4be1041a9665898e7c15bca93bd67c",
-   "sha256": "26de558bb99ca5793307beda84f00472ff4be1041a9665898e7c15bca93bd67c"
+   "sha256": "0e5a2110a7e01dbf66bf66630261cdc07516a221905ba3bf2d5bf6cf9fcfa552"
   },
   {
    "path": "tests/test_qsl_compiler.py",
