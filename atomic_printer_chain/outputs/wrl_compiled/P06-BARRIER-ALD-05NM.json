@@ -1,0 +1,101 @@
+{
+  "job": "P06-BARRIER-ALD-05NM",
+  "source": "p06_barrier_ald.wrl",
+  "wafer": "300mm",
+  "chamber": "CH-Q",
+  "steps": [
+    {
+      "index": 1,
+      "name": "ALD_MGO",
+      "params": {
+        "cycles": "5.0",
+        "target": "0.5nm",
+        "temperature": "320.0°C",
+        "chemistry": "MgO-ALD"
+      }
+    },
+    {
+      "index": 2,
+      "name": "ANNEAL_VACUUM",
+      "params": {
+        "temperature": "350.0°C"
+      }
+    },
+    {
+      "index": 3,
+      "name": "ALE_FINISH",
+      "params": {
+        "cycles": "1.0",
+        "mod": "BCl3",
+        "remove": "Ar-lowE"
+      }
+    }
+  ],
+  "accept": [
+    {
+      "metric": "thickness",
+      "op": ">=",
+      "value": "0.45nm"
+    },
+    {
+      "metric": "thickness",
+      "op": "<=",
+      "value": "0.55nm"
+    },
+    {
+      "metric": "remaining",
+      "op": ">=",
+      "value": "0.35nm"
+    },
+    {
+      "metric": "remaining",
+      "op": "<=",
+      "value": "0.45nm"
+    },
+    {
+      "metric": "coverage",
+      "op": ">=",
+      "value": "99.5%"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "preview": {
+    "trials": 300,
+    "pass_rate": 1.0,
+    "metrics": {
+      "thickness": {
+        "mean": 0.5001,
+        "sigma3": 0.0025,
+        "pass_rate": 1.0
+      },
+      "remaining": {
+        "mean": 0.4001,
+        "sigma3": 0.0025,
+        "pass_rate": 1.0
+      },
+      "coverage": {
+        "mean": 99.7011,
+        "sigma3": 0.1521,
+        "pass_rate": 1.0
+      }
+    },
+    "state": {
+      "cd_nm": 70.0,
+      "thickness_nm": 0.502,
+      "tmr_pct": 100.0,
+      "coverage_pct": 99.7078,
+      "remaining_nm": 0.402,
+      "overlay_nm": 4.5,
+      "sidewall_damage_nm": 0.05,
+      "cd_3s_nm": 0.245,
+      "tmr_retain": 99.85,
+      "cd_3s": 0.35
+    },
+    "note": ""
+  },
+  "_verdict": "✅ 通过"
+}

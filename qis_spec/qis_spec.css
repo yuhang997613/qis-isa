@@ -1,0 +1,178 @@
+/* qis_spec.css — QIS-1 规范样式 (HTML 输出) */
+body {
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    max-width: 900px;
+    margin: 30px auto;
+    line-height: 1.7;
+    color: #2d3748;
+    background: #fafafa;
+    padding: 20px 40px;
+}
+
+#TOC {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+}
+
+#TOC ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#TOC > ul {
+    padding-left: 0;
+}
+
+#TOC ul ul {
+    padding-left: 25px;
+    border-left: 2px solid #cbd5e0;
+    margin-left: 5px;
+}
+
+#TOC a {
+    color: #2b6cb0;
+    text-decoration: none;
+    display: block;
+    padding: 3px 0;
+}
+
+#TOC a:hover {
+    color: #1a5490;
+    text-decoration: underline;
+}
+
+h1 {
+    color: #1a5490;
+    border-bottom: 3px solid #1a5490;
+    padding-bottom: 8px;
+    margin-top: 40px;
+}
+
+h2 {
+    color: #1a5490;
+    border-bottom: 1px solid #cbd5e0;
+    padding-bottom: 4px;
+    margin-top: 35px;
+}
+
+h3 {
+    color: #2c5d8c;
+    margin-top: 25px;
+}
+
+h4 {
+    color: #2d3748;
+    margin-top: 20px;
+}
+
+code {
+    background: #f7fafc;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: "Consolas", "Courier New", "Monaco", monospace;
+    font-size: 0.9em;
+    color: #c7254e;
+    border: 1px solid #e2e8f0;
+}
+
+pre {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 12px 16px;
+    border-radius: 4px;
+    overflow-x: auto;
+    line-height: 1.4;
+    font-size: 0.85em;
+}
+
+pre code {
+    background: transparent;
+    color: inherit;
+    border: none;
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background: #1a5490;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background: #f7fafc;
+}
+
+blockquote {
+    border-left: 4px solid #1a5490;
+    padding: 5px 15px;
+    background: #ebf4ff;
+    color: #2c5282;
+    margin: 15px 0;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin: 4px 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cbd5e0;
+    margin: 30px 0;
+}
+
+a {
+    color: #2b6cb0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #1a5490;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2em;
+    color: #4a5568;
+    margin-bottom: 30px;
+}
+
+.author, .date {
+    text-align: center;
+    color: #718096;
+    font-style: italic;
+}
+
+@media print {
+    body { background: white; max-width: 100%; }
+    h1, h2 { page-break-after: avoid; }
+    pre, table { page-break-inside: avoid; }
+}

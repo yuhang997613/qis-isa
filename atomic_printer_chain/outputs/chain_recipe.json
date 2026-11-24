@@ -1,0 +1,504 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/chain_model.py",
+  "disclaimer": "自研工具链估算，非 foundry 签核；[extrap] 为外推值",
+  "nodes": [
+    {
+      "name": "SMIC 22FDX",
+      "family": "FDSOI",
+      "freq_mhz": 500,
+      "vdd_v": 0.8,
+      "metal_layers": 11,
+      "pcu_area_um2": 66898.0,
+      "die_area_mm2": 3.152,
+      "litho_lambda_nm": 193.0,
+      "litho_na": 1.35,
+      "litho_k1": 0.35,
+      "overlay_3s_nm": 6.0,
+      "mtj_cd_nm": 70.0,
+      "yield_target": 0.93,
+      "wafer_cost_usd": 12000.0,
+      "trl": 8.5,
+      "note": "MPW 可立即启动；仓库 tapeout_budget 锚定 $89.48/chip（含分摊）"
+    },
+    {
+      "name": "TSMC N5",
+      "family": "FinFET",
+      "freq_mhz": 1000,
+      "vdd_v": 0.9,
+      "metal_layers": 16,
+      "pcu_area_um2": 31856.0,
+      "die_area_mm2": 13.72,
+      "litho_lambda_nm": 13.5,
+      "litho_na": 0.33,
+      "litho_k1": 0.3,
+      "overlay_3s_nm": 3.0,
+      "mtj_cd_nm": 30.0,
+      "yield_target": 0.82,
+      "wafer_cost_usd": 12000.0,
+      "trl": 8.0,
+      "note": "EUV 一次曝光；待 foundry PDK 签核"
+    },
+    {
+      "name": "TSMC N4",
+      "family": "FinFET",
+      "freq_mhz": 1100,
+      "vdd_v": 0.9,
+      "metal_layers": 17,
+      "pcu_area_um2": 29308.0,
+      "die_area_mm2": 13.72,
+      "litho_lambda_nm": 13.5,
+      "litho_na": 0.33,
+      "litho_k1": 0.3,
+      "overlay_3s_nm": 2.8,
+      "mtj_cd_nm": 30.0,
+      "yield_target": 0.85,
+      "wafer_cost_usd": 12000.0,
+      "trl": 8.0,
+      "note": "最佳 PPA；决策门 G1"
+    },
+    {
+      "name": "TSMC N3",
+      "family": "GAA nanosheet",
+      "freq_mhz": 1500,
+      "vdd_v": 0.75,
+      "metal_layers": 18,
+      "pcu_area_um2": 25485.0,
+      "die_area_mm2": 25.0,
+      "litho_lambda_nm": 13.5,
+      "litho_na": 0.33,
+      "litho_k1": 0.25,
+      "overlay_3s_nm": 2.2,
+      "mtj_cd_nm": 30.0,
+      "yield_target": 0.75,
+      "wafer_cost_usd": 15000.0,
+      "trl": 7.5,
+      "note": "纳米片释放刻蚀训练点；决策门 G2"
+    },
+    {
+      "name": "≤2nm CFET",
+      "family": "CFET/2D channel",
+      "freq_mhz": 2000,
+      "vdd_v": 0.65,
+      "metal_layers": 20,
+      "pcu_area_um2": 15000.0,
+      "die_area_mm2": 40.0,
+      "litho_lambda_nm": 13.5,
+      "litho_na": 0.33,
+      "litho_k1": 0.22,
+      "overlay_3s_nm": 1.8,
+      "mtj_cd_nm": 20.0,
+      "yield_target": 0.7,
+      "wafer_cost_usd": 20000.0,
+      "trl": 5.0,
+      "note": "[extrap] 研究级；2D 通道外延"
+    },
+    {
+      "name": "0.5nm 愿景",
+      "family": "单原子层隧穿势垒",
+      "freq_mhz": 5000,
+      "vdd_v": 0.5,
+      "metal_layers": 24,
+      "pcu_area_um2": 0.049,
+      "die_area_mm2": 512000.0,
+      "litho_lambda_nm": 0.0,
+      "litho_na": 0.0,
+      "litho_k1": 0.0,
+      "overlay_3s_nm": 1.0,
+      "mtj_cd_nm": null,
+      "yield_target": null,
+      "wafer_cost_usd": null,
+      "trl": 2.5,
+      "note": "[extrap] TRL 1-2 诚实标注；原子操纵+2D 外延；ULTIMATE_05NM"
+    }
+  ],
+  "apus": [
+    {
+      "id": "APU-P-01",
+      "domain": "P",
+      "name": "衬底/外延准备",
+      "req": "R1",
+      "head": "H-P1/H-P2 族",
+      "key_param": "FDSOI 顶Si 6-8nm; BOX 25nm",
+      "accept": "σ≤2%; 缺陷<0.1/cm²",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-02",
+      "domain": "P",
+      "name": "高k栅介质 ALD",
+      "req": "R9",
+      "head": "H-P1 ALD",
+      "key_param": "HfO2 TDMAHf+H2O 250-300°C 0.1nm/cy",
+      "accept": "EOT 0.8-1.0nm ±1%",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-03",
+      "domain": "P",
+      "name": "金属栅打印",
+      "req": "R1",
+      "head": "H-P1 ALD+PVD",
+      "key_param": "TiN/W 叠层",
+      "accept": "功函数统一",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-04",
+      "domain": "P",
+      "name": "光刻打印",
+      "req": "R8/R10",
+      "head": "H-P2 光刻",
+      "key_param": "193i 22FDX / EUV N4+",
+      "accept": "CD 3σ 预算内; overlay 达标",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-05",
+      "domain": "P",
+      "name": "MTJ 堆栈打印",
+      "req": "R3/R12",
+      "head": "H-P1 ALD+PVD",
+      "key_param": "MgO 0.8-1.1nm; CoFeB/Ru/CoFeB",
+      "accept": "TMR≥200% dual-MgO; RA 窗口",
+      "trl": 7.5
+    },
+    {
+      "id": "APU-P-06",
+      "domain": "P",
+      "name": "隧穿势垒原子层打印",
+      "req": "R7/R12",
+      "head": "H-P1/H-P5",
+      "key_param": "MgO ALD / 2D 外延 0.3-0.5nm",
+      "accept": "覆盖>99.5%; 1 原子层",
+      "trl": 3.0
+    },
+    {
+      "id": "APU-P-07",
+      "domain": "P",
+      "name": "BEOL 阻挡层 ALD",
+      "req": "R10",
+      "head": "H-P1 ALD",
+      "key_param": "TaN 2-4nm 保形≥95%",
+      "accept": "无针孔",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-08",
+      "domain": "P",
+      "name": "Cu 电镀填充",
+      "req": "R10",
+      "head": "H-P1 族 ECD",
+      "key_param": "硫酸铜+添加剂",
+      "accept": "空隙率<0.1%",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-09",
+      "domain": "P",
+      "name": "钝化层打印",
+      "req": "R9",
+      "head": "H-P1 ALD/PECVD",
+      "key_param": "SiN 100-300nm",
+      "accept": "针孔密度达标",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-P-10",
+      "domain": "P",
+      "name": "3D/散热层打印",
+      "req": "R6/R9",
+      "head": "H-P4",
+      "key_param": "TSV/微流道/热界面",
+      "accept": "热阻达标",
+      "trl": 7.0
+    },
+    {
+      "id": "APU-C-01",
+      "domain": "C",
+      "name": "STI 隔离雕刻",
+      "req": "R1",
+      "head": "H-C2 ICP-RIE",
+      "key_param": "SF6/O2 深 250-300nm",
+      "accept": "侧壁 88-90°; 无底切",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-C-02",
+      "domain": "C",
+      "name": "栅极雕刻",
+      "req": "R9",
+      "head": "H-C2 ICP-RIE",
+      "key_param": "Cl2/HBr",
+      "accept": "线宽 3σ; 无残留",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-C-03",
+      "domain": "C",
+      "name": "接触孔雕刻",
+      "req": "R10",
+      "head": "H-C2 ICP-RIE",
+      "key_param": "CHF3/CF4",
+      "accept": "CD/深度达标",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-C-04",
+      "domain": "C",
+      "name": "MTJ 柱三步雕刻",
+      "req": "R3/R12",
+      "head": "H-C3 IBE + H-C1 ALE",
+      "key_param": "硬掩模→IBE→ALE 收尾",
+      "accept": "侧壁损伤<1nm; TMR 保留≥95%",
+      "trl": 6.5
+    },
+    {
+      "id": "APU-C-05",
+      "domain": "C",
+      "name": "势垒层精修雕刻",
+      "req": "R7",
+      "head": "H-C1 ALE",
+      "key_param": "BCl3 改性+Ar 低能 0.1-0.3nm/cy",
+      "accept": "剩余厚度原子级",
+      "trl": 5.5
+    },
+    {
+      "id": "APU-C-06",
+      "domain": "C",
+      "name": "双大马士革雕刻",
+      "req": "R10",
+      "head": "H-C2 ICP-RIE",
+      "key_param": "C4F8 低k 介质",
+      "accept": "CD/深度达标",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-C-07",
+      "domain": "C",
+      "name": "CMP 平坦化",
+      "req": "R10",
+      "head": "H-C4 族 CMP",
+      "key_param": "碟形<20nm",
+      "accept": "全局<30nm",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-C-08",
+      "domain": "C",
+      "name": "激光划片/烧蚀",
+      "req": "R11",
+      "head": "H-C4 激光",
+      "key_param": "1064nm 皮秒",
+      "accept": "崩边<5μm",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-M-01",
+      "domain": "M",
+      "name": "CD-SEM/AFM",
+      "req": "R8/R10",
+      "head": "量测",
+      "key_param": "3σ≤±0.5nm",
+      "accept": "CD 预算 1/3",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-M-02",
+      "domain": "M",
+      "name": "OCD 光谱散射",
+      "req": "R8",
+      "head": "量测",
+      "key_param": "模型误差<1%",
+      "accept": "PCU 阵列周期结构",
+      "trl": 8.5
+    },
+    {
+      "id": "APU-M-03",
+      "domain": "M",
+      "name": "Overlay 套刻量测",
+      "req": "R10",
+      "head": "量测",
+      "key_param": "3σ≤预算",
+      "accept": "层间对位",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-M-04",
+      "domain": "M",
+      "name": "缺陷检测",
+      "req": "R11",
+      "head": "量测",
+      "key_param": "检出≥95%",
+      "accept": "漏检≤5%",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-M-05",
+      "domain": "M",
+      "name": "探针电测",
+      "req": "R8",
+      "head": "量测",
+      "key_param": "全 die/30% 抽样",
+      "accept": "读裕量+TMR 达标",
+      "trl": 9.0
+    },
+    {
+      "id": "APU-M-06",
+      "domain": "M",
+      "name": "TEM/SIMS 抽检",
+      "req": "R7",
+      "head": "量测",
+      "key_param": "原子级",
+      "accept": "势垒/界面确认",
+      "trl": 8.0
+    },
+    {
+      "id": "APU-A-01",
+      "domain": "A",
+      "name": "WLCSP/扇出封装",
+      "req": "R11",
+      "head": "H-P4 压印/喷墨",
+      "key_param": "翘曲<50μm",
+      "accept": "良率≥98%",
+      "trl": 8.5
+    },
+    {
+      "id": "APU-A-02",
+      "domain": "A",
+      "name": "3D 堆叠",
+      "req": "R6",
+      "head": "TSV+微凸点",
+      "key_param": "导通≥99.99%",
+      "accept": "链导通",
+      "trl": 8.0
+    },
+    {
+      "id": "APU-A-03",
+      "domain": "A",
+      "name": "老炼与终测",
+      "req": "R8",
+      "head": "ATE",
+      "key_param": "168h",
+      "accept": "FIT 达标",
+      "trl": 9.0
+    }
+  ],
+  "cd_budgets": {
+    "SMIC 22FDX": {
+      "target_cd_nm": 70.0,
+      "tolerance": 0.05,
+      "budget_nm": 3.5,
+      "litho_3s_nm": 0.98,
+      "hm_etch_3s_nm": 0.56,
+      "ibe_3s_nm": 0.7,
+      "ale_3s_nm": 0.245,
+      "metrology_3s_nm": 0.28,
+      "total_rss_3s_nm": 1.379,
+      "ok": true
+    },
+    "TSMC N5": {
+      "target_cd_nm": 30.0,
+      "tolerance": 0.07,
+      "budget_nm": 2.1,
+      "litho_3s_nm": 0.588,
+      "hm_etch_3s_nm": 0.336,
+      "ibe_3s_nm": 0.42,
+      "ale_3s_nm": 0.147,
+      "metrology_3s_nm": 0.168,
+      "total_rss_3s_nm": 0.828,
+      "ok": true
+    },
+    "TSMC N4": {
+      "target_cd_nm": 30.0,
+      "tolerance": 0.07,
+      "budget_nm": 2.1,
+      "litho_3s_nm": 0.588,
+      "hm_etch_3s_nm": 0.336,
+      "ibe_3s_nm": 0.42,
+      "ale_3s_nm": 0.147,
+      "metrology_3s_nm": 0.168,
+      "total_rss_3s_nm": 0.828,
+      "ok": true
+    },
+    "TSMC N3": {
+      "target_cd_nm": 30.0,
+      "tolerance": 0.07,
+      "budget_nm": 2.1,
+      "litho_3s_nm": 0.588,
+      "hm_etch_3s_nm": 0.336,
+      "ibe_3s_nm": 0.42,
+      "ale_3s_nm": 0.147,
+      "metrology_3s_nm": 0.168,
+      "total_rss_3s_nm": 0.828,
+      "ok": true
+    },
+    "≤2nm CFET": {
+      "target_cd_nm": 20.0,
+      "tolerance": 0.07,
+      "budget_nm": 1.4,
+      "litho_3s_nm": 0.392,
+      "hm_etch_3s_nm": 0.224,
+      "ibe_3s_nm": 0.28,
+      "ale_3s_nm": 0.098,
+      "metrology_3s_nm": 0.112,
+      "total_rss_3s_nm": 0.552,
+      "ok": true
+    },
+    "0.5nm 愿景": {
+      "ok": null,
+      "reason": "无 MTJ 目标（0.5nm 愿景）"
+    }
+  },
+  "yield_model": {
+    "SMIC 22FDX": 0.02302369696536655,
+    "TSMC N5": 0.014464354134390548,
+    "TSMC N4": 0.011845403024619163,
+    "TSMC N3": 0.011507282898071236,
+    "≤2nm CFET": 0.008916873598468312,
+    "0.5nm 愿景": null
+  },
+  "phases": [
+    {
+      "phase": "Phase-0",
+      "node": "SMIC 22FDX",
+      "status": "可立即启动 MPW",
+      "milestone": "M0-M2",
+      "gate": "—"
+    },
+    {
+      "phase": "Phase-1",
+      "node": "TSMC N5",
+      "status": "待 PDK 签核",
+      "milestone": "M3-M4",
+      "gate": "G1"
+    },
+    {
+      "phase": "Phase-1b",
+      "node": "TSMC N4",
+      "status": "待 PDK 签核",
+      "milestone": "M5",
+      "gate": "G1"
+    },
+    {
+      "phase": "Phase-2",
+      "node": "TSMC N3",
+      "status": "工程批",
+      "milestone": "M6-M7",
+      "gate": "G2/G3"
+    },
+    {
+      "phase": "Phase-3",
+      "node": "≤2nm CFET",
+      "status": "研究",
+      "milestone": "M8-M9",
+      "gate": "G4"
+    },
+    {
+      "phase": "Phase-4",
+      "node": "0.5nm 愿景",
+      "status": "TRL 1-2 条件性",
+      "milestone": "M10-M12",
+      "gate": "M9→M11 判据"
+    }
+  ]
+}

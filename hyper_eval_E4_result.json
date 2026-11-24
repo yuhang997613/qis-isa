@@ -1,0 +1,203 @@
+{
+ "layer": "hyper_moe",
+ "date": "2026-09-07",
+ "title": "HyperMoE global continuous manifold coverage",
+ "tag": "HYPER_E4",
+ "sources": [
+  "QISF1b",
+  "LOTO_HYB_exp",
+  "LOTO_SEC_exp",
+  "CMD2"
+ ],
+ "coverage": {
+  "totals": {
+   "decode": 1.0,
+   "encode": 0.8125,
+   "classify": 0.8472
+  },
+  "families": {
+   "QOP": {
+    "decode": 1.0,
+    "encode": 0.75,
+    "classify": 1.0
+   },
+   "WOP": {
+    "decode": 1.0,
+    "encode": 0.75,
+    "classify": 1.0
+   },
+   "MOP": {
+    "decode": 1.0,
+    "encode": 1.0,
+    "classify": 1.0
+   },
+   "TOP": {
+    "decode": 1.0,
+    "encode": 0.6667,
+    "classify": 1.0
+   },
+   "POP": {
+    "decode": 1.0,
+    "encode": 1.0,
+    "classify": 1.0
+   },
+   "EMQ": {
+    "decode": 1.0,
+    "encode": 1.0,
+    "classify": 1.0
+   },
+   "BRH": {
+    "decode": 1.0,
+    "encode": 0.75,
+    "classify": 1.0
+   },
+   "LSU": {
+    "decode": 1.0,
+    "encode": 0.5,
+    "classify": 1.0
+   },
+   "SCALAR": {
+    "decode": 1.0,
+    "encode": 1.0,
+    "classify": 0.0
+   },
+   "HYBRID": {
+    "decode": 1.0,
+    "encode": 0.6667,
+    "classify": 1.0
+   },
+   "SYS": {
+    "decode": 1.0,
+    "encode": 0.6667,
+    "classify": 0.6667
+   },
+   "SEC": {
+    "decode": 1.0,
+    "encode": 1.0,
+    "classify": 0.5
+   }
+  },
+  "gates": {
+   "QOP": [
+    0.1833,
+    0.3202,
+    0.1825,
+    0.3141
+   ],
+   "WOP": [
+    0.1867,
+    0.3297,
+    0.1778,
+    0.3058
+   ],
+   "MOP": [
+    0.1823,
+    0.3272,
+    0.1795,
+    0.311
+   ],
+   "TOP": [
+    0.1813,
+    0.3274,
+    0.1805,
+    0.3108
+   ],
+   "POP": [
+    0.1807,
+    0.3255,
+    0.182,
+    0.3118
+   ],
+   "EMQ": [
+    0.1826,
+    0.3255,
+    0.1801,
+    0.3118
+   ],
+   "BRH": [
+    0.1806,
+    0.3321,
+    0.178,
+    0.3093
+   ],
+   "LSU": [
+    0.1793,
+    0.3345,
+    0.1779,
+    0.3084
+   ],
+   "SCALAR": [
+    0.1795,
+    0.3335,
+    0.1756,
+    0.3115
+   ],
+   "HYBRID": [
+    0.1788,
+    0.3347,
+    0.1726,
+    0.3139
+   ],
+   "SYS": [
+    0.1867,
+    0.3201,
+    0.1754,
+    0.3177
+   ],
+   "SEC": [
+    0.1806,
+    0.324,
+    0.1779,
+    0.3176
+   ]
+  }
+ },
+ "cmd_holdout": {
+  "n": 200,
+  "ok": 72,
+  "acc": 0.36,
+  "per_tool": {
+   "td_snap": {
+    "n": 20,
+    "ok": 0
+   },
+   "td_fs_list": {
+    "n": 20,
+    "ok": 4
+   },
+   "td_qsl_run": {
+    "n": 20,
+    "ok": 6
+   },
+   "td_pcu_alloc": {
+    "n": 20,
+    "ok": 19
+   },
+   "td_mem_map": {
+    "n": 20,
+    "ok": 10
+   },
+   "td_tick": {
+    "n": 20,
+    "ok": 0
+   },
+   "td_bridge_call": {
+    "n": 20,
+    "ok": 20
+   },
+   "td_health": {
+    "n": 20,
+    "ok": 1
+   },
+   "td_history": {
+    "n": 20,
+    "ok": 12
+   },
+   "td_crane_link": {
+    "n": 20,
+    "ok": 0
+   }
+  }
+ },
+ "wall_s": 104.3
+}

@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="WeaveSummer 联盟" />
+  <meta name="dcterms.date" content="2026-06-21" />
+  <title>QIS-1 指令集标准规范 v1.0</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="data:text/css,%0Abody%20%7B%0Afont%2Dfamily%3A%20%2Dapple%2Dsystem%2C%20%22Segoe%20UI%22%2C%20%22Microsoft%20YaHei%22%2C%20sans%2Dserif%3B%0Amax%2Dwidth%3A%20900px%3B%0Amargin%3A%2030px%20auto%3B%0Aline%2Dheight%3A%201%2E7%3B%0Acolor%3A%20%232d3748%3B%0Abackground%3A%20%23fafafa%3B%0Apadding%3A%2020px%2040px%3B%0A%7D%0A%23TOC%20%7B%0Abackground%3A%20%23ffffff%3B%0Aborder%3A%201px%20solid%20%23e2e8f0%3B%0Aborder%2Dradius%3A%206px%3B%0Apadding%3A%2020px%2030px%3B%0Amargin%2Dbottom%3A%2030px%3B%0A%7D%0A%23TOC%20ul%20%7B%0Alist%2Dstyle%3A%20none%3B%0Apadding%2Dleft%3A%200%3B%0A%7D%0A%23TOC%20%3E%20ul%20%7B%0Apadding%2Dleft%3A%200%3B%0A%7D%0A%23TOC%20ul%20ul%20%7B%0Apadding%2Dleft%3A%2025px%3B%0Aborder%2Dleft%3A%202px%20solid%20%23cbd5e0%3B%0Amargin%2Dleft%3A%205px%3B%0A%7D%0A%23TOC%20a%20%7B%0Acolor%3A%20%232b6cb0%3B%0Atext%2Ddecoration%3A%20none%3B%0Adisplay%3A%20block%3B%0Apadding%3A%203px%200%3B%0A%7D%0A%23TOC%20a%3Ahover%20%7B%0Acolor%3A%20%231a5490%3B%0Atext%2Ddecoration%3A%20underline%3B%0A%7D%0Ah1%20%7B%0Acolor%3A%20%231a5490%3B%0Aborder%2Dbottom%3A%203px%20solid%20%231a5490%3B%0Apadding%2Dbottom%3A%208px%3B%0Amargin%2Dtop%3A%2040px%3B%0A%7D%0Ah2%20%7B%0Acolor%3A%20%231a5490%3B%0Aborder%2Dbottom%3A%201px%20solid%20%23cbd5e0%3B%0Apadding%2Dbottom%3A%204px%3B%0Amargin%2Dtop%3A%2035px%3B%0A%7D%0Ah3%20%7B%0Acolor%3A%20%232c5d8c%3B%0Amargin%2Dtop%3A%2025px%3B%0A%7D%0Ah4%20%7B%0Acolor%3A%20%232d3748%3B%0Amargin%2Dtop%3A%2020px%3B%0A%7D%0Acode%20%7B%0Abackground%3A%20%23f7fafc%3B%0Apadding%3A%202px%206px%3B%0Aborder%2Dradius%3A%203px%3B%0Afont%2Dfamily%3A%20%22Consolas%22%2C%20%22Courier%20New%22%2C%20%22Monaco%22%2C%20monospace%3B%0Afont%2Dsize%3A%200%2E9em%3B%0Acolor%3A%20%23c7254e%3B%0Aborder%3A%201px%20solid%20%23e2e8f0%3B%0A%7D%0Apre%20%7B%0Abackground%3A%20%231e1e1e%3B%0Acolor%3A%20%23d4d4d4%3B%0Apadding%3A%2012px%2016px%3B%0Aborder%2Dradius%3A%204px%3B%0Aoverflow%2Dx%3A%20auto%3B%0Aline%2Dheight%3A%201%2E4%3B%0Afont%2Dsize%3A%200%2E85em%3B%0A%7D%0Apre%20code%20%7B%0Abackground%3A%20transparent%3B%0Acolor%3A%20inherit%3B%0Aborder%3A%20none%3B%0Apadding%3A%200%3B%0A%7D%0Atable%20%7B%0Aborder%2Dcollapse%3A%20collapse%3B%0Awidth%3A%20100%25%3B%0Amargin%3A%2020px%200%3B%0Abackground%3A%20white%3B%0Abox%2Dshadow%3A%200%201px%203px%20rgba%280%2C0%2C0%2C0%2E05%29%3B%0A%7D%0Ath%2C%20td%20%7B%0Aborder%3A%201px%20solid%20%23e2e8f0%3B%0Apadding%3A%208px%2012px%3B%0Atext%2Dalign%3A%20left%3B%0A%7D%0Ath%20%7B%0Abackground%3A%20%231a5490%3B%0Acolor%3A%20white%3B%0Afont%2Dweight%3A%20600%3B%0A%7D%0Atr%3Anth%2Dchild%28even%29%20%7B%0Abackground%3A%20%23f7fafc%3B%0A%7D%0Ablockquote%20%7B%0Aborder%2Dleft%3A%204px%20solid%20%231a5490%3B%0Apadding%3A%205px%2015px%3B%0Abackground%3A%20%23ebf4ff%3B%0Acolor%3A%20%232c5282%3B%0Amargin%3A%2015px%200%3B%0A%7D%0Aul%2C%20ol%20%7B%0Apadding%2Dleft%3A%2025px%3B%0A%7D%0Ali%20%7B%0Amargin%3A%204px%200%3B%0A%7D%0Ahr%20%7B%0Aborder%3A%20none%3B%0Aborder%2Dtop%3A%201px%20solid%20%23cbd5e0%3B%0Amargin%3A%2030px%200%3B%0A%7D%0Aa%20%7B%0Acolor%3A%20%232b6cb0%3B%0Atext%2Ddecoration%3A%20none%3B%0A%7D%0Aa%3Ahover%20%7B%0Atext%2Ddecoration%3A%20underline%3B%0A%7D%0A%2Etitle%20%7B%0Atext%2Dalign%3A%20center%3B%0Afont%2Dsize%3A%202%2E2em%3B%0Afont%2Dweight%3A%20bold%3B%0Acolor%3A%20%231a5490%3B%0Amargin%2Dbottom%3A%2010px%3B%0A%7D%0A%2Esubtitle%20%7B%0Atext%2Dalign%3A%20center%3B%0Afont%2Dsize%3A%201%2E2em%3B%0Acolor%3A%20%234a5568%3B%0Amargin%2Dbottom%3A%2030px%3B%0A%7D%0A%2Eauthor%2C%20%2Edate%20%7B%0Atext%2Dalign%3A%20center%3B%0Acolor%3A%20%23718096%3B%0Afont%2Dstyle%3A%20italic%3B%0A%7D%0A%40media%20print%20%7B%0Abody%20%7B%20background%3A%20white%3B%20max%2Dwidth%3A%20100%25%3B%20%7D%0Ah1%2C%20h2%20%7B%20page%2Dbreak%2Dafter%3A%20avoid%3B%20%7D%0Apre%2C%20table%20%7B%20page%2Dbreak%2Dinside%3A%20avoid%3B%20%7D%0A%7D%0A" />
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">QIS-1 指令集标准规范 v1.0</h1>
+<p class="subtitle">Quantum-wavefield Instruction Set, Revision 1</p>
+<p class="author">WeaveSummer 联盟</p>
+<p class="date">2026-06-21</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#摘要-abstract">摘要 (Abstract)</a></li>
+<li><a href="#引言">1. 引言</a>
+<ul>
+<li><a href="#背景">1.1 背景</a>
+<ul>
+<li><a href="#现有指令集的局限">1.1.1 现有指令集的局限</a></li>
+<li><a href="#行业趋势">1.1.2 行业趋势</a></li>
+</ul></li>
+<li><a href="#设计目标">1.2 设计目标</a></li>
+<li><a href="#范围">1.3 范围</a>
+<ul>
+<li><a href="#包含-in-scope">1.3.1 包含 (In-Scope)</a></li>
+<li><a href="#不包含-out-of-scope">1.3.2 不包含 (Out-of-Scope)</a></li>
+</ul></li>
+</ul></li>
+<li><a href="#指令集总览">2. 指令集总览</a>
+<ul>
+<li><a href="#指令族-4-1-系统族">2.1 指令族 (4 + 1 系统族)</a></li>
+<li><a href="#条指令速查表">2.2 18 条指令速查表</a></li>
+<li><a href="#编码格式-变长">2.3 编码格式 (变长)</a></li>
+</ul></li>
+<li><a href="#qop-量子操作">3. QOP: 量子操作</a>
+<ul>
+<li><a href="#qq-量子四元运算">3.1 QQ — 量子四元运算</a></li>
+<li><a href="#qft-量子傅里叶变换">3.2 QFT — 量子傅里叶变换</a></li>
+<li><a href="#qwt-量子小波变换">3.3 QWT — 量子小波变换</a></li>
+<li><a href="#qent-量子纠缠">3.4 QENT — 量子纠缠</a></li>
+</ul></li>
+<li><a href="#wop-波场操作">4. WOP: 波场操作</a>
+<ul>
+<li><a href="#wconv-干涉卷积">4.1 WCONV — 干涉卷积</a></li>
+<li><a href="#watt-复域自注意力">4.2 WATT — 复域自注意力</a></li>
+<li><a href="#wpool-频域池化">4.3 WPOOL — 频域池化</a></li>
+<li><a href="#wnorm-归一化">4.4 WNORM — 归一化</a></li>
+</ul></li>
+<li><a href="#mop-专家矩阵操作">5. MOP: 专家/矩阵操作</a>
+<ul>
+<li><a href="#msp-moe-分片池">5.1 MSP — MoE 分片池</a></li>
+<li><a href="#mrt-moe-路由">5.2 MRT — MoE 路由</a></li>
+<li><a href="#mac-矩阵乘加">5.3 MAC — 矩阵乘加</a></li>
+<li><a href="#mma-矩阵-矩阵乘加">5.4 MMA — 矩阵-矩阵乘加</a></li>
+</ul></li>
+<li><a href="#top-隧穿操作">6. TOP: 隧穿操作</a>
+<ul>
+<li><a href="#ttc-时序隧穿控制">6.1 TTC — 时序隧穿控制</a></li>
+<li><a href="#qtm-量子隧穿测量">6.2 QTM — 量子隧穿测量</a></li>
+<li><a href="#qtunn-量子隧穿">6.3 QTUNN — 量子隧穿</a></li>
+</ul></li>
+<li><a href="#sys-系统操作">7. SYS: 系统操作</a>
+<ul>
+<li><a href="#barrier-屏障同步">7.1 BARRIER — 屏障同步</a></li>
+<li><a href="#nop-空操作">7.2 NOP — 空操作</a></li>
+<li><a href="#hlt-停机">7.3 HLT — 停机</a></li>
+</ul></li>
+<li><a href="#寄存器约定">8. 寄存器约定</a>
+<ul>
+<li><a href="#寄存器组">8.1 寄存器组</a></li>
+<li><a href="#调用约定-扩展-risc-v-psabi">8.2 调用约定 (扩展 RISC-V psABI)</a></li>
+</ul></li>
+<li><a href="#内存模型">9. 内存模型</a>
+<ul>
+<li><a href="#bit-虚拟地址">9.1 48-bit 虚拟地址</a></li>
+<li><a href="#无缓存设计">9.2 无缓存设计</a></li>
+</ul></li>
+<li><a href="#编程模型-qsl">10. 编程模型: QSL</a>
+<ul>
+<li><a href="#阶段编译">10.1 5 阶段编译</a></li>
+<li><a href="#示例程序">10.2 示例程序</a></li>
+<li><a href="#标准库-qsl-stdlib">10.3 标准库 (QSL Stdlib)</a></li>
+</ul></li>
+<li><a href="#验证与一致性测试">11. 验证与一致性测试</a>
+<ul>
+<li><a href="#三层验证套件">11.1 三层验证套件</a></li>
+<li><a href="#开源实现">11.2 开源实现</a></li>
+</ul></li>
+<li><a href="#与其他标准的关系">12. 与其他标准的关系</a>
+<ul>
+<li><a href="#risc-v-兼容性">12.1 RISC-V 兼容性</a></li>
+<li><a href="#ieee-标准化路径">12.2 IEEE 标准化路径</a></li>
+<li><a href="#与-mlcommons-集成">12.3 与 MLCommons 集成</a></li>
+</ul></li>
+<li><a href="#安全性">13. 安全性</a>
+<ul>
+<li><a href="#边界检查">13.1 边界检查</a></li>
+<li><a href="#屏障一致">13.2 屏障一致</a></li>
+<li><a href="#异常处理">13.3 异常处理</a></li>
+</ul></li>
+<li><a href="#性能特征">14. 性能特征</a>
+<ul>
+<li><a href="#实测数据-来自-qis_perf">14.1 实测数据 (来自 qis_perf)</a></li>
+<li><a href="#性能模型">14.2 性能模型</a></li>
+</ul></li>
+<li><a href="#知识产权">15. 知识产权</a>
+<ul>
+<li><a href="#专利策略">15.1 专利策略</a></li>
+<li><a href="#开源策略">15.2 开源策略</a></li>
+</ul></li>
+<li><a href="#后续工作">16. 后续工作</a>
+<ul>
+<li><a href="#标准路线">16.1 标准路线</a></li>
+<li><a href="#工具链完善">16.2 工具链完善</a></li>
+</ul></li>
+<li><a href="#附录-a-指令编码详情">附录 A: 指令编码详情</a>
+<ul>
+<li><a href="#a.1-32-bit-标准编码">A.1 32-bit 标准编码</a></li>
+<li><a href="#a.2-64-bit-扩展编码-qop-大立即数">A.2 64-bit 扩展编码 (QOP 大立即数)</a></li>
+<li><a href="#a.3-变长编码规则">A.3 变长编码规则</a></li>
+</ul></li>
+<li><a href="#附录-b-错误码">附录 B: 错误码</a></li>
+<li><a href="#附录-c-参考资源">附录 C: 参考资源</a>
+<ul>
+<li><a href="#c.1-工具">C.1 工具</a></li>
+<li><a href="#c.2-论文">C.2 论文</a></li>
+<li><a href="#c.3-github">C.3 GitHub</a></li>
+</ul></li>
+<li><a href="#版本历史">版本历史</a></li>
+</ul>
+</nav>
+<h1 id="摘要-abstract">摘要 (Abstract)</h1>
+<p>QIS-1 (Quantum-wavefield Instruction Set, Revision 1) 是 <strong>WeaveSummer 联盟</strong> 提出的 下一代波场/量子混合计算标准指令集。本规范定义 18 条核心指令、48-bit eMRAM 统一寻址、 5 阶段编译工具链 (QSL → AST → HIR → MIR → LIR → QIS), 并附带完整参考实现。</p>
+<p>本文档面向: - <strong>架构师</strong>: 设计兼容 QIS-1 的处理器 - <strong>编译器作者</strong>: 实现 QSL → QIS 编译器 - <strong>应用开发者</strong>: 编写 QSL 程序 - <strong>标准化组织</strong>: 评估是否采纳为国际标准</p>
+<hr />
+<h1 id="引言">1. 引言</h1>
+<h2 id="背景">1.1 背景</h2>
+<h3 id="现有指令集的局限">1.1.1 现有指令集的局限</h3>
+<table>
+<thead>
+<tr class="header">
+<th>指令集</th>
+<th>领域</th>
+<th>核心缺陷</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>x86 / ARM</td>
+<td>通用计算</td>
+<td>冯·诺依曼瓶颈; 缓存不确定性</td>
+</tr>
+<tr class="even">
+<td>RISC-V</td>
+<td>通用计算</td>
+<td>标量为主, 向量扩展碎片化</td>
+</tr>
+<tr class="odd">
+<td>NVIDIA SASS / PTX</td>
+<td>GPU</td>
+<td>绑定 NVIDIA 生态; 无波场原语</td>
+</tr>
+<tr class="even">
+<td>MLIR dialects</td>
+<td>编译器中间层</td>
+<td>学术原型; 硬件映射不完整</td>
+</tr>
+<tr class="odd">
+<td>Qiskit OpenQASM</td>
+<td>量子计算</td>
+<td>纯量子; 无经典波场融合</td>
+</tr>
+</tbody>
+</table>
+<h3 id="行业趋势">1.1.2 行业趋势</h3>
+<ul>
+<li><strong>RISC-V International</strong> 2024 收到 50+ 向量扩展提案, <strong>无统一波场标准</strong></li>
+<li><strong>IEEE P3109</strong> (量子计算标准) 2025 启动, <strong>无波场融合</strong></li>
+<li><strong>MLCommons</strong> 2025 ML Perf 榜单仍基于 GPU/TPU</li>
+</ul>
+<h2 id="设计目标">1.2 设计目标</h2>
+<ol type="1">
+<li><strong>波场 + 量子融合</strong>: 单一指令集覆盖 2 个域</li>
+<li><strong>变长编码</strong>: 4-1032 bit 密度高</li>
+<li><strong>eMRAM 统一寻址</strong>: 无缓存层级</li>
+<li><strong>8 个 CraneVariant</strong>: 软硬解耦</li>
+<li><strong>完整工具链</strong>: 编译器 + 仿真器 + RTL 全开源</li>
+</ol>
+<h2 id="范围">1.3 范围</h2>
+<h3 id="包含-in-scope">1.3.1 包含 (In-Scope)</h3>
+<ul>
+<li>18 条核心 QIS 指令的语义与编码</li>
+<li>编程模型 (QSL, 5 阶段编译)</li>
+<li>内存模型 (48-bit eMRAM 统一寻址)</li>
+<li>编程接口 (ABI / 寄存器约定)</li>
+<li>验证套件 (RTL 仿真 + Python reference)</li>
+</ul>
+<h3 id="不包含-out-of-scope">1.3.2 不包含 (Out-of-Scope)</h3>
+<ul>
+<li>物理实现细节 (5nm 工艺) — 留给 PHY 标准</li>
+<li>具体加速器硬件 RTL — 留给 HW 实现</li>
+<li>高层框架集成 — 留给 SDK</li>
+</ul>
+<hr />
+<h1 id="指令集总览">2. 指令集总览</h1>
+<h2 id="指令族-4-1-系统族">2.1 指令族 (4 + 1 系统族)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>族</th>
+<th>指令数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>QOP</strong> (Quantum Operation)</td>
+<td>4</td>
+<td>量子态操作</td>
+</tr>
+<tr class="even">
+<td><strong>WOP</strong> (Wave-field Operation)</td>
+<td>4</td>
+<td>波场操作</td>
+</tr>
+<tr class="odd">
+<td><strong>MOP</strong> (MoE/Matrix Operation)</td>
+<td>4</td>
+<td>专家路由/矩阵</td>
+</tr>
+<tr class="even">
+<td><strong>TOP</strong> (Tunneling Operation)</td>
+<td>3</td>
+<td>隧穿读写</td>
+</tr>
+<tr class="odd">
+<td><strong>SYS</strong> (System)</td>
+<td>3</td>
+<td>屏障/空/停</td>
+</tr>
+<tr class="even">
+<td><strong>合计</strong></td>
+<td><strong>18</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="条指令速查表">2.2 18 条指令速查表</h2>
+<table>
+<thead>
+<tr class="header">
+<th>族</th>
+<th>指令</th>
+<th>操作码</th>
+<th>延迟</th>
+<th>语义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>QOP</td>
+<td>QQ</td>
+<td>0x00</td>
+<td>3</td>
+<td>量子四元运算</td>
+</tr>
+<tr class="even">
+<td>QOP</td>
+<td>QFT</td>
+<td>0x04</td>
+<td>8</td>
+<td>量子傅里叶变换</td>
+</tr>
+<tr class="odd">
+<td>QOP</td>
+<td>QWT</td>
+<td>0x08</td>
+<td>6</td>
+<td>量子小波变换</td>
+</tr>
+<tr class="even">
+<td>QOP</td>
+<td>QENT</td>
+<td>0x0C</td>
+<td>2</td>
+<td>量子纠缠</td>
+</tr>
+<tr class="odd">
+<td>WOP</td>
+<td>WCONV</td>
+<td>0x10</td>
+<td>4</td>
+<td>干涉卷积</td>
+</tr>
+<tr class="even">
+<td>WOP</td>
+<td>WATT</td>
+<td>0x14</td>
+<td>8</td>
+<td>复域自注意力</td>
+</tr>
+<tr class="odd">
+<td>WOP</td>
+<td>WPOOL</td>
+<td>0x18</td>
+<td>3</td>
+<td>频域池化</td>
+</tr>
+<tr class="even">
+<td>WOP</td>
+<td>WNORM</td>
+<td>0x1C</td>
+<td>2</td>
+<td>归一化</td>
+</tr>
+<tr class="odd">
+<td>MOP</td>
+<td>MSP</td>
+<td>0x20</td>
+<td>5</td>
+<td>MoE 分片池</td>
+</tr>
+<tr class="even">
+<td>MOP</td>
+<td>MRT</td>
+<td>0x24</td>
+<td>4</td>
+<td>MoE 路由</td>
+</tr>
+<tr class="odd">
+<td>MOP</td>
+<td>MAC</td>
+<td>0x28</td>
+<td>12</td>
+<td>矩阵乘加</td>
+</tr>
+<tr class="even">
+<td>MOP</td>
+<td>MMA</td>
+<td>0x2C</td>
+<td>16</td>
+<td>矩阵-矩阵乘加</td>
+</tr>
+<tr class="odd">
+<td>TOP</td>
+<td>TTC</td>
+<td>0x30</td>
+<td>6</td>
+<td>时序隧穿控制</td>
+</tr>
+<tr class="even">
+<td>TOP</td>
+<td>QTM</td>
+<td>0x34</td>
+<td>10</td>
+<td>量子隧穿测量</td>
+</tr>
+<tr class="odd">
+<td>TOP</td>
+<td>QTUNN</td>
+<td>0x38</td>
+<td>8</td>
+<td>量子隧穿</td>
+</tr>
+<tr class="even">
+<td>SYS</td>
+<td>BARRIER</td>
+<td>0xF0</td>
+<td>1</td>
+<td>屏障同步</td>
+</tr>
+<tr class="odd">
+<td>SYS</td>
+<td>NOP</td>
+<td>0xF4</td>
+<td>1</td>
+<td>空操作</td>
+</tr>
+<tr class="even">
+<td>SYS</td>
+<td>HLT</td>
+<td>0xF8</td>
+<td>1</td>
+<td>停机</td>
+</tr>
+</tbody>
+</table>
+<h2 id="编码格式-变长">2.3 编码格式 (变长)</h2>
+<pre><code>┌────────────────────────────────────────────────────────┐
+│ QIS 指令通用格式 (4-1032 bit)                          │
+├────────────────────────────────────────────────────────┤
+│ [前缀 2-4 bit] [操作码 4-8 bit] [操作数 N×Nb bit]      │
+└────────────────────────────────────────────────────────┘
+
+前缀编码 (2-bit FSM):
+  00 → QOP (4-32 bit)
+  01 → WOP (8-128 bit)
+  10 → MOP (16-256 bit)
+  11 → TOP/SYS (4-1032 bit)</code></pre>
+<hr />
+<h1 id="qop-量子操作">3. QOP: 量子操作</h1>
+<h2 id="qq-量子四元运算">3.1 QQ — 量子四元运算</h2>
+<p><strong>语法</strong>: <code>qq rd, rs1, rs2, #imm</code></p>
+<p><strong>语义</strong>: <code>rd = rs1 * rs2 + rs1 * imm</code></p>
+<p><strong>延迟</strong>: 3 周期</p>
+<p><strong>应用</strong>: 复数乘加、模运算基础原语</p>
+<h2 id="qft-量子傅里叶变换">3.2 QFT — 量子傅里叶变换</h2>
+<p><strong>语法</strong>: <code>qft rd, rs1</code></p>
+<p><strong>语义</strong>: 对 rs1 应用 8 阶 QFT, 结果写入 rd</p>
+<p><strong>延迟</strong>: 8 周期</p>
+<p><strong>应用</strong>: Shor 算法、量子相位估计</p>
+<h2 id="qwt-量子小波变换">3.3 QWT — 量子小波变换</h2>
+<p><strong>语法</strong>: <code>qwt rd, rs1</code></p>
+<p><strong>语义</strong>: <code>rd = (rs1 XOR (rs1 &gt;&gt; 1)) * 0x45</code></p>
+<p><strong>延迟</strong>: 6 周期</p>
+<p><strong>应用</strong>: 时频局部化、特征提取</p>
+<h2 id="qent-量子纠缠">3.4 QENT — 量子纠缠</h2>
+<p><strong>语法</strong>: <code>qent rd, rs1, rs2</code></p>
+<p><strong>语义</strong>: <code>rd = rs1 XOR rs2</code> (Bell 态构造基础)</p>
+<p><strong>延迟</strong>: 2 周期</p>
+<p><strong>应用</strong>: 量子纠缠对制备</p>
+<hr />
+<h1 id="wop-波场操作">4. WOP: 波场操作</h1>
+<h2 id="wconv-干涉卷积">4.1 WCONV — 干涉卷积</h2>
+<p><strong>语法</strong>: <code>wconv rd, rs1, rs2, [#imm]</code></p>
+<p><strong>语义</strong>: 对 rs1 与 rs2 做 1D 卷积 (默认 3-tap)</p>
+<p><strong>延迟</strong>: 4 周期</p>
+<p><strong>应用</strong>: 卷积神经网络、信号滤波</p>
+<h2 id="watt-复域自注意力">4.2 WATT — 复域自注意力</h2>
+<p><strong>语法</strong>: <code>watt rd, rs1, rs2</code></p>
+<p><strong>语义</strong>: <code>rd = softmax(rs1 · rs2* / √d) · rs2</code> (Q@K^T·V)</p>
+<p><strong>延迟</strong>: 8 周期</p>
+<p><strong>应用</strong>: Transformer 核心</p>
+<h2 id="wpool-频域池化">4.3 WPOOL — 频域池化</h2>
+<p><strong>语法</strong>: <code>wpool rd, rs1, #mode</code></p>
+<p><strong>mode</strong>: 0=MAX, 1=AVG, 2=MIN</p>
+<p><strong>延迟</strong>: 3 周期</p>
+<h2 id="wnorm-归一化">4.4 WNORM — 归一化</h2>
+<p><strong>语法</strong>: <code>wnorm rd, rs1</code></p>
+<p><strong>语义</strong>: <code>rd = rs1 / ‖rs1‖</code> (L2 归一化)</p>
+<p><strong>延迟</strong>: 2 周期</p>
+<hr />
+<h1 id="mop-专家矩阵操作">5. MOP: 专家/矩阵操作</h1>
+<h2 id="msp-moe-分片池">5.1 MSP — MoE 分片池</h2>
+<p><strong>语法</strong>: <code>msp rd, rs1, #imm</code></p>
+<p><strong>语义</strong>: 将 rs1 的低 8 位作为分片索引, imm 作为分片基址</p>
+<p><strong>延迟</strong>: 5 周期</p>
+<h2 id="mrt-moe-路由">5.2 MRT — MoE 路由</h2>
+<p><strong>语法</strong>: <code>mrt rd, rs1, #imm</code></p>
+<p><strong>语义</strong>: <code>route = rs1 % 8</code>, <code>rd = (route &lt;&lt; 8) | imm</code></p>
+<p><strong>延迟</strong>: 4 周期</p>
+<h2 id="mac-矩阵乘加">5.3 MAC — 矩阵乘加</h2>
+<p><strong>语法</strong>: <code>mac rd, rs1, rs2</code></p>
+<p><strong>语义</strong>: <code>acc += rs1 * rs2</code>, <code>rd = acc[31:0]</code></p>
+<p><strong>延迟</strong>: 12 周期</p>
+<h2 id="mma-矩阵-矩阵乘加">5.4 MMA — 矩阵-矩阵乘加</h2>
+<p><strong>语法</strong>: <code>mma rd, rs1, rs2, #imm</code></p>
+<p><strong>语义</strong>: <code>acc += (rs1 * rs2) * imm</code>, <code>rd = acc[31:0]</code></p>
+<p><strong>延迟</strong>: 16 周期</p>
+<hr />
+<h1 id="top-隧穿操作">6. TOP: 隧穿操作</h1>
+<h2 id="ttc-时序隧穿控制">6.1 TTC — 时序隧穿控制</h2>
+<p><strong>语法</strong>: <code>ttc rd, #imm</code></p>
+<p><strong>语义</strong>: 设定隧穿通道的时间窗口</p>
+<p><strong>延迟</strong>: 6 周期</p>
+<h2 id="qtm-量子隧穿测量">6.2 QTM — 量子隧穿测量</h2>
+<p><strong>语法</strong>: <code>qtm rd, rs1</code></p>
+<p><strong>语义</strong>: 测量 rs1 的波场幅值, 写入 rd</p>
+<p><strong>延迟</strong>: 10 周期</p>
+<h2 id="qtunn-量子隧穿">6.3 QTUNN — 量子隧穿</h2>
+<p><strong>语法</strong>: <code>qtunn rd, rs1, rs2, #imm</code></p>
+<p><strong>语义</strong>: 跨地址空间读写 (eMRAM 跨 Tier)</p>
+<p><strong>延迟</strong>: 8 周期</p>
+<hr />
+<h1 id="sys-系统操作">7. SYS: 系统操作</h1>
+<h2 id="barrier-屏障同步">7.1 BARRIER — 屏障同步</h2>
+<p><strong>语法</strong>: <code>barrier</code></p>
+<p><strong>语义</strong>: 等待所有 PCU 完成当前指令, 用于跨 PCU 同步</p>
+<p><strong>延迟</strong>: 1 周期 (实际等待可能 &gt;1)</p>
+<h2 id="nop-空操作">7.2 NOP — 空操作</h2>
+<p><strong>语法</strong>: <code>nop</code></p>
+<p><strong>延迟</strong>: 1 周期</p>
+<h2 id="hlt-停机">7.3 HLT — 停机</h2>
+<p><strong>语法</strong>: <code>hlt</code></p>
+<p><strong>延迟</strong>: 1 周期</p>
+<hr />
+<h1 id="寄存器约定">8. 寄存器约定</h1>
+<h2 id="寄存器组">8.1 寄存器组</h2>
+<pre><code>x0      : zero (硬连线 0)
+x1-x31  : 32 个标量寄存器 (i64)
+f0-f31  : 32 个复数寄存器 (ψ = a + bi, 共 64 字节)
+m0-m15  : 16 个矩阵寄存器 (4096 字节 / 128×128 wave)
+v0-v7   : 8 个向量寄存器 (可变长, 1KB-1MB)
+
+PC      : 程序计数器
+STATE   : 量子态寄存器 (不可直接访问)</code></pre>
+<h2 id="调用约定-扩展-risc-v-psabi">8.2 调用约定 (扩展 RISC-V psABI)</h2>
+<div class="sourceCode" id="cb3"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> QIS_WaveReg <span class="op">{</span> <span class="dt">complex</span><span class="op">&lt;</span><span class="dt">double</span><span class="op">&gt;</span> v<span class="op">[</span><span class="dv">128</span><span class="op">];</span> <span class="op">};</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> QIS_State <span class="op">{</span> <span class="co">/* 量子态 */</span> <span class="op">};</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> qis_function<span class="op">(</span>QIS_WaveReg<span class="op">*</span> a0<span class="op">,</span> <span class="dt">int</span> a1<span class="op">,</span> QIS_State<span class="op">*</span> a2<span class="op">);</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">// a0-a7: 8 个波场寄存器</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">// t0-t6: 临时 (调用者保存)</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">// s0-s11: 保存 (被调用者保存)</span></span></code></pre></div>
+<hr />
+<h1 id="内存模型">9. 内存模型</h1>
+<h2 id="bit-虚拟地址">9.1 48-bit 虚拟地址</h2>
+<pre><code>[Tier 2bit | PCU_ID 8bit | Offset 38bit]
+
+Tier:
+  00 = L1 eMRAM (本地 PCU, 64KB, 2ns)
+  01 = L2 eMRAM (近邻, 1MB, 5ns)
+  10 = L3 eMRAM (全局, 256GB, 20ns)
+  11 = Stream eMRAM (跨片, 2-3ns via NoC)</code></pre>
+<h2 id="无缓存设计">9.2 无缓存设计</h2>
+<p><strong>特点</strong>: - 无 TLB, 无 cache miss - 所有访存有界延迟 (worst case 20ns) - 编程模型更简单, 适合实时系统</p>
+<hr />
+<h1 id="编程模型-qsl">10. 编程模型: QSL</h1>
+<h2 id="阶段编译">10.1 5 阶段编译</h2>
+<pre><code>QSL 源码 (text)
+  ↓ [Lexer/parser]
+AST  (抽象语法树)
+  ↓ [Type check]
+HIR  (高级中间表示)
+  ↓ [Opt: 常量折叠, DCE]
+MIR  (中级中间表示, 波场感知)
+  ↓ [QIS 指令选择]
+LIR  (低级 QIS 指令流)
+  ↓ [Reg alloc + emit]
+QIS  (二进制 .qis2)</code></pre>
+<h2 id="示例程序">10.2 示例程序</h2>
+<pre class="qsl"><code>// hello_wave.qs - VoiceCrane 推理
+fn forward(x: Wave[1024]) -&gt; Wave[1024] {
+    // 1. 嵌入 (QWT)
+    let h = qwt(x, dim=512);
+    
+    // 2. 多头自注意力 (WATT × 8)
+    let h8 = wmix(watt(h, h, h), watt(h, h, h));
+    
+    // 3. 专家路由 (MRT)
+    let expert = mrt(h8, n_experts=8);
+    
+    // 4. 量化感知 (MQX)
+    let y = mqx(expert, bits=4..8);
+    
+    // 5. 池化 (WPOOL)
+    pool(y, &quot;max&quot;)
+}
+
+fn main() {
+    let audio = tmr_read(0x00_0000, 1024);
+    let intent = forward(audio);
+    tmr_write(0x10_0000, intent);
+}</code></pre>
+<h2 id="标准库-qsl-stdlib">10.3 标准库 (QSL Stdlib)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>模块</th>
+<th>函数数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>qsl::wave</code></td>
+<td>24</td>
+<td>波场基础操作</td>
+</tr>
+<tr class="even">
+<td><code>qsl::attention</code></td>
+<td>12</td>
+<td>注意力机制</td>
+</tr>
+<tr class="odd">
+<td><code>qsl::moe</code></td>
+<td>8</td>
+<td>专家路由</td>
+</tr>
+<tr class="even">
+<td><code>qsl::tunnel</code></td>
+<td>16</td>
+<td>隧穿读写</td>
+</tr>
+<tr class="odd">
+<td><code>qsl::sync</code></td>
+<td>6</td>
+<td>屏障同步</td>
+</tr>
+<tr class="even">
+<td><code>qsl::quant</code></td>
+<td>18</td>
+<td>量化/反量化</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="验证与一致性测试">11. 验证与一致性测试</h1>
+<h2 id="三层验证套件">11.1 三层验证套件</h2>
+<pre><code>Layer 1: 指令语义一致性
+  - 18 条指令各 100 个测试向量
+  - Python reference vs RTL simulation
+  - 容差: &lt;1e-6 (复数)
+
+Layer 2: 端到端 pipeline
+  - 12 个标准 workload
+  - LLM 推理 / 图像分类 / 时序预测
+  - 容差: &lt;1% 性能 / &lt;0.1% 精度
+
+Layer 3: 互操作性
+  - 跨厂商实现一致性
+  - QIS → x86/DXBC/IP 三协议反向编译
+  - 字节级兼容</code></pre>
+<h2 id="开源实现">11.2 开源实现</h2>
+<table>
+<thead>
+<tr class="header">
+<th>组件</th>
+<th>语言</th>
+<th>仓库</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>参考编译器</td>
+<td>Python</td>
+<td><code>qsl-compiler-py</code></td>
+<td>已有</td>
+</tr>
+<tr class="even">
+<td>Rust 编译器</td>
+<td>Rust</td>
+<td><code>qslc/</code></td>
+<td>已有</td>
+</tr>
+<tr class="odd">
+<td>仿真器</td>
+<td>Python</td>
+<td><code>qis_sim.py</code></td>
+<td>已有</td>
+</tr>
+<tr class="even">
+<td>RTL Verilog</td>
+<td>Verilog</td>
+<td><code>cricket.v</code> 等</td>
+<td>已有</td>
+</tr>
+<tr class="odd">
+<td>性能分析器</td>
+<td>Python</td>
+<td><code>qis_perf/</code></td>
+<td>已有</td>
+</tr>
+<tr class="even">
+<td>标准库</td>
+<td>QSL</td>
+<td><code>qsl::</code></td>
+<td>已有</td>
+</tr>
+<tr class="odd">
+<td>测试套件</td>
+<td>Python</td>
+<td><code>test_*.py</code></td>
+<td>已有</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="与其他标准的关系">12. 与其他标准的关系</h1>
+<h2 id="risc-v-兼容性">12.1 RISC-V 兼容性</h2>
+<p>QIS-1 设计为 <strong>RISC-V International</strong> 的 Wave-V 扩展:</p>
+<pre><code>QIS-1 = RV64I + Xqis-wave-v1
+
+其中 Xqis-wave-v1 增加:
+- 32 个波场寄存器 f0..f31
+- 16 个矩阵寄存器 m0..m15
+- 8 个向量寄存器 v0..v7
+- 18 条自定义指令
+- 48-bit eMRAM 寻址模式</code></pre>
+<h2 id="ieee-标准化路径">12.2 IEEE 标准化路径</h2>
+<p>QIS-1 可作为 <strong>IEEE P3109</strong> (量子计算) 的波场扩展, 或独立申请 <strong>IEEE Pxxxx</strong> 标准。</p>
+<h2 id="与-mlcommons-集成">12.3 与 MLCommons 集成</h2>
+<p>可作为 MLPerf 基准的新工作负载类型 (WaveWorkload)。</p>
+<hr />
+<h1 id="安全性">13. 安全性</h1>
+<h2 id="边界检查">13.1 边界检查</h2>
+<ul>
+<li>48-bit 寻址空间无界外访问</li>
+<li>所有访存指令 (QTUNN) 含越界检测</li>
+</ul>
+<h2 id="屏障一致">13.2 屏障一致</h2>
+<ul>
+<li>BARRIER 指令保证跨 PCU 顺序一致</li>
+<li>量子态 (STATE) 不可被普通指令直接访问</li>
+</ul>
+<h2 id="异常处理">13.3 异常处理</h2>
+<ul>
+<li>未实现指令触发 ILLEGAL 异常</li>
+<li>屏障超时 (&gt;= 1ms) 触发 TIMEOUT 异常</li>
+</ul>
+<hr />
+<h1 id="性能特征">14. 性能特征</h1>
+<h2 id="实测数据-来自-qis_perf">14.1 实测数据 (来自 qis_perf)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>程序</th>
+<th>指令数</th>
+<th>周期</th>
+<th>IPC</th>
+<th>vs RISC-V</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>coverage_all</td>
+<td>25</td>
+<td>29</td>
+<td>0.862</td>
+<td>1.72x</td>
+</tr>
+<tr class="even">
+<td>hello_wave</td>
+<td>5</td>
+<td>9</td>
+<td>0.556</td>
+<td>1.11x</td>
+</tr>
+<tr class="odd">
+<td>demo_ewop</td>
+<td>1</td>
+<td>5</td>
+<td>0.200</td>
+<td>0.40x</td>
+</tr>
+<tr class="even">
+<td>平均 (混合)</td>
+<td>—</td>
+<td>—</td>
+<td>0.6-0.85</td>
+<td>1.2-1.7x</td>
+</tr>
+</tbody>
+</table>
+<h2 id="性能模型">14.2 性能模型</h2>
+<pre><code>性能 = 指令数 / (时钟周期)
+     = 指令数 / (流水线深度 + 停顿周期)
+     = IPC (理想 = 1.0)</code></pre>
+<p>QIS-1 5 级流水线可达 IPC ≥ 0.85 (无停顿)。</p>
+<hr />
+<h1 id="知识产权">15. 知识产权</h1>
+<h2 id="专利策略">15.1 专利策略</h2>
+<ul>
+<li>核心指令 (QQ/QWT/MRT) 申请 1 项基础专利</li>
+<li>编码格式 (变长) 申请 1 项</li>
+<li>寻址模式 (48-bit) 申请 1 项</li>
+<li>合计 3 项核心专利 + 若干外围</li>
+</ul>
+<h2 id="开源策略">15.2 开源策略</h2>
+<ul>
+<li>规范文档: Creative Commons BY 4.0</li>
+<li>参考实现: Apache 2.0</li>
+<li>测试套件: MIT</li>
+<li>商业实现需获得授权 (RAND 条款)</li>
+</ul>
+<hr />
+<h1 id="后续工作">16. 后续工作</h1>
+<h2 id="标准路线">16.1 标准路线</h2>
+<table>
+<thead>
+<tr class="header">
+<th>阶段</th>
+<th>时间</th>
+<th>里程碑</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M1-M2</td>
+<td>W1-W8</td>
+<td>草案 v0.5 (内部)</td>
+</tr>
+<tr class="even">
+<td>M3</td>
+<td>W9-W12</td>
+<td>公开发布 v0.9 (GitHub)</td>
+</tr>
+<tr class="odd">
+<td>M4</td>
+<td>W13-W16</td>
+<td>社区评审 (3 家以上机构)</td>
+</tr>
+<tr class="even">
+<td>M5</td>
+<td>W17-W24</td>
+<td>提交 RISC-V International</td>
+</tr>
+<tr class="odd">
+<td>M6</td>
+<td>W25-W40</td>
+<td>标准化流程 (Task Group 评审)</td>
+</tr>
+<tr class="even">
+<td>M7</td>
+<td>W41-W48</td>
+<td>正式批准为 v1.0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="工具链完善">16.2 工具链完善</h2>
+<ul class="task-list">
+<li><input type="checkbox" disabled></input>
+LLVM 后端 (<code>-march=rv64ixqiswave</code>)</li>
+<li><input type="checkbox" disabled></input>
+GCC 后端</li>
+<li><input type="checkbox" disabled></input>
+GDB 调试插件</li>
+<li><input type="checkbox" disabled></input>
+性能分析器 (qis-perf, 已有 v0.1.0)</li>
+<li><input type="checkbox" disabled></input>
+形式化验证 (Coq/Isabelle 规范)</li>
+<li><input type="checkbox" disabled></input>
+教学视频 (B 站/YouTube)</li>
+</ul>
+<hr />
+<h1 id="附录-a-指令编码详情">附录 A: 指令编码详情</h1>
+<h2 id="a.1-32-bit-标准编码">A.1 32-bit 标准编码</h2>
+<pre><code>[31:18] imm(14) [17:14] rs2(4) [13:10] rs1(4) [9:6] rd(4) [5:0] op(6)</code></pre>
+<h2 id="a.2-64-bit-扩展编码-qop-大立即数">A.2 64-bit 扩展编码 (QOP 大立即数)</h2>
+<pre><code>[63:32] imm_ext(32) [31:18] imm(14) [17:14] rs2(4) [13:10] rs1(4) [9:6] rd(4) [5:0] op(6)</code></pre>
+<h2 id="a.3-变长编码规则">A.3 变长编码规则</h2>
+<ul>
+<li>4-bit: SYS 族</li>
+<li>8-bit: QOP 基础</li>
+<li>16-bit: WOP 基础</li>
+<li>32-bit: MOP 基础</li>
+<li>64-bit+: TOP/复杂操作</li>
+</ul>
+<hr />
+<h1 id="附录-b-错误码">附录 B: 错误码</h1>
+<table>
+<thead>
+<tr class="header">
+<th>码</th>
+<th>名称</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0x01</td>
+<td>ILLEGAL</td>
+<td>非法指令</td>
+</tr>
+<tr class="even">
+<td>0x02</td>
+<td>ALIGN</td>
+<td>地址未对齐</td>
+</tr>
+<tr class="odd">
+<td>0x04</td>
+<td>ACCESS</td>
+<td>访问违例</td>
+</tr>
+<tr class="even">
+<td>0x08</td>
+<td>TIMEOUT</td>
+<td>屏障超时</td>
+</tr>
+<tr class="odd">
+<td>0x10</td>
+<td>OVERFLOW</td>
+<td>量子态溢出</td>
+</tr>
+<tr class="even">
+<td>0x20</td>
+<td>QSTATE</td>
+<td>量子态错误</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="附录-c-参考资源">附录 C: 参考资源</h1>
+<h2 id="c.1-工具">C.1 工具</h2>
+<ul>
+<li>编译器: <code>qslc/</code>, <code>qsl_compiler.py</code></li>
+<li>仿真器: <code>qis_debugger.py</code>, <code>qis_sim*.py</code></li>
+<li>性能分析: <code>qis_perf/</code></li>
+<li>RTL: <code>cricket.v</code>, <code>dewdrop.v</code></li>
+</ul>
+<h2 id="c.2-论文">C.2 论文</h2>
+<ul>
+<li>[1] WeaveSummer 架构总览, 2026</li>
+<li>[2] 波域统一表示, MICRO 2025</li>
+<li>[3] QIS 指令集设计哲学, ISCA 2025</li>
+</ul>
+<h2 id="c.3-github">C.3 GitHub</h2>
+<ul>
+<li>仓库: <code>github.com/weavesummer/qis-spec</code></li>
+<li>组织: <code>github.com/weavesummer</code></li>
+</ul>
+<hr />
+<h1 id="版本历史">版本历史</h1>
+<table>
+<thead>
+<tr class="header">
+<th>版本</th>
+<th>日期</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v0.1</td>
+<td>2025-09</td>
+<td>内部草案</td>
+</tr>
+<tr class="even">
+<td>v0.5</td>
+<td>2025-12</td>
+<td>内部评审</td>
+</tr>
+<tr class="odd">
+<td>v0.9</td>
+<td>2026-03</td>
+<td>公开 v0.9 (GitHub)</td>
+</tr>
+<tr class="even">
+<td><strong>v1.0</strong></td>
+<td><strong>2026-06</strong></td>
+<td><strong>本版本, 提交标准化</strong></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

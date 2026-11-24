@@ -1,0 +1,110 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/apqi_spec.py",
+  "insn_table": [
+    {
+      "mnemonic": "INJQ",
+      "family": "INJ",
+      "opcode": 160,
+      "fields": "imm[23:0] 量子态注入 QIP-0",
+      "cycles": 1
+    },
+    {
+      "mnemonic": "INJPH",
+      "family": "INJ",
+      "opcode": 161,
+      "fields": "w[23:21] 波长档；imm[20:0] 光子数",
+      "cycles": 2
+    },
+    {
+      "mnemonic": "INJSP",
+      "family": "INJ",
+      "opcode": 162,
+      "fields": "p[23:21] 脉冲形；imm[20:0] 电流参数",
+      "cycles": 1
+    },
+    {
+      "mnemonic": "INJTP",
+      "family": "INJ",
+      "opcode": 163,
+      "fields": "f[23:21] Rabi 档；imm[20:0] 脉宽",
+      "cycles": 2
+    },
+    {
+      "mnemonic": "INJCL",
+      "family": "INJ",
+      "opcode": 164,
+      "fields": "清注入状态",
+      "cycles": 1
+    },
+    {
+      "mnemonic": "INJRD",
+      "family": "INJ",
+      "opcode": 165,
+      "fields": "a[23:16] 回读目标；imm[15:0] 保留",
+      "cycles": 3
+    },
+    {
+      "mnemonic": "CFGW",
+      "family": "CFG",
+      "opcode": 176,
+      "fields": "a[23:16] 地址；d[15:0] 配置数据",
+      "cycles": 2
+    },
+    {
+      "mnemonic": "CFGR",
+      "family": "CFG",
+      "opcode": 177,
+      "fields": "a[23:16] 地址",
+      "cycles": 2
+    },
+    {
+      "mnemonic": "CFGP",
+      "family": "CFG",
+      "opcode": 178,
+      "fields": "s[23:22] 单元；t[19:16] 类型；p[15:0] STT 参数",
+      "cycles": 3
+    },
+    {
+      "mnemonic": "CFGD",
+      "family": "CFG",
+      "opcode": 179,
+      "fields": "m[9:8] 调试模式",
+      "cycles": 1
+    }
+  ],
+  "reg_map": {
+    "0x00 APQI_INJ_CTL": "端口[7:0] 操作[15:8] 域[23:16] 使能[31:24]",
+    "0x04 APQI_INJ_DATA0": "注入数据低[31:0]",
+    "0x08 APQI_INJ_DATA1": "注入数据高[31:0]",
+    "0x0C APQI_INJ_STAT": "完成[7:0] 错误[15:8] 保真度档[23:16]",
+    "0x10 APQI_PTBA_CFG": "4×2bit 势垒状态[31:0]",
+    "0x14 APQI_PTBA_PROG": "单元[1:0] 类型[7:4] 电流参数[31:16]",
+    "0x18 APQI_CFG_ADDR": "配置地址[31:0]",
+    "0x1C APQI_CFG_DATA": "配置数据[31:0]",
+    "0x20 APQI_CFG_CTL": "写[0] 激活[1] 回滚[2] 锁定[3]",
+    "0x24 APQI_DBG_CTL": "链选[1:0] 模式[3:2] 断点号[8:4]",
+    "0x28 APQI_DBG_DATA": "调试读写[31:0]",
+    "0x2C APQI_TRACE_CTL": "触发[15:0] 深度[23:16]"
+  },
+  "chains": {
+    "chainA_scan": {
+      "bits": 180992,
+      "t_115k_s": 17.7,
+      "t_1M_s": 2.04
+    },
+    "chainB_cfg": {
+      "bits": 2097152,
+      "t_115k_s": 204.8,
+      "t_1M_s": 23.6
+    },
+    "chainC_trace": {
+      "bits": 4194304,
+      "t_115k_s": 409.6,
+      "t_1M_s": 47.2
+    }
+  },
+  "config_image": {
+    "bytes": 262192,
+    "crc32_hex": "2144DF1C"
+  }
+}

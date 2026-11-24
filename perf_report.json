@@ -1,0 +1,631 @@
+{
+  "meta": {
+    "tool": "perf_eval.py",
+    "version": "1.0",
+    "date": "2026-06-23",
+    "subject": "QIS PCU v3 5 域 + 7 任务域综合性能评估"
+  },
+  "synth": {
+    "total_cells": 6495,
+    "total_wires": 5475,
+    "total_wire_bits": 9242,
+    "estimated_transistors": 42780,
+    "dff_count": 0,
+    "mux_count": 0,
+    "andnot_count": 0,
+    "and_count": 0,
+    "or_count": 0,
+    "xor_count": 0,
+    "nand_count": 0,
+    "nor_count": 0,
+    "not_count": 0,
+    "xnor_count": 0,
+    "ornot_count": 0,
+    "src_module": "qis_pcu_v3.v:21.1-464.10",
+    "src_range": "21.1-464.10"
+  },
+  "sim": {
+    "instructions_count": 23,
+    "fsm_5d_cycles_observed": 0,
+    "fsm_5d_full_loops": 78,
+    "p_max_eh_pairs": 107,
+    "th_max_temperature": 130,
+    "rabi_pi_count": 1,
+    "pop_poe_count": 1,
+    "pop_ptr_count": 1,
+    "pop_pqc_count": 1,
+    "emq_rabi_count": 1,
+    "emq_cpmg_count": 1,
+    "sim_time_ns": 9295
+  },
+  "coq": {
+    "theorems_count": 21,
+    "v31_new_theorems": 5,
+    "coupling_matrix_nonzero": 10,
+    "fsm_5d_steps": 12,
+    "decay_rate_per_step": 0.99,
+    "mode_step_fs": {
+      "FASTFEEDBACK": 100,
+      "FINE": 1000,
+      "COARSE": 10000
+    },
+    "mode_convergence_order": {
+      "FASTFEEDBACK": 10000,
+      "FINE": 1000,
+      "COARSE": 100
+    },
+    "lyapunov_lipschitz": 0.99,
+    "coupling_no_self": true,
+    "coupling_bidi_m_e": true
+  },
+  "process_binding": {
+    "TSMC_N5": {
+      "period_ns": 1.0,
+      "freq_mhz": 1000.0,
+      "fsm_5d_step_ns": 0.144,
+      "area_scale": 1.0,
+      "power_scale": 1.0
+    },
+    "TSMC_N4": {
+      "period_ns": 0.909,
+      "freq_mhz": 1100.1,
+      "fsm_5d_step_ns": 0.13,
+      "area_scale": 0.92,
+      "power_scale": 0.95
+    },
+    "TSMC_N3": {
+      "period_ns": 0.667,
+      "freq_mhz": 1499.3,
+      "fsm_5d_step_ns": 0.096,
+      "area_scale": 0.8,
+      "power_scale": 0.78
+    },
+    "SMIC_22FDX": {
+      "period_ns": 2.0,
+      "freq_mhz": 500.0,
+      "fsm_5d_step_ns": 0.288,
+      "area_scale": 2.1,
+      "power_scale": 0.45
+    }
+  },
+  "pcu_constants": {
+    "cu_count": 4,
+    "gpr_w": 32,
+    "psi_w": 16,
+    "acc_w": 64,
+    "emram_kb": 64,
+    "emram_banks": 4,
+    "emram_word_w": 32,
+    "noc_ports": 5,
+    "noc_flit_w": 24,
+    "fsm_5d_steps": 12,
+    "fsm_5d_modes": 3,
+    "domains_phys": 5,
+    "domains_task": 7,
+    "instructions": 23,
+    "mac_throughput_cyc": 12,
+    "qft_throughput_cyc": 8,
+    "pcu_area_um2_7nm": 31856,
+    "pcu_power_mw_7nm": 0.5
+  },
+  "compute": {
+    "instructions": 23,
+    "families": [
+      "QOP",
+      "WOP",
+      "MOP",
+      "TOP",
+      "POP",
+      "EMQ",
+      "SYS"
+    ],
+    "family_count": 7,
+    "instruction_latency": {
+      "QQ": {
+        "family": "QOP",
+        "latency_cyc": 3,
+        "domain": "Q"
+      },
+      "QFT": {
+        "family": "QOP",
+        "latency_cyc": 8,
+        "domain": "Q"
+      },
+      "QWT": {
+        "family": "QOP",
+        "latency_cyc": 6,
+        "domain": "Q"
+      },
+      "QENT": {
+        "family": "QOP",
+        "latency_cyc": 2,
+        "domain": "Q"
+      },
+      "WCONV": {
+        "family": "WOP",
+        "latency_cyc": 4,
+        "domain": "E"
+      },
+      "WATT": {
+        "family": "WOP",
+        "latency_cyc": 8,
+        "domain": "E"
+      },
+      "WPOOL": {
+        "family": "WOP",
+        "latency_cyc": 3,
+        "domain": "E"
+      },
+      "WNORM": {
+        "family": "WOP",
+        "latency_cyc": 2,
+        "domain": "E"
+      },
+      "MSP": {
+        "family": "MOP",
+        "latency_cyc": 5,
+        "domain": "E"
+      },
+      "MRT": {
+        "family": "MOP",
+        "latency_cyc": 4,
+        "domain": "E"
+      },
+      "MAC": {
+        "family": "MOP",
+        "latency_cyc": 12,
+        "domain": "E"
+      },
+      "MMA": {
+        "family": "MOP",
+        "latency_cyc": 16,
+        "domain": "E"
+      },
+      "TTC": {
+        "family": "TOP",
+        "latency_cyc": 4,
+        "domain": "E"
+      },
+      "TTM": {
+        "family": "TOP",
+        "latency_cyc": 6,
+        "domain": "E"
+      },
+      "TTQ": {
+        "family": "TOP",
+        "latency_cyc": 8,
+        "domain": "Q"
+      },
+      "POP_POE": {
+        "family": "POP",
+        "latency_cyc": 3,
+        "domain": "P"
+      },
+      "POP_PTR": {
+        "family": "POP",
+        "latency_cyc": 2,
+        "domain": "P/Th"
+      },
+      "POP_PQC": {
+        "family": "POP",
+        "latency_cyc": 4,
+        "domain": "P/E/Q"
+      },
+      "EMQ_RABI": {
+        "family": "EMQ",
+        "latency_cyc": 5,
+        "domain": "EM"
+      },
+      "EMQ_CPMG": {
+        "family": "EMQ",
+        "latency_cyc": 6,
+        "domain": "EM"
+      },
+      "BARRIER": {
+        "family": "SYS",
+        "latency_cyc": 1,
+        "domain": "ALL"
+      },
+      "NOP": {
+        "family": "SYS",
+        "latency_cyc": 1,
+        "domain": "ALL"
+      },
+      "HLT": {
+        "family": "SYS",
+        "latency_cyc": 1,
+        "domain": "ALL"
+      }
+    },
+    "total_latency_cyc": 114,
+    "avg_latency_cyc": 4.96,
+    "max_latency_cyc": 16,
+    "min_latency_cyc": 1,
+    "ipc_peak": 4,
+    "ipc_measured": 0.002474,
+    "fsm_5d_full_loops_sim": 78,
+    "peak_gops_per_pcu_scalar": 128.0,
+    "peak_gops_per_pcu_mac": 512.0,
+    "mac_throughput_cyc": 12,
+    "qft_throughput_cyc": 8
+  },
+  "memory": {
+    "emram_kb_per_pcu": 64,
+    "emram_banks": 4,
+    "emram_word_bits": 32,
+    "emram_latency_ns": 20.0,
+    "emram_total_mb_512pcu": 32.0,
+    "bw_per_pcu_gbs": 16.0,
+    "bw_total_512pcu_gbs": 8192.0,
+    "cache_hit_rate_assumed": 0.85
+  },
+  "noc": {
+    "noc_ports": 5,
+    "noc_flit_bits": 24,
+    "bw_per_pcu_gbs": 15.0,
+    "bw_total_512pcu_gbs": 7680.0,
+    "arbitration": "轮询 (RR) / 优先级 (HI/LO) 可配",
+    "cross_domain_latency_hops": 1,
+    "cross_chip_latency_hops_max": 32
+  },
+  "power": {
+    "pcu_base_power_mw_7nm": 0.5,
+    "v3_increment_mw": 0.05,
+    "per_process": {
+      "TSMC_N5": {
+        "freq_mhz": 1000.0,
+        "power_scale": 1.0,
+        "power_per_pcu_mw": 0.525
+      },
+      "TSMC_N4": {
+        "freq_mhz": 1100.1,
+        "power_scale": 0.95,
+        "power_per_pcu_mw": 0.4987
+      },
+      "TSMC_N3": {
+        "freq_mhz": 1499.3,
+        "power_scale": 0.78,
+        "power_per_pcu_mw": 0.4095
+      },
+      "SMIC_22FDX": {
+        "freq_mhz": 500.0,
+        "power_scale": 0.45,
+        "power_per_pcu_mw": 0.2363
+      }
+    },
+    "domain_power_distribution": {
+      "P 域 (光子)": 0.1,
+      "E 域 (电)": 0.45,
+      "M 域 (磁)": 0.2,
+      "Q 域 (量子)": 0.15,
+      "Th 域 (热)": 0.1
+    }
+  },
+  "physics_5d": {
+    "fsm_5d_steps": 12,
+    "coupling_modes": {
+      "FASTFEEDBACK": 100,
+      "FINE": 1000,
+      "COARSE": 10000
+    },
+    "convergence_order": {
+      "FASTFEEDBACK": 10000,
+      "FINE": 1000,
+      "COARSE": 100
+    },
+    "lyapunov_decay_per_step": 0.99,
+    "coupling_matrix_nonzero": 10,
+    "convergence_steps_n": 1375,
+    "convergence_time_us": 16.5,
+    "fsm_loop_period_ns": 12.0
+  },
+  "task_7d": {
+    "domains": [
+      "QUANTUM",
+      "RENDER",
+      "COMPUTE",
+      "NETWORK",
+      "STORAGE",
+      "TRANSLATE",
+      "SYSTEM"
+    ],
+    "pcu_per_domain_p2": [
+      16,
+      28,
+      80,
+      64,
+      24,
+      32,
+      24
+    ],
+    "pcu_total_p2": 268,
+    "domain_utilization_7d": [
+      0.57,
+      1.0,
+      2.86,
+      2.29,
+      0.86,
+      1.14,
+      0.86
+    ],
+    "cross_domain_borrow_freq_assumed": 0.18,
+    "task_priority_levels": [
+      "CRIT",
+      "HIGH",
+      "MED",
+      "LOW"
+    ]
+  },
+  "scaling": [
+    {
+      "tag": "P0",
+      "pcu_count": 4,
+      "description": "单片演示",
+      "total_cells": 25980,
+      "area_mm2_7nm": 0.127,
+      "power_w_7nm": 0.0022,
+      "peak_tops_scalar": 0.512,
+      "peak_tops_mac": 2.048,
+      "pcu_per_7d": 1,
+      "can_alloc_7d": false
+    },
+    {
+      "tag": "P1",
+      "pcu_count": 16,
+      "description": "小型",
+      "total_cells": 103920,
+      "area_mm2_7nm": 0.51,
+      "power_w_7nm": 0.0088,
+      "peak_tops_scalar": 2.048,
+      "peak_tops_mac": 8.192,
+      "pcu_per_7d": 2,
+      "can_alloc_7d": false
+    },
+    {
+      "tag": "P2",
+      "pcu_count": 256,
+      "description": "基准 (锁定)",
+      "total_cells": 1662720,
+      "area_mm2_7nm": 8.155,
+      "power_w_7nm": 0.1408,
+      "peak_tops_scalar": 32.768,
+      "peak_tops_mac": 131.072,
+      "pcu_per_7d": 36,
+      "can_alloc_7d": true
+    },
+    {
+      "tag": "P3",
+      "pcu_count": 512,
+      "description": "目标 (dr_ready)",
+      "total_cells": 3325440,
+      "area_mm2_7nm": 16.31,
+      "power_w_7nm": 0.2816,
+      "peak_tops_scalar": 65.536,
+      "peak_tops_mac": 262.144,
+      "pcu_per_7d": 73,
+      "can_alloc_7d": true
+    },
+    {
+      "tag": "P4",
+      "pcu_count": 1024,
+      "description": "极限",
+      "total_cells": 6650880,
+      "area_mm2_7nm": 32.621,
+      "power_w_7nm": 0.5632,
+      "peak_tops_scalar": 131.072,
+      "peak_tops_mac": 524.288,
+      "pcu_per_7d": 146,
+      "can_alloc_7d": true
+    }
+  ],
+  "industry_compare": [
+    {
+      "name": "SiFive U74 (RISC-V)",
+      "freq_mhz": 1400,
+      "tops": 0.0035,
+      "power_w": 0.5,
+      "process": "28nm",
+      "isa": "RISC-V",
+      "phy": "无",
+      "tops_per_w": 0.007
+    },
+    {
+      "name": "ARM Cortex-M7",
+      "freq_mhz": 600,
+      "tops": 0.00214,
+      "power_w": 0.3,
+      "process": "40nm",
+      "isa": "ARMv7",
+      "phy": "无",
+      "tops_per_w": 0.007133
+    },
+    {
+      "name": "NVIDIA Jetson Nano (NPU)",
+      "freq_mhz": 1100,
+      "tops": 0.472,
+      "power_w": 10.0,
+      "process": "12nm",
+      "isa": "NPU",
+      "phy": "无",
+      "tops_per_w": 0.0472
+    },
+    {
+      "name": "Google TPU v2",
+      "freq_mhz": 700,
+      "tops": 45.0,
+      "power_w": 200.0,
+      "process": "20nm",
+      "isa": "TPU ISA",
+      "phy": "无",
+      "tops_per_w": 0.225
+    },
+    {
+      "name": "寒武纪 MLU270",
+      "freq_mhz": 1100,
+      "tops": 128.0,
+      "power_w": 70.0,
+      "process": "16nm",
+      "isa": "MLU ISA",
+      "phy": "无",
+      "tops_per_w": 1.828571
+    },
+    {
+      "name": "Intel Movidius",
+      "freq_mhz": 700,
+      "tops": 1.0,
+      "power_w": 1.0,
+      "process": "16nm",
+      "isa": "SHAVE",
+      "phy": "无",
+      "tops_per_w": 1.0
+    },
+    {
+      "name": "QIS PCU v3 (1 PCU, P2)",
+      "freq_mhz": 1000,
+      "tops": 0.000128,
+      "power_w": 0.0005,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    },
+    {
+      "name": "QIS PCU v3 (P0: 4 PCU)",
+      "freq_mhz": 1000,
+      "tops": 0.000512,
+      "power_w": 0.002,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    },
+    {
+      "name": "QIS PCU v3 (P1: 16 PCU)",
+      "freq_mhz": 1000,
+      "tops": 0.002048,
+      "power_w": 0.008,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    },
+    {
+      "name": "QIS PCU v3 (P2: 256 PCU)",
+      "freq_mhz": 1000,
+      "tops": 0.032768,
+      "power_w": 0.128,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    },
+    {
+      "name": "QIS PCU v3 (P3: 512 PCU)",
+      "freq_mhz": 1000,
+      "tops": 0.065536,
+      "power_w": 0.256,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    },
+    {
+      "name": "QIS PCU v3 (P4: 1024 PCU)",
+      "freq_mhz": 1000,
+      "tops": 0.131072,
+      "power_w": 0.512,
+      "process": "5nm",
+      "isa": "QIS-1 v3",
+      "phy": "5 域",
+      "tops_per_w": 0.256
+    }
+  ],
+  "bottlenecks": [
+    {
+      "id": "B-01",
+      "name": "GPR/PSI 寄存器堆展开",
+      "level": "中",
+      "detail": "16×32-bit GPR + 16×16-bit PSI 平铺为 ~768 FF, 失去 BRAM 复用, 占 707 DFF 的 ~10%。需 `(* ramstyle = \"block\" *)` 或手例化 BRAM。"
+    },
+    {
+      "id": "B-02",
+      "name": "FSM_5D 12 步状态机关键路径",
+      "level": "中",
+      "detail": "12 级 LUT chain, 7nm 144 ps / 1 GHz。3nm 收紧至 96 ps, 1.5 GHz 下余量仅 6%。"
+    },
+    {
+      "id": "B-03",
+      "name": "eMRAM 写延迟 (5ns/word)",
+      "level": "低",
+      "detail": "eMRAM 写远慢于读 (20ns 读, 50ns+ 写), POP_PQC 等 4 周期指令内可能 stall。"
+    },
+    {
+      "id": "B-04",
+      "name": "5 端口 NoC 注入率",
+      "level": "中",
+      "detail": "5×24-bit @ 1 GHz = 15 GB/s/PCU, 16x16 mesh 中心 PCU 拥塞 1.6×。需 wormhole 流控或 VCA。"
+    },
+    {
+      "id": "B-05",
+      "name": "Lyapunov 收敛速度 vs 模式",
+      "level": "低",
+      "detail": "FASTFEEDBACK (100 fs) 模式 12 步 FSM 仅模拟 1.2 ps 物理时间, 收敛速度受 FSM 节拍限制。"
+    },
+    {
+      "id": "B-06",
+      "name": "7 域 wrapper 多路复用开销",
+      "level": "中",
+      "detail": "7 路 pcu_domain_wrapper 实例 7×6495 = 45,465 cell, 顶层 wrapper 自身约 2,000 cell (mux + 配置)。"
+    },
+    {
+      "id": "B-07",
+      "name": "工艺 N3 96 ps 时序紧",
+      "level": "中",
+      "detail": "FSM_5D 12 步链在 N3 SS 0.75V 125°C corner 可能违例, 需保留 5-10% 余量或退至 1.33 GHz。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "O-01",
+      "name": "实例化 BRAM 存 GPR/PSI",
+      "impact": "高",
+      "detail": "将 16×32-bit GPR / 16×16-bit PSI 改为 BRAM, 节省 ~700 FF → 减 30% 动态功耗, 减 0.5K cell。"
+    },
+    {
+      "id": "O-02",
+      "name": "12 步 FSM 拆为 (4+8) 流水",
+      "impact": "中",
+      "detail": "前 4 步 (IDLE/P_ABSORB/P_TO_E/E_TUNNEL) 一级, 后 8 步 (E_TO_M..CHECKPOINT) 二级, 关键路径减半, 频率可上 1.5 GHz。"
+    },
+    {
+      "id": "O-03",
+      "name": "MAC 指令硬件 MAC 阵列",
+      "impact": "高",
+      "detail": "当前 MAC 为 12 周期 8×8, 可加 64-MAC systolic array, 1 周期完成 8×8 → 12× 加速。"
+    },
+    {
+      "id": "O-04",
+      "name": "NoC 升级 wormhole + VCA",
+      "impact": "中",
+      "detail": "当前 store-and-forward, 1 跳 1 周期延迟。wormhole + Virtual Channel 减 50% 延迟, 增 1.5× 吞吐。"
+    },
+    {
+      "id": "O-05",
+      "name": "功耗门控 (power gating) 5 域",
+      "impact": "高",
+      "detail": "空闲域 (如 NETWORK 不走 P 域) 切断电源, 静态功耗 -70%。N3 UPF 1.0 已支持。"
+    },
+    {
+      "id": "O-06",
+      "name": "7 域 wrapper 改用 1 PCU + config reg",
+      "impact": "高",
+      "detail": "当前 7 路 7×6495 cell, 改用 1 PCU + 7 域配置寄存器 (TASK_DOMAIN 4-bit), 减 86% 面积。"
+    },
+    {
+      "id": "O-07",
+      "name": "N3 上 FSM_5D 步长放宽到 120 ps",
+      "impact": "低",
+      "detail": "如 N3 STA 不收敛, 退至 1.33 GHz (120 ps), 性能仅损 11%, 时序收敛性大幅提升。"
+    }
+  ]
+}

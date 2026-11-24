@@ -1,0 +1,278 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/weda_flow.py",
+  "stages": [
+    {
+      "id": "G0",
+      "name": "规格/ISA 摄取",
+      "status": "✅",
+      "evidence": "OP 宏 45 条；族 12：BRH,EMQ,HYBRID,LSU,MOP,POP,QOP,SCALAR,SEC,SYS,TOP,WOP",
+      "detail": "源 qis_pkg.vh；头注释声称 39 条/11 族（含 HYBRID 族时宏计数为 45——口径见对齐矩阵 A1/A2）"
+    },
+    {
+      "id": "G1",
+      "name": "前端/编译链盘点",
+      "status": "✅",
+      "evidence": "QSL 编译器 6 个；demo 源 14 个；Verilog 源 129 个",
+      "detail": "编译链资产齐备（14 文件编译通过为仓库既有记录）"
+    },
+    {
+      "id": "G2",
+      "name": "RTL 真实编译（依赖闭包 + iverilog）",
+      "status": "✅",
+      "evidence": "依赖闭包 12 文件（qis_pcu_v3.v + 子模块），include 目录 1 个；exit=0",
+      "detail": "真实编译通过（零错误）——闭包解析器自研实现"
+    },
+    {
+      "id": "G3",
+      "name": "综合统计摄取",
+      "status": "✅",
+      "evidence": "cells=6495 wires=5475 Yosys 模块=1",
+      "detail": "锚定：qis_pcu_v3 6,495 cells / 5,475 wires（仓库 MANIFEST 一致）"
+    },
+    {
+      "id": "G4",
+      "name": "DFT/ATPG 摄取",
+      "status": "✅",
+      "evidence": "扫描长度 707 DFF；patterns 1500；向量行 4502",
+      "detail": "覆盖率目标 ≥98%（设计目标，需扫描链完整）"
+    },
+    {
+      "id": "G5",
+      "name": "形式验证资产盘点",
+      "status": "✅",
+      "evidence": "qis_formal 资产 80；Coq 安装包 1",
+      "detail": "形式化证据链存在（qis_formal/），等价性证明为仓库既有记录"
+    },
+    {
+      "id": "G6",
+      "name": "回归仿真摄取",
+      "status": "✅",
+      "evidence": "total=240 passed=240 failed=0 耗时 27.070289373397827s",
+      "detail": "回归时间戳 2026-08-15 13:52:23"
+    },
+    {
+      "id": "G7",
+      "name": "布局数据摄取",
+      "status": "✅",
+      "evidence": "cells=7125 目标利用率=0.7 工艺=TSMC 7nm",
+      "detail": "布局数据（pdn_layout.json）可用；时序收敛为仓库既有记录"
+    },
+    {
+      "id": "G8",
+      "name": "PDN/电源网络摄取",
+      "status": "⚠️",
+      "evidence": "IR 压降=未建模（设计态）",
+      "detail": "目标 ≤5% VDD（08 章预算）；真实 PDN 签核需 foundry PDK"
+    },
+    {
+      "id": "G9",
+      "name": "物理验证（DRC/LVS/ERC）摄取",
+      "status": "✅",
+      "evidence": "DRC 检查 724993 全通过；LVS netlist=51200 pass=True",
+      "detail": "自研 DRC/LVS/ERC 通过（待 foundry 签核，仓库诚实标注）"
+    },
+    {
+      "id": "G10",
+      "name": "GDS 核验",
+      "status": "✅",
+      "evidence": "GDS v3=82.0 MB（存在）；工艺层 26 层（L18 PR 光刻胶层）",
+      "detail": ""
+    },
+    {
+      "id": "G11",
+      "name": "MDP/OPC（设计态）",
+      "status": "⚠️",
+      "evidence": "GDS→掩模数据接口已定义（13 章 §4）；WAP-1 CH-L/CH-B 未投产",
+      "detail": "物理掩模数据需 WAP-1 上线后生成（诚实标注：设计对齐，未制造）"
+    },
+    {
+      "id": "G12",
+      "name": "签核/流片包核验",
+      "status": "✅",
+      "evidence": "流片包 存在；22FDX $89.48/93.0% · N+1 $151.97/80.0%",
+      "detail": "22FDX $89.48/93%/10 周；N+1 $151.97/80%/14 周（含 mask 摊销，tapeout_budget 锚定）"
+    }
+  ],
+  "alignment": [
+    {
+      "id": "A1",
+      "claim": "ISA 指令数 39（v3.2）",
+      "claim_src": "qis_pkg.vh 头注释/README",
+      "actual": "45（OP_ 宏计数）",
+      "actual_src": "qis_pkg.vh 解析",
+      "status": "⚠️",
+      "note": "差异=HYBRID 族 6 条（HADD/HMUL/HMAC/HPACK/HUNPACK/H2LOG）未计入 39 条声明——建议 SSOT 修订或明确口径"
+    },
+    {
+      "id": "A2",
+      "claim": "指令族 11",
+      "claim_src": "qis_pkg.vh 头注释",
+      "actual": "12（含 HYBRID）",
+      "actual_src": "qis_pkg.vh 解析",
+      "status": "⚠️",
+      "note": "HYBRID 为第 12 族，需在 SSOT 中登记"
+    },
+    {
+      "id": "A3",
+      "claim": "PCU cells 6,495",
+      "claim_src": "MANIFEST/PERF_REPORT",
+      "actual": "6495",
+      "actual_src": "synth_v3_stat.txt",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A4",
+      "claim": "wires 5,475",
+      "claim_src": "MANIFEST",
+      "actual": "5475",
+      "actual_src": "synth_v3_stat.txt",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A5",
+      "claim": "扫描 DFF 707",
+      "claim_src": "atpg_stim.vec 头",
+      "actual": "707（stat 汇总 702）",
+      "actual_src": "atpg_stim.vec + synth_v3_stat.txt",
+      "status": "✅",
+      "note": "stat 汇总 702（666+27+4+5），707 含扫描 MUX 化 DFF——口径差异，非错误"
+    },
+    {
+      "id": "A6",
+      "claim": "ATPG patterns 1500",
+      "claim_src": "atpg_stim.vec 头",
+      "actual": "1500",
+      "actual_src": "atpg_stim.vec",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A7",
+      "claim": "DRC 0 违规 / 724,993 检查",
+      "claim_src": "PRODUCT_SUMMARY",
+      "actual": "724993 检查全通过",
+      "actual_src": "drc_report.md",
+      "status": "✅",
+      "note": "自研 DRC，待 foundry 签核"
+    },
+    {
+      "id": "A8",
+      "claim": "LVS 51,200 单元匹配",
+      "claim_src": "PRODUCT_SUMMARY",
+      "actual": "netlist=51200 pass=True",
+      "actual_src": "lvs_erc_report.json",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A9",
+      "claim": "MTJ 直径 70nm（22FDX）",
+      "claim_src": "design_spec.md",
+      "actual": "70 nm",
+      "actual_src": "design_spec.md",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A10",
+      "claim": "工艺层 26",
+      "claim_src": "FULL_CHIP_LAYOUT_SUMMARY",
+      "actual": "26",
+      "actual_src": "FULL_CHIP_LAYOUT_SUMMARY.md",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A11",
+      "claim": "GDS v3 流片版图",
+      "claim_src": "仓库资产",
+      "actual": "82.0 MB",
+      "actual_src": "weavesummer_detailed_v3.gds",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A12",
+      "claim": "22FDX $89.48/chip · 93% · 10 周",
+      "claim_src": "tapeout_budget",
+      "actual": "$89.48 出现 2 次",
+      "actual_src": "tapeout_budget.md",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A13",
+      "claim": "N+1 $151.97/chip · 80% · 14 周",
+      "claim_src": "tapeout_budget",
+      "actual": "$151.97 出现 2 次",
+      "actual_src": "tapeout_budget.md",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A14",
+      "claim": "Die 1970×1600μm（P2×100 估算）",
+      "claim_src": "cover_letter.md",
+      "actual": "存在",
+      "actual_src": "cover_letter.md",
+      "status": "✅",
+      "note": "tapeout_budget 的 22FDX 29.562mm² 为另一规模方案——两种规模口径并存，建议统一"
+    },
+    {
+      "id": "A15",
+      "claim": "4 节点时钟约束",
+      "claim_src": "process_binding_report",
+      "actual": "N5 1.000 / N4 0.909 / N3 0.667 / 22FDX 2.000 ns",
+      "actual_src": "process_binding/*/constraints.sdc",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A16",
+      "claim": "回归 240/240 通过",
+      "claim_src": "regression_report.json",
+      "actual": "240/240",
+      "actual_src": "regression_report.json",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A17",
+      "claim": "PCU P2 面积 31,520μm²",
+      "claim_src": "SMIC MPW README",
+      "actual": "存在",
+      "actual_src": "README.md",
+      "status": "✅",
+      "note": ""
+    },
+    {
+      "id": "A18",
+      "claim": "协议桥审计（自认骨架）",
+      "claim_src": "README/PROTOCOL_CLAIM_AUDIT",
+      "actual": "存在",
+      "actual_src": "PROTOCOL_CLAIM_AUDIT.md",
+      "status": "✅",
+      "note": "x86/CUDA/DX 为占位骨架——文档与实现一致（诚实对齐）"
+    },
+    {
+      "id": "A19",
+      "claim": "QIS v3.3 49 条/13 族（本系统草案）",
+      "claim_src": "atomic_printer_chain 14 章",
+      "actual": "45+10 条（INJ/CFG）",
+      "actual_src": "qis_pkg.vh + apqi_spec.py",
+      "status": "⚠️",
+      "note": "草案与现网 SSOT（39 条）存在差异——需 G0 规格门禁审批后修订 qis_pkg.vh"
+    },
+    {
+      "id": "A20",
+      "claim": "0.5nm 单原子势垒为愿景（TRL 1-2）",
+      "claim_src": "ULTIMATE_05NM",
+      "actual": "仓库自认'尚需材料科学突破'",
+      "actual_src": "docs/ULTIMATE_05NM.md",
+      "status": "✅",
+      "note": "文档-现实诚实对齐"
+    }
+  ]
+}

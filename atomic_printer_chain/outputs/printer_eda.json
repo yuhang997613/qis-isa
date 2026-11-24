@@ -1,0 +1,241 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/printer_eda.py",
+  "domains": [
+    {
+      "id": "E",
+      "name": "电子域",
+      "amount_kusd": 56.0,
+      "self_dev": 0.7,
+      "stages": [
+        {
+          "s": "S1",
+          "name": "板卡规格",
+          "gate": "FPGA 250μs 实时环",
+          "actual": "已定（11 章）",
+          "status": "✅"
+        },
+        {
+          "s": "S2",
+          "name": "原理图/布局",
+          "gate": "自研规则+开源 SPICE",
+          "actual": "设计态",
+          "status": "⚠️"
+        },
+        {
+          "s": "S3",
+          "name": "信号完整性/EMC",
+          "gate": "SI 通过",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S4",
+          "name": "PCB Gerber/DFM",
+          "gate": "DFM 0 违规",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S5",
+          "name": "上电验收",
+          "gate": "上电 100%；互锁 100%",
+          "actual": "待 B2 集成",
+          "status": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "name": "机械域",
+      "amount_kusd": 207.0,
+      "self_dev": 0.6,
+      "stages": [
+        {
+          "s": "S1",
+          "name": "腔体/台/手规格",
+          "gate": "真空 1e-8 Torr",
+          "actual": "10 章锚定",
+          "status": "✅"
+        },
+        {
+          "s": "S2",
+          "name": "CAD 三维模型",
+          "gate": "自研参数化 CAD",
+          "actual": "设计态",
+          "status": "⚠️"
+        },
+        {
+          "s": "S3",
+          "name": "有限元（真空/热/应力）",
+          "gate": "应力 ≤0.3 屈服",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S4",
+          "name": "CAM 加工程序",
+          "gate": "加工公差 ±0.05mm",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S5",
+          "name": "装配验收",
+          "gate": "漏率 <1e-9 Torr·L/s",
+          "actual": "待 B2 集成",
+          "status": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "O",
+      "name": "光学域",
+      "amount_kusd": 196.0,
+      "self_dev": 0.8,
+      "stages": [
+        {
+          "s": "S1",
+          "name": "光学指标",
+          "gate": "CD 25nm（CH-L）/10-30nm（CH-B）",
+          "actual": "10 章锚定",
+          "status": "✅"
+        },
+        {
+          "s": "S2",
+          "name": "光学设计",
+          "gate": "自研公差分析",
+          "actual": "设计态",
+          "status": "⚠️"
+        },
+        {
+          "s": "S3",
+          "name": "像差/公差分析",
+          "gate": "波前 RMS ≤λ/14",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S4",
+          "name": "装调数据",
+          "gate": "装调记录齐备",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S5",
+          "name": "光学验收",
+          "gate": "CD 3σ 达标",
+          "actual": "待 B2 集成",
+          "status": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "控制域",
+      "amount_kusd": 75.0,
+      "self_dev": 1.0,
+      "stages": [
+        {
+          "s": "S1",
+          "name": "WAP-OS 需求",
+          "gate": "11 章 8 模块",
+          "actual": "已定",
+          "status": "✅"
+        },
+        {
+          "s": "S2",
+          "name": "WRL/实时环/软 PLC",
+          "gate": "WRL 原型 5/5 通过",
+          "actual": "✅（run_wrl 实测）",
+          "status": "✅"
+        },
+        {
+          "s": "S3",
+          "name": "HIL 硬件在环",
+          "gate": "覆盖 ≥90%",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S4",
+          "name": "固件镜像",
+          "gate": "版本基线",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S5",
+          "name": "联调验收",
+          "gate": "R2R 限幅验证",
+          "actual": "待 B3",
+          "status": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "name": "工艺域",
+      "amount_kusd": 30.0,
+      "self_dev": 1.0,
+      "stages": [
+        {
+          "s": "S1",
+          "name": "APU 需求",
+          "gate": "27 项（01 章）",
+          "actual": "已定",
+          "status": "✅"
+        },
+        {
+          "s": "S2",
+          "name": "WRL 配方",
+          "gate": "5 配方模板",
+          "actual": "✅（run_wrl）",
+          "status": "✅"
+        },
+        {
+          "s": "S3",
+          "name": "数字孪生预演",
+          "gate": "通过率 ≥95%",
+          "actual": "✅ 99-100%（run_wrl）",
+          "status": "✅"
+        },
+        {
+          "s": "S4",
+          "name": "配方发布",
+          "gate": "版本化",
+          "actual": "待实现",
+          "status": "⚠️"
+        },
+        {
+          "s": "S5",
+          "name": "工艺验收",
+          "gate": "Cpk ≥1.33（MgO 1.67）",
+          "actual": "待 WAP-1 实测",
+          "status": "⚠️"
+        }
+      ]
+    }
+  ],
+  "integ_gates": [
+    {
+      "gate": "IQ 安装确认",
+      "criterion": "漏率 <1e-9；互锁 100%",
+      "actual": "待 B2",
+      "status": "⚠️"
+    },
+    {
+      "gate": "OQ 运行确认",
+      "criterion": "Cpk ≥1.33 关键参数",
+      "actual": "待 B3",
+      "status": "⚠️"
+    },
+    {
+      "gate": "PQ 性能确认",
+      "criterion": "MTJ 70nm±5%/TMR≥150%",
+      "actual": "待 B4",
+      "status": "⚠️"
+    }
+  ],
+  "self_dev_ratio": 0.7539
+}

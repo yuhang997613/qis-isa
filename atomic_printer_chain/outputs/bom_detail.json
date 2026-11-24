@@ -1,0 +1,851 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/bom_detail.py",
+  "total_kusd": 862.4,
+  "n_items": 77,
+  "self_val_ratio": 0.4766,
+  "self_cnt_ratio": 0.5169,
+  "modules": {
+    "M-01": {
+      "name": "CH-Q 量子势垒腔",
+      "subtotal_kusd": 92.0,
+      "items": [
+        {
+          "name": "UHV 真空腔体",
+          "spec": "304SS 双壁 + CF 法兰 + 视窗",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 12.0,
+          "lead_weeks": 12,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "多源喷淋头",
+          "spec": "3 路前驱体，自研流场",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 8.0,
+          "lead_weeks": 10,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "ALD 脉冲阀组+吹扫气路",
+          "spec": "自研时序阀（原子级脉冲 IP）",
+          "qty": 4,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 2.0,
+          "lead_weeks": 6,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "前驱体源瓶+加热套",
+          "spec": "Mg(thd)₂ / TMA / O₃",
+          "qty": 4,
+          "decision": "外购",
+          "category": "材料",
+          "unit_kusd": 1.5,
+          "lead_weeks": 4,
+          "vendor_class": "材料"
+        },
+        {
+          "name": "感应加热台",
+          "spec": "2D 外延预留 600°C",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 6.0,
+          "lead_weeks": 10,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "ALE 射频源",
+          "spec": "13.56MHz + 自研匹配",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 15.0,
+          "lead_weeks": 8,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "分子泵组+干泵",
+          "spec": "UHV 抽速 300L/s",
+          "qty": 2,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "残余气体分析仪 RGA",
+          "spec": "1-100amu",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 12.0,
+          "lead_weeks": 8,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "石英晶振膜厚监控",
+          "spec": "0.01nm 分辨率",
+          "qty": 2,
+          "decision": "外购",
+          "category": "标准件",
+          "unit_kusd": 3.0,
+          "lead_weeks": 4,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "腔体加热带+温控",
+          "spec": "50-200°C 均温",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 3.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        }
+      ]
+    },
+    "M-02": {
+      "name": "CH-M 磁器件腔",
+      "subtotal_kusd": 115.0,
+      "items": [
+        {
+          "name": "磁控溅射腔体",
+          "spec": "6 靶轮转，自研布局",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 15.0,
+          "lead_weeks": 12,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "靶头+靶材",
+          "spec": "CoFeB/Ru/TaN/MgO（靶头自研）",
+          "qty": 6,
+          "decision": "混合",
+          "category": "材料",
+          "unit_kusd": 4.0,
+          "lead_weeks": 8,
+          "vendor_class": "材料"
+        },
+        {
+          "name": "原位磁场线圈",
+          "spec": "1-2kOe 均匀性±3%",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 10.0,
+          "lead_weeks": 10,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "磁场退火台",
+          "spec": "350-400°C + 磁场",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 8.0,
+          "lead_weeks": 8,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "IBE 离子源",
+          "spec": "300-500V",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 18.0,
+          "lead_weeks": 10,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "样品台",
+          "spec": "0-15° 倾斜 + 冷却",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 6.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "磁控电源",
+          "spec": "DC/RF 双模式",
+          "qty": 4,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 3.0,
+          "lead_weeks": 6,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "真空泵组",
+          "spec": "溅射级抽速",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 14.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "原位 MOKE 光学窗口+激光",
+          "spec": "633nm 检测",
+          "qty": 1,
+          "decision": "混合",
+          "category": "光学",
+          "unit_kusd": 8.0,
+          "lead_weeks": 10,
+          "vendor_class": "光学"
+        }
+      ]
+    },
+    "M-03": {
+      "name": "CH-O 光子器件腔",
+      "subtotal_kusd": 69.0,
+      "items": [
+        {
+          "name": "RPCVD Ge 外延反应器",
+          "spec": "自研热壁 + 气路",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 15.0,
+          "lead_weeks": 12,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "波导刻蚀 ICP 腔",
+          "spec": "低损伤工艺",
+          "qty": 1,
+          "decision": "混合",
+          "category": "设备",
+          "unit_kusd": 20.0,
+          "lead_weeks": 10,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "加热器+温控",
+          "spec": "300-600°C",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 5.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "MFC 质量流量计组",
+          "spec": "6 路 ±1%",
+          "qty": 6,
+          "decision": "外购",
+          "category": "标准件",
+          "unit_kusd": 1.5,
+          "lead_weeks": 4,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "光栅刻蚀硬掩模组件",
+          "spec": "SiN 硬掩模",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 4.0,
+          "lead_weeks": 8,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "泵组",
+          "spec": "工艺级抽速",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 10.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "原位椭偏光谱仪",
+          "spec": "膜厚/侧壁监测",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 6.0,
+          "lead_weeks": 8,
+          "vendor_class": "量测"
+        }
+      ]
+    },
+    "M-04": {
+      "name": "CH-T 热器件腔",
+      "subtotal_kusd": 43.0,
+      "items": [
+        {
+          "name": "DRIE 深反应离子刻蚀腔",
+          "spec": "Bosch 工艺",
+          "qty": 1,
+          "decision": "混合",
+          "category": "设备",
+          "unit_kusd": 22.0,
+          "lead_weeks": 10,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "低温电极",
+          "spec": "-20°C",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 5.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "密封层 ALD 预留接口",
+          "spec": "流道密封",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 3.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "泵组+SF₆/C₄F₈ 气路",
+          "spec": "高深宽比工艺",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 9.0,
+          "lead_weeks": 6,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "压力/温度闭环板卡",
+          "spec": "腔体闭环",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 4.0,
+          "lead_weeks": 8,
+          "vendor_class": "电子"
+        }
+      ]
+    },
+    "M-05": {
+      "name": "CH-E 电逻辑腔",
+      "subtotal_kusd": 85.0,
+      "items": [
+        {
+          "name": "ALD 腔（HfO₂/TaN 双源）",
+          "spec": "高 k 介质",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 14.0,
+          "lead_weeks": 10,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "ICP-RIE 刻蚀腔",
+          "spec": "Cl₂/HBr/CHF₃/CF₄",
+          "qty": 1,
+          "decision": "混合",
+          "category": "设备",
+          "unit_kusd": 25.0,
+          "lead_weeks": 10,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "Cu ECD 电镀单元",
+          "spec": "含添加剂输送",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 12.0,
+          "lead_weeks": 8,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "CMP 单元",
+          "spec": "平坦化",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 10,
+          "vendor_class": "通用"
+        },
+        {
+          "name": "射频匹配网络",
+          "spec": "自研匹配",
+          "qty": 2,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 3.0,
+          "lead_weeks": 6,
+          "vendor_class": "射频"
+        },
+        {
+          "name": "泵组+废气处理",
+          "spec": "工艺气体",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 12.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "终点检测 OES",
+          "spec": "刻蚀终点",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 8,
+          "vendor_class": "量测"
+        }
+      ]
+    },
+    "M-06": {
+      "name": "CH-L 光刻模块",
+      "subtotal_kusd": 128.0,
+      "items": [
+        {
+          "name": "193nm 准分子激光器",
+          "spec": "窄线宽",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 55.0,
+          "lead_weeks": 16,
+          "vendor_class": "激光"
+        },
+        {
+          "name": "照明+投影光学镜组",
+          "spec": "5x 缩小投影",
+          "qty": 1,
+          "decision": "外购",
+          "category": "光学",
+          "unit_kusd": 35.0,
+          "lead_weeks": 14,
+          "vendor_class": "光学"
+        },
+        {
+          "name": "工件台/掩模台",
+          "spec": "纳米定位（自研控制）",
+          "qty": 2,
+          "decision": "混合",
+          "category": "机械",
+          "unit_kusd": 8.0,
+          "lead_weeks": 10,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "对位系统",
+          "spec": "干涉仪+相机（自研）",
+          "qty": 1,
+          "decision": "自研",
+          "category": "光学",
+          "unit_kusd": 10.0,
+          "lead_weeks": 8,
+          "vendor_class": "光学"
+        },
+        {
+          "name": "涂胶显影单元",
+          "spec": "涂胶/PEB/显影",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 8,
+          "vendor_class": "通用"
+        },
+        {
+          "name": "剂量控制电子学",
+          "spec": "曝光剂量闭环",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 4.0,
+          "lead_weeks": 6,
+          "vendor_class": "电子"
+        }
+      ]
+    },
+    "M-07": {
+      "name": "CH-B 电子束直写",
+      "subtotal_kusd": 92.0,
+      "items": [
+        {
+          "name": "冷场发射电子枪",
+          "spec": "自研电子光学",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 25.0,
+          "lead_weeks": 16,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "电磁透镜组",
+          "spec": "绕线+电源自研",
+          "qty": 3,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 6.0,
+          "lead_weeks": 10,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "偏转/像散校正电子学",
+          "spec": "束扫描控制",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 12.0,
+          "lead_weeks": 8,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "UHV 腔体",
+          "spec": "1e-8 Torr",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 15.0,
+          "lead_weeks": 12,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "法拉第杯+束流监控",
+          "spec": "剂量校准",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 4.0,
+          "lead_weeks": 6,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "图形发生器 DAC 板卡",
+          "spec": "10-30nm 直写",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 10.0,
+          "lead_weeks": 8,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "减振台",
+          "spec": "0.1Hz 以下隔振",
+          "qty": 1,
+          "decision": "外购",
+          "category": "机械",
+          "unit_kusd": 8.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        }
+      ]
+    },
+    "M-08": {
+      "name": "CH-MET 量测模块",
+      "subtotal_kusd": 50.0,
+      "items": [
+        {
+          "name": "CD-SEM 电子光学柱",
+          "spec": "与 CH-B 共享技术",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 18.0,
+          "lead_weeks": 12,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "OCD 光谱仪",
+          "spec": "模型误差<1%",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 10.0,
+          "lead_weeks": 10,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "AFM 探头+扫描管",
+          "spec": "亚 nm 垂直",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 6,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "探针台",
+          "spec": "晶圆级电测",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 9.0,
+          "lead_weeks": 8,
+          "vendor_class": "通用"
+        },
+        {
+          "name": "数据分析工作站",
+          "spec": "自研软件",
+          "qty": 1,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 5.0,
+          "lead_weeks": 4,
+          "vendor_class": "电子"
+        }
+      ]
+    },
+    "M-09": {
+      "name": "CH-TH 热处理腔",
+      "subtotal_kusd": 32.0,
+      "items": [
+        {
+          "name": "RTP 灯组+石英腔",
+          "spec": "快速热处理",
+          "qty": 1,
+          "decision": "混合",
+          "category": "设备",
+          "unit_kusd": 14.0,
+          "lead_weeks": 8,
+          "vendor_class": "通用"
+        },
+        {
+          "name": "磁场退火台",
+          "spec": "1-2kOe（与 CH-M 共享设计）",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 9.0,
+          "lead_weeks": 8,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "温度闭环",
+          "spec": "高温计+热电偶",
+          "qty": 1,
+          "decision": "自研",
+          "category": "量测",
+          "unit_kusd": 5.0,
+          "lead_weeks": 6,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "气体吹扫单元",
+          "spec": "N₂/Ar 吹扫",
+          "qty": 1,
+          "decision": "外购",
+          "category": "气路",
+          "unit_kusd": 4.0,
+          "lead_weeks": 4,
+          "vendor_class": "气路"
+        }
+      ]
+    },
+    "M-10": {
+      "name": "CH-GAS 气柜",
+      "subtotal_kusd": 32.6,
+      "items": [
+        {
+          "name": "MFC 质量流量计",
+          "spec": "8 路 ±1%",
+          "qty": 8,
+          "decision": "外购",
+          "category": "标准件",
+          "unit_kusd": 1.2,
+          "lead_weeks": 6,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "VCR 气路管阀组",
+          "spec": "超高纯接头",
+          "qty": 1,
+          "decision": "外购",
+          "category": "气路",
+          "unit_kusd": 6.0,
+          "lead_weeks": 4,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "泄漏检测器",
+          "spec": "气体联动停线",
+          "qty": 4,
+          "decision": "外购",
+          "category": "标准件",
+          "unit_kusd": 1.5,
+          "lead_weeks": 4,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "前驱体输送泵",
+          "spec": "温控输送（自研）",
+          "qty": 2,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 3.0,
+          "lead_weeks": 8,
+          "vendor_class": "气路"
+        },
+        {
+          "name": "废气处理",
+          "spec": "洗涤塔/燃烧",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 5.0,
+          "lead_weeks": 8,
+          "vendor_class": "通用"
+        }
+      ]
+    },
+    "M-11": {
+      "name": "真空/传输系统",
+      "subtotal_kusd": 98.8,
+      "items": [
+        {
+          "name": "中央传输腔",
+          "spec": "自研真空机械手集成",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 18.0,
+          "lead_weeks": 12,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "机械手臂",
+          "spec": "电机外购+波纹管自研",
+          "qty": 2,
+          "decision": "混合",
+          "category": "机械",
+          "unit_kusd": 8.0,
+          "lead_weeks": 8,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "干泵+分子泵",
+          "spec": "公共泵组",
+          "qty": 4,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 8.0,
+          "lead_weeks": 6,
+          "vendor_class": "真空"
+        },
+        {
+          "name": "FOUP/Load Port",
+          "spec": "300mm 兼容",
+          "qty": 2,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 6.0,
+          "lead_weeks": 8,
+          "vendor_class": "通用"
+        },
+        {
+          "name": "预对准站",
+          "spec": "缺口/平边对准",
+          "qty": 1,
+          "decision": "自研",
+          "category": "定制加工",
+          "unit_kusd": 6.0,
+          "lead_weeks": 6,
+          "vendor_class": "机械"
+        },
+        {
+          "name": "检漏仪",
+          "spec": "1e-9 Torr·L/s",
+          "qty": 1,
+          "decision": "外购",
+          "category": "设备",
+          "unit_kusd": 10.0,
+          "lead_weeks": 6,
+          "vendor_class": "量测"
+        },
+        {
+          "name": "真空规组",
+          "spec": "全量程",
+          "qty": 6,
+          "decision": "外购",
+          "category": "标准件",
+          "unit_kusd": 0.8,
+          "lead_weeks": 4,
+          "vendor_class": "真空"
+        }
+      ]
+    },
+    "M-12": {
+      "name": "平台电子学",
+      "subtotal_kusd": 25.0,
+      "items": [
+        {
+          "name": "FPGA 控制板",
+          "spec": "250μs 实时环（自研）",
+          "qty": 3,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 3.0,
+          "lead_weeks": 8,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "MCU 状态机板卡",
+          "spec": "腔体顺序控制",
+          "qty": 6,
+          "decision": "自研",
+          "category": "电子",
+          "unit_kusd": 1.0,
+          "lead_weeks": 6,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "电源分配单元",
+          "spec": "多路隔离",
+          "qty": 1,
+          "decision": "外购",
+          "category": "电子",
+          "unit_kusd": 4.0,
+          "lead_weeks": 4,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "安全互锁继电器组",
+          "spec": "硬件联锁",
+          "qty": 1,
+          "decision": "外购",
+          "category": "电子",
+          "unit_kusd": 3.0,
+          "lead_weeks": 4,
+          "vendor_class": "电子"
+        },
+        {
+          "name": "机柜+布线",
+          "spec": "整机集成",
+          "qty": 1,
+          "decision": "外购",
+          "category": "机械",
+          "unit_kusd": 3.0,
+          "lead_weeks": 4,
+          "vendor_class": "机械"
+        }
+      ]
+    }
+  }
+}

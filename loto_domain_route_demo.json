@@ -1,0 +1,41 @@
+{
+ "sec_hmac": {
+  "ok": true,
+  "word": "0xa0123111",
+  "family": "SEC",
+  "dispatch6": "Th",
+  "used_model": "LOTO_SEC_exp",
+  "fields": "op=0xA0 rd=1 rs1=2 rs2=3 imm=0x111",
+  "result": {
+   "ok": true,
+   "fields": "op=0xA0 rd=1 rs1=2 rs2=3 imm=0x111",
+   "word": "0xa0123111"
+  }
+ },
+ "hyb_h2log": {
+  "ok": true,
+  "word": "0x92411200",
+  "family": "HYBRID",
+  "dispatch6": "T",
+  "used_model": "LOTO_HYB_exp",
+  "fields": "op=0x92 rd=4 rs1=1 rs2=1 imm=0x200",
+  "result": {
+   "ok": true,
+   "fields": "op=0x92 rd=4 rs1=1 rs2=1 imm=0x200",
+   "word": "0x92411200"
+  }
+ },
+ "hyb_hmac": {
+  "ok": true,
+  "word": "0x9d2110ff",
+  "family": "HYBRID",
+  "dispatch6": "T",
+  "used_model": "LOTO_HYB_exp",
+  "fields": "op=0x9D rd=2 rs1=1 rs2=1 imm=0x0FF",
+  "result": {
+   "ok": true,
+   "fields": "op=0x9D rd=2 rs1=1 rs2=1 imm=0x0FF",
+   "word": "0x9d2110ff"
+  }
+ }
+}

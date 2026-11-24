@@ -1,0 +1,12 @@
+[package]
+name = "wop-llvm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "wop_llvm"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wop-llvm"
+path = "src/main.rs"

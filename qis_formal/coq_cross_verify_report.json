@@ -1,0 +1,620 @@
+{
+  "summary": {
+    "properties_passed": 53,
+    "properties_total": 53,
+    "proof_tactics_valid": 59,
+    "proof_tactics_total": 59,
+    "all_passed": true
+  },
+  "properties": [
+    {
+      "name": "gpr_set_length",
+      "line": 244,
+      "description": "gpr_set 保持 GPR 长度",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gpr_set_get_eq",
+      "line": 252,
+      "description": "gpr_set rd v 后 gpr_get rd = u32_wrap v",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gpr_set_get_neq",
+      "line": 270,
+      "description": "gpr_set i 不影响 j != i",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gray_encode_zero",
+      "line": 281,
+      "description": "gray_encode 0 = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gray_mult_zero",
+      "line": 288,
+      "description": "gray_mult 0 = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gray_encode_wd",
+      "line": 295,
+      "description": "gray_encode 替换性",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gray_mult_wd",
+      "line": 302,
+      "description": "gray_mult 替换性",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "u32_wrap_idempotent",
+      "line": 310,
+      "description": "u32_wrap 幂等",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "u32_wrap_nonneg",
+      "line": 317,
+      "description": "u32_wrap 非负",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "u32_wrap_lt_mask",
+      "line": 323,
+      "description": "u32_wrap < 2^32",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "u32_wrap_zero",
+      "line": 329,
+      "description": "u32_wrap 0 = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "u32_wrap_add_bounded",
+      "line": 335,
+      "description": "u32_wrap(a+b) < 2^32",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "lxor_zero_r",
+      "line": 344,
+      "description": "x XOR 0 = x",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "lxor_comm",
+      "line": 350,
+      "description": "XOR 交换律",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "lxor_involutive",
+      "line": 356,
+      "description": "XOR 对合",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "ADD_advances_pc",
+      "line": 364,
+      "description": "ADD 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "ADD_sets_rd",
+      "line": 376,
+      "description": "ADD 设置 rd = u32_wrap(rs1+rs2)",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "ADD_preserves_other",
+      "line": 385,
+      "description": "ADD 不影响其它寄存器",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "NOP_advances_pc",
+      "line": 395,
+      "description": "NOP 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "NOP_preserves_gpr",
+      "line": 402,
+      "description": "NOP 保持 GPR",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "NOP_preserves_acc",
+      "line": 410,
+      "description": "NOP 保持 acc",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "NOP_preserves_psi",
+      "line": 417,
+      "description": "NOP 保持 PSI",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "HLT_freezes_pc",
+      "line": 425,
+      "description": "HLT 冻结 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "HLT_sets_status",
+      "line": 432,
+      "description": "HLT 设置 status=0xFF",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "HLT_preserves_acc",
+      "line": 439,
+      "description": "HLT 保持 acc",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BARRIER_increments_cnt",
+      "line": 448,
+      "description": "BARRIER 计数器+1",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BARRIER_advances_pc",
+      "line": 456,
+      "description": "BARRIER 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BARRIER_preserves_gpr",
+      "line": 464,
+      "description": "BARRIER 保持 GPR",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BARRIER_preserves_acc",
+      "line": 472,
+      "description": "BARRIER 保持 acc",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QWT_preserves_psi_re",
+      "line": 481,
+      "description": "QWT 保持 PSI 实部",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QWT_preserves_psi_im",
+      "line": 488,
+      "description": "QWT 保持 PSI 虚部",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QWT_advances_pc",
+      "line": 495,
+      "description": "QWT 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QWT_zero",
+      "line": 504,
+      "description": "QWT(0) = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "JMP_sets_pc",
+      "line": 519,
+      "description": "JMP PC = imm mod 2^32",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BEQ_taken",
+      "line": 526,
+      "description": "BEQ 跳转",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BEQ_not_taken",
+      "line": 535,
+      "description": "BEQ 不跳转",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "BEQ_preserves_gpr",
+      "line": 545,
+      "description": "BEQ 保持 GPR",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QENT_commutative",
+      "line": 555,
+      "description": "QENT 交换律",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "QENT_involutive",
+      "line": 565,
+      "description": "QENT 对合",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "ADDI_advances_pc",
+      "line": 576,
+      "description": "ADDI 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "ADDI_sets_rd",
+      "line": 584,
+      "description": "ADDI 设置 rd = u32_wrap(rs1+imm)",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "MAC_advances_pc",
+      "line": 594,
+      "description": "MAC 推进 PC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "MAC_preserves_psi",
+      "line": 602,
+      "description": "MAC 保持 PSI",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "gpr_length_init",
+      "line": 619,
+      "description": "init_rf GPR = 16",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "psi_re_length_init",
+      "line": 626,
+      "description": "init_rf PSI 实部 = 16",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "pc_init_zero",
+      "line": 632,
+      "description": "init_rf PC = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "acc_init_zero",
+      "line": 638,
+      "description": "init_rf acc = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "barrier_init_zero",
+      "line": 644,
+      "description": "init_rf barrier_cnt = 0",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "update_pc_gpr",
+      "line": 653,
+      "description": "update_pc 保持 GPR",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "update_pc_psi_re",
+      "line": 658,
+      "description": "update_pc 保持 PSI 实部",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "update_pc_acc",
+      "line": 663,
+      "description": "update_pc 保持 acc",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "update_gpr_psi_re",
+      "line": 670,
+      "description": "update_gpr 保持 PSI 实部",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "update_gpr_pc",
+      "line": 675,
+      "description": "update_gpr 保持 PC",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "proofs": {
+    "gpr_set_length": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "gpr_set_get_eq": {
+      "tactics_valid": true,
+      "body_lines": 22
+    },
+    "gpr_set_get_neq": {
+      "tactics_valid": true,
+      "body_lines": 2
+    },
+    "gray_encode_zero": {
+      "tactics_valid": true,
+      "body_lines": 3
+    },
+    "gray_mult_zero": {
+      "tactics_valid": true,
+      "body_lines": 3
+    },
+    "gray_encode_wd": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "gray_mult_wd": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "u32_wrap_idempotent": {
+      "tactics_valid": true,
+      "body_lines": 3
+    },
+    "u32_wrap_nonneg": {
+      "tactics_valid": true,
+      "body_lines": 7
+    },
+    "u32_wrap_lt_mask": {
+      "tactics_valid": true,
+      "body_lines": 7
+    },
+    "u32_wrap_zero": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "u32_wrap_add_bounded": {
+      "tactics_valid": true,
+      "body_lines": 6
+    },
+    "lxor_zero_r": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "lxor_comm": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "lxor_involutive": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "ADD_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 6
+    },
+    "ADD_sets_rd": {
+      "tactics_valid": true,
+      "body_lines": 2
+    },
+    "ADD_preserves_other": {
+      "tactics_valid": true,
+      "body_lines": 2
+    },
+    "NOP_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "NOP_preserves_gpr": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "NOP_preserves_acc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "NOP_preserves_psi": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "HLT_freezes_pc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "HLT_sets_status": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "HLT_preserves_acc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "BARRIER_increments_cnt": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "BARRIER_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "BARRIER_preserves_gpr": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "BARRIER_preserves_acc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "QWT_preserves_psi_re": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "QWT_preserves_psi_im": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "QWT_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 6
+    },
+    "QWT_sets_rd": {
+      "tactics_valid": true,
+      "body_lines": 2
+    },
+    "JMP_sets_pc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "BEQ_taken": {
+      "tactics_valid": true,
+      "body_lines": 4
+    },
+    "BEQ_not_taken": {
+      "tactics_valid": true,
+      "body_lines": 4
+    },
+    "BEQ_preserves_gpr": {
+      "tactics_valid": true,
+      "body_lines": 4
+    },
+    "QENT_commutative": {
+      "tactics_valid": true,
+      "body_lines": 12
+    },
+    "QENT_involutive": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "ADDI_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 6
+    },
+    "ADDI_sets_rd": {
+      "tactics_valid": true,
+      "body_lines": 2
+    },
+    "MAC_advances_pc": {
+      "tactics_valid": true,
+      "body_lines": 6
+    },
+    "MAC_preserves_psi": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "gpr_length_init": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "psi_re_length_init": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "pc_init_zero": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "acc_init_zero": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "barrier_init_zero": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "update_pc_gpr": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "update_pc_psi_re": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "update_pc_acc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "update_gpr_psi_re": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "update_gpr_pc": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "gpr_set_aux_length": {
+      "tactics_valid": true,
+      "body_lines": 5
+    },
+    "gpr_set_aux_zero": {
+      "tactics_valid": true,
+      "body_lines": 1
+    },
+    "gpr_set_aux_nonzero": {
+      "tactics_valid": true,
+      "body_lines": 3
+    },
+    "gpr_set_aux_oob": {
+      "tactics_valid": true,
+      "body_lines": 5
+    },
+    "gpr_set_aux_other": {
+      "tactics_valid": true,
+      "body_lines": 11
+    },
+    "gpr_set_aux_cons_step": {
+      "tactics_valid": true,
+      "body_lines": 3
+    }
+  }
+}

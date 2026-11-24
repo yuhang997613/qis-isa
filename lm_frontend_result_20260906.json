@@ -1,0 +1,20 @@
+{
+ "check": "lm_qis_frontend",
+ "date": "2026-09-06",
+ "device": "cuda",
+ "wall_s": 21.8,
+ "model": "ucmw_lm_patmakali_pad16xW_RULE_X2fix4.pt (70.8M) zero-shot (无微调)",
+ "corpus": {
+  "qis2_files": 19,
+  "words_total": 100,
+  "unique_words": 55,
+  "unique_ops": 27,
+  "family_coverage": 8
+ },
+ "decode_acc_real_words": 1,
+ "decode_n": 55,
+ "classify_acc_real_families": 0.0519,
+ "classify_n": 135,
+ "note": "decode=LM 位域理解面在真实 qis2 微码上就绪 (布局契约一致); classify 12 真实族为训练外标签集, 0.052 即域对齐 gap 基线 — 需用 lm_bridge.classify_lines_real_isa 语料微调",
+ "rerun": "python scripts/lm_qis_frontend_check.py"
+}

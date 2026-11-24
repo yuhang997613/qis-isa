@@ -1,0 +1,26 @@
+{
+ "model": "HYPER_V2b",
+ "arch": "HyperMoeV2",
+ "coverage_programs": {
+  "qslc/test_sec_hyb_mix.qis2": {
+   "n": 11,
+   "ok": 11,
+   "acc": 1.0
+  },
+  "qslc/test_sec_ops_chain.qis2": {
+   "n": 7,
+   "ok": 7,
+   "acc": 1.0
+  },
+  "qslc/test_hyb_log_chain.qis2": {
+   "n": 7,
+   "ok": 7,
+   "acc": 1.0
+  },
+  "qslc/test_full_stack.qis2": {
+   "n": 8,
+   "ok": 8,
+   "acc": 1.0
+  }
+ }
+}

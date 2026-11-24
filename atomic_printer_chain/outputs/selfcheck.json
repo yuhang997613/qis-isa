@@ -1,0 +1,250 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/selfcheck.py",
+  "checks": [
+    {
+      "id": "A-01",
+      "name": "模型回归 chain_model.py",
+      "status": "✅",
+      "detail": "exit=0 · [chain_model] 自检通过：22FDX D₀≈0.0230/mm²，APU=27，节点=6，MTJ 70/30nm"
+    },
+    {
+      "id": "A-02",
+      "name": "模型回归 printer_build.py",
+      "status": "✅",
+      "detail": "exit=0 · [printer_build] 自检：模块=12 软件模块=8 成本=$0.56-1.05M 自研占比=77%"
+    },
+    {
+      "id": "A-03",
+      "name": "模型回归 run_wrl.py",
+      "status": "✅",
+      "detail": "exit=0 · [run_wrl] 通过 5/5，退出码=0"
+    },
+    {
+      "id": "A-04",
+      "name": "模型回归 bom_detail.py",
+      "status": "✅",
+      "detail": "exit=0 · [bom_detail] 自检通过：12/12 模块落窗，整机 $0.862M"
+    },
+    {
+      "id": "A-05",
+      "name": "模型回归 eda_flow.py",
+      "status": "✅",
+      "detail": "exit=0 · [eda_flow] 自检：门禁 13/13 通过 · 自研率 ≈ 88%"
+    },
+    {
+      "id": "A-06",
+      "name": "模型回归 apqi_spec.py",
+      "status": "✅",
+      "detail": "exit=0 · [apqi_spec] 自检通过：10/10 指令解码对拍 · 链加载移位一致 · 双库激活成功 · CRC 校验通过 · 规格 5 项断言通过"
+    },
+    {
+      "id": "A-07",
+      "name": "模型回归 weda_flow.py",
+      "status": "✅",
+      "detail": "exit=0 · [weda_flow] 自检通过：阶段 11/13 ✅ · 对齐矩阵 20 项完整"
+    },
+    {
+      "id": "A-08",
+      "name": "模型回归 printer_eda.py",
+      "status": "✅",
+      "detail": "exit=0 · [printer_eda] 自检：5 域 × 5 阶段 · 已就绪 8/25 · 加权自研率 ≈ 75%"
+    },
+    {
+      "id": "A-09",
+      "name": "模型回归 apqi_eda_integration.py",
+      "status": "✅",
+      "detail": "exit=0 · [apqi_eda] 自检通过：15 接入点 · cells 7995≤8500 · 扫描 850≤1024 · A21-A23 一致"
+    },
+    {
+      "id": "B-10",
+      "name": "输出 chain_model_report.md",
+      "status": "✅",
+      "detail": "3761 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-11",
+      "name": "输出 chain_recipe.json",
+      "status": "✅",
+      "detail": "12645 B（要求 ≥5000）"
+    },
+    {
+      "id": "B-12",
+      "name": "输出 printer_build_report.md",
+      "status": "✅",
+      "detail": "4544 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-13",
+      "name": "输出 printer_build.json",
+      "status": "✅",
+      "detail": "7625 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-14",
+      "name": "输出 wrl_preview_report.md",
+      "status": "✅",
+      "detail": "2608 B（要求 ≥1000）"
+    },
+    {
+      "id": "B-15",
+      "name": "输出 bom_detail.md",
+      "status": "✅",
+      "detail": "11967 B（要求 ≥4000）"
+    },
+    {
+      "id": "B-16",
+      "name": "输出 bom_detail.json",
+      "status": "✅",
+      "detail": "23657 B（要求 ≥5000）"
+    },
+    {
+      "id": "B-17",
+      "name": "输出 eda_flow_report.md",
+      "status": "✅",
+      "detail": "2303 B（要求 ≥1000）"
+    },
+    {
+      "id": "B-18",
+      "name": "输出 eda_flow.json",
+      "status": "✅",
+      "detail": "4614 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-19",
+      "name": "输出 apqi_spec_report.md",
+      "status": "✅",
+      "detail": "3318 B（要求 ≥1500）"
+    },
+    {
+      "id": "B-20",
+      "name": "输出 apqi_spec.json",
+      "status": "✅",
+      "detail": "2861 B（要求 ≥1500）"
+    },
+    {
+      "id": "B-21",
+      "name": "输出 config_image.bin",
+      "status": "✅",
+      "detail": "262192 B（要求 ≥262192）"
+    },
+    {
+      "id": "B-22",
+      "name": "输出 weda_full_report.md",
+      "status": "✅",
+      "detail": "4365 B（要求 ≥3000）"
+    },
+    {
+      "id": "B-23",
+      "name": "输出 weda_alignment.json",
+      "status": "✅",
+      "detail": "9084 B（要求 ≥5000）"
+    },
+    {
+      "id": "B-24",
+      "name": "输出 printer_eda_report.md",
+      "status": "✅",
+      "detail": "3365 B（要求 ≥1500）"
+    },
+    {
+      "id": "B-25",
+      "name": "输出 printer_eda.json",
+      "status": "✅",
+      "detail": "6033 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-26",
+      "name": "输出 apqi_eda_report.md",
+      "status": "✅",
+      "detail": "2834 B（要求 ≥2000）"
+    },
+    {
+      "id": "B-27",
+      "name": "输出 apqi_eda.json",
+      "status": "✅",
+      "detail": "2556 B（要求 ≥1500）"
+    },
+    {
+      "id": "C-01",
+      "name": "APU 27 项（chain_model）",
+      "status": "✅",
+      "detail": "apus=27"
+    },
+    {
+      "id": "C-02",
+      "name": "节点 6 个（chain_model）",
+      "status": "✅",
+      "detail": "nodes=6"
+    },
+    {
+      "id": "C-03",
+      "name": "MTJ CD 70/30nm 锚定",
+      "status": "✅",
+      "detail": "22FDX=70.0 N4=30.0"
+    },
+    {
+      "id": "C-04",
+      "name": "22FDX D₀≈0.0230/mm² 反演",
+      "status": "✅",
+      "detail": "D₀=0.02302369696536655"
+    },
+    {
+      "id": "C-05",
+      "name": "模块 12 = printer_build = bom_detail",
+      "status": "✅",
+      "detail": "printer_build=12 bom_detail=12"
+    },
+    {
+      "id": "C-06",
+      "name": "BOM 整机 $0.862M ∈ 模块成本区间",
+      "status": "✅",
+      "detail": "total=862.4k 区间=[560.00k,1050.00k]"
+    },
+    {
+      "id": "C-07",
+      "name": "EDA 自研率 ≈88% 且 13 门禁",
+      "status": "✅",
+      "detail": "self_dev=0.8846 gates=13"
+    },
+    {
+      "id": "C-08",
+      "name": "APQI 规格：10 指令 / 12 寄存器 / 配置链 2,097,152 bit",
+      "status": "✅",
+      "detail": "insn=10 regs=12 chainB=2097152"
+    },
+    {
+      "id": "C-09",
+      "name": "config_image.bin CRC 与规格一致",
+      "status": "✅",
+      "detail": "实算=2144DF1C 记录=2144DF1C"
+    },
+    {
+      "id": "C-10",
+      "name": "WEDA 对齐矩阵 20 项 · ❌=0 · A3(cells)=6495",
+      "status": "✅",
+      "detail": "20 项中 ✅17 ⚠️3 ❌0 A3=6495"
+    },
+    {
+      "id": "C-11",
+      "name": "WAP-EDA：5 域×5 阶段 · 自研率 ≈75%",
+      "status": "✅",
+      "detail": "domains=5 self_dev=0.7539"
+    },
+    {
+      "id": "C-12",
+      "name": "APQI-EDA：15 接入点 · 预算落窗（cells 7,995）",
+      "status": "✅",
+      "detail": "points=15 cells=7995 scan=850"
+    },
+    {
+      "id": "D-01",
+      "name": "文档事实核验 16/16",
+      "status": "✅",
+      "detail": "全部可检索"
+    }
+  ],
+  "summary": {
+    "pass": 40,
+    "warn": 0,
+    "fail": 0
+  }
+}

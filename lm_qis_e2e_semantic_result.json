@@ -1,0 +1,660 @@
+{
+ "check": "lm_qis_e2e_semantic",
+ "date": "2026-09-06",
+ "device": "cuda",
+ "model": "QISF1b",
+ "progs": {
+  "demo.qis2": 5,
+  "demo_qslc.qis2": 5,
+  "test_builtins.qis2": 12,
+  "test_discard.qis2": 3,
+  "test_fs.qis2": 3,
+  "test_full_stack.qis2": 8,
+  "test_graphics_pipeline.qis2": 10,
+  "test_hello_wave.qis2": 4,
+  "test_hyb_log_chain.qis2": 7,
+  "test_if_else_branch.qis2": 2,
+  "test_loop_unroll.qis2": 4,
+  "test_matmul.qis2": 3,
+  "test_moe_routing.qis2": 4,
+  "test_pipe_chain.qis2": 5,
+  "test_quantum_pipeline.qis2": 4,
+  "test_sample.qis2": 3,
+  "test_sec_hyb_mix.qis2": 11,
+  "test_sec_hybrid_core.qis2": 13,
+  "test_sec_ops_chain.qis2": 7,
+  "test_swizzle.qis2": 7,
+  "test_vec_types.qis2": 5
+ },
+ "gen_exact_acc": 1.0,
+ "semantic_eq_rate": 1.0,
+ "loader_ok_rate": 1.0,
+ "n_try": 78,
+ "rows": [
+  {
+   "prog": "demo.qis2",
+   "idx": 0,
+   "tgt": "0xf19dd000",
+   "gen": "0xf19dd000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo.qis2",
+   "idx": 1,
+   "tgt": "0xf1628000",
+   "gen": "0xf1628000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo.qis2",
+   "idx": 2,
+   "tgt": "0xf1000000",
+   "gen": "0xf1000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo.qis2",
+   "idx": 3,
+   "tgt": "0x10000000",
+   "gen": "0x10000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo_qslc.qis2",
+   "idx": 0,
+   "tgt": "0xf19dd000",
+   "gen": "0xf19dd000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo_qslc.qis2",
+   "idx": 1,
+   "tgt": "0xf1628000",
+   "gen": "0xf1628000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo_qslc.qis2",
+   "idx": 2,
+   "tgt": "0xf1000000",
+   "gen": "0xf1000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "demo_qslc.qis2",
+   "idx": 3,
+   "tgt": "0x10000000",
+   "gen": "0x10000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_builtins.qis2",
+   "idx": 0,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_builtins.qis2",
+   "idx": 1,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_builtins.qis2",
+   "idx": 2,
+   "tgt": "0xf1012000",
+   "gen": "0xf1012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_builtins.qis2",
+   "idx": 3,
+   "tgt": "0xf1034004",
+   "gen": "0xf1034004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_discard.qis2",
+   "idx": 0,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_discard.qis2",
+   "idx": 1,
+   "tgt": "0xf1012000",
+   "gen": "0xf1012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_discard.qis2",
+   "idx": 2,
+   "tgt": "0xf1000000",
+   "gen": "0xf1000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_fs.qis2",
+   "idx": 0,
+   "tgt": "0xf1012000",
+   "gen": "0xf1012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_fs.qis2",
+   "idx": 1,
+   "tgt": "0xf1213000",
+   "gen": "0xf1213000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_fs.qis2",
+   "idx": 2,
+   "tgt": "0xf1102005",
+   "gen": "0xf1102005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_full_stack.qis2",
+   "idx": 0,
+   "tgt": "0x10002",
+   "gen": "0x10002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_full_stack.qis2",
+   "idx": 1,
+   "tgt": "0x10010004",
+   "gen": "0x10010004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_full_stack.qis2",
+   "idx": 2,
+   "tgt": "0x14010008",
+   "gen": "0x14010008",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_full_stack.qis2",
+   "idx": 3,
+   "tgt": "0x18010002",
+   "gen": "0x18010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_graphics_pipeline.qis2",
+   "idx": 0,
+   "tgt": "0xf1012003",
+   "gen": "0xf1012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_graphics_pipeline.qis2",
+   "idx": 1,
+   "tgt": "0xf1012003",
+   "gen": "0xf1012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_graphics_pipeline.qis2",
+   "idx": 2,
+   "tgt": "0x14010004",
+   "gen": "0x14010004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_graphics_pipeline.qis2",
+   "idx": 3,
+   "tgt": "0x10020008",
+   "gen": "0x10020008",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hello_wave.qis2",
+   "idx": 0,
+   "tgt": "0x10000004",
+   "gen": "0x10000004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hello_wave.qis2",
+   "idx": 1,
+   "tgt": "0x14000008",
+   "gen": "0x14000008",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hello_wave.qis2",
+   "idx": 2,
+   "tgt": "0x18000002",
+   "gen": "0x18000002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hello_wave.qis2",
+   "idx": 3,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hyb_log_chain.qis2",
+   "idx": 0,
+   "tgt": "0x92010002",
+   "gen": "0x92010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hyb_log_chain.qis2",
+   "idx": 1,
+   "tgt": "0x92020002",
+   "gen": "0x92020002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hyb_log_chain.qis2",
+   "idx": 2,
+   "tgt": "0x99023003",
+   "gen": "0x99023003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_hyb_log_chain.qis2",
+   "idx": 3,
+   "tgt": "0x9d021003",
+   "gen": "0x9d021003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_if_else_branch.qis2",
+   "idx": 0,
+   "tgt": "0x10000005",
+   "gen": "0x10000005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_if_else_branch.qis2",
+   "idx": 1,
+   "tgt": "0x18000002",
+   "gen": "0x18000002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_loop_unroll.qis2",
+   "idx": 0,
+   "tgt": "0x10000003",
+   "gen": "0x10000003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_loop_unroll.qis2",
+   "idx": 1,
+   "tgt": "0x18000001",
+   "gen": "0x18000001",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_loop_unroll.qis2",
+   "idx": 2,
+   "tgt": "0x94012000",
+   "gen": "0x94012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_loop_unroll.qis2",
+   "idx": 3,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_matmul.qis2",
+   "idx": 0,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_matmul.qis2",
+   "idx": 1,
+   "tgt": "0x98012000",
+   "gen": "0x98012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_matmul.qis2",
+   "idx": 2,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_moe_routing.qis2",
+   "idx": 0,
+   "tgt": "0x20010008",
+   "gen": "0x20010008",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_moe_routing.qis2",
+   "idx": 1,
+   "tgt": "0x24010002",
+   "gen": "0x24010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_moe_routing.qis2",
+   "idx": 2,
+   "tgt": "0x28012003",
+   "gen": "0x28012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_moe_routing.qis2",
+   "idx": 3,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_pipe_chain.qis2",
+   "idx": 0,
+   "tgt": "0x10000004",
+   "gen": "0x10000004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_pipe_chain.qis2",
+   "idx": 1,
+   "tgt": "0x14010008",
+   "gen": "0x14010008",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_pipe_chain.qis2",
+   "idx": 2,
+   "tgt": "0x18100002",
+   "gen": "0x18100002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_pipe_chain.qis2",
+   "idx": 3,
+   "tgt": "0x1c010002",
+   "gen": "0x1c010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_quantum_pipeline.qis2",
+   "idx": 0,
+   "tgt": "0x10002",
+   "gen": "0x10002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_quantum_pipeline.qis2",
+   "idx": 1,
+   "tgt": "0x4010002",
+   "gen": "0x4010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_quantum_pipeline.qis2",
+   "idx": 2,
+   "tgt": "0x8010002",
+   "gen": "0x8010002",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_quantum_pipeline.qis2",
+   "idx": 3,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sample.qis2",
+   "idx": 0,
+   "tgt": "0xf1012003",
+   "gen": "0xf1012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sample.qis2",
+   "idx": 1,
+   "tgt": "0xf1012004",
+   "gen": "0xf1012004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sample.qis2",
+   "idx": 2,
+   "tgt": "0xf0000000",
+   "gen": "0xf0000000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hyb_mix.qis2",
+   "idx": 0,
+   "tgt": "0xa0012003",
+   "gen": "0xa0012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hyb_mix.qis2",
+   "idx": 1,
+   "tgt": "0x95034003",
+   "gen": "0x95034003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hyb_mix.qis2",
+   "idx": 2,
+   "tgt": "0x99032003",
+   "gen": "0x99032003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hyb_mix.qis2",
+   "idx": 3,
+   "tgt": "0xa4051003",
+   "gen": "0xa4051003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hybrid_core.qis2",
+   "idx": 0,
+   "tgt": "0xa0012003",
+   "gen": "0xa0012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hybrid_core.qis2",
+   "idx": 1,
+   "tgt": "0xa4012003",
+   "gen": "0xa4012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hybrid_core.qis2",
+   "idx": 2,
+   "tgt": "0xa8012003",
+   "gen": "0xa8012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_hybrid_core.qis2",
+   "idx": 3,
+   "tgt": "0xb0012003",
+   "gen": "0xb0012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_ops_chain.qis2",
+   "idx": 0,
+   "tgt": "0xa0012003",
+   "gen": "0xa0012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_ops_chain.qis2",
+   "idx": 1,
+   "tgt": "0xa4012003",
+   "gen": "0xa4012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_ops_chain.qis2",
+   "idx": 2,
+   "tgt": "0xa8012003",
+   "gen": "0xa8012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_sec_ops_chain.qis2",
+   "idx": 3,
+   "tgt": "0xb0023003",
+   "gen": "0xb0023003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_swizzle.qis2",
+   "idx": 0,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_swizzle.qis2",
+   "idx": 1,
+   "tgt": "0xf1012000",
+   "gen": "0xf1012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_swizzle.qis2",
+   "idx": 2,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_swizzle.qis2",
+   "idx": 3,
+   "tgt": "0xf1012000",
+   "gen": "0xf1012000",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_vec_types.qis2",
+   "idx": 0,
+   "tgt": "0xf1012003",
+   "gen": "0xf1012003",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_vec_types.qis2",
+   "idx": 1,
+   "tgt": "0xf1012004",
+   "gen": "0xf1012004",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_vec_types.qis2",
+   "idx": 2,
+   "tgt": "0xf1012005",
+   "gen": "0xf1012005",
+   "gen_exact": true,
+   "semantic_eq": true
+  },
+  {
+   "prog": "test_vec_types.qis2",
+   "idx": 3,
+   "tgt": "0xf1000001",
+   "gen": "0xf1000001",
+   "gen_exact": true,
+   "semantic_eq": true
+  }
+ ],
+ "wall_s": 10.7
+}

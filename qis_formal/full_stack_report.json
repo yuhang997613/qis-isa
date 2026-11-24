@@ -1,0 +1,130 @@
+{
+  "summary": {
+    "all_passed": true,
+    "components": 5,
+    "failed": 0
+  },
+  "components": {
+    "e2e_qsl_to_qis2": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "passed_list": [
+        "ALU 指令数",
+        "QIS2 魔数",
+        "编码-解码后指令数",
+        "ADD 3+5=8",
+        "SUB 8-5=3 (R1-R3)",
+        "AND 8&5=0",
+        "OR 8|5=13",
+        "XOR 8^5=13",
+        "SHL 8<<5=256",
+        "SHR 8>>5=0",
+        "LD 后 R[4] = 42",
+        "BEQ 跳转后 r3=2",
+        "BNE 跳转后 r3=2",
+        "PSI",
+        "QWT(0x42) = 0x8d9d",
+        "peephole",
+        "优化后指令数 5→4 (qq+qq→mac)",
+        "MAC 累加 = 72",
+        "peephole",
+        "ST+LD 转发后 r3=42",
+        "1+2+3+4+5=15",
+        "魔数",
+        "指令数"
+      ],
+      "exit_code": 0
+    },
+    "lto_backend": {
+      "checks": 12,
+      "passed": 12,
+      "failed": 0,
+      "phases": {
+        "\u001b[94m━━━ Phase 7.1 — QISWaveLTO 跨模块优化 ━━━\u001b[0m": {
+          "ok": 4,
+          "fail": 0
+        },
+        "\u001b[94m━━━ Phase 7.2 — QISWaveThinLTO 可扩展优化 ━━━\u001b[0m": {
+          "ok": 4,
+          "fail": 0
+        },
+        "\u001b[94m━━━ Phase 7.3 — QISWaveGCSections 段裁剪 ━━━\u001b[0m": {
+          "ok": 4,
+          "fail": 0
+        },
+        "\u001b[94m━━━ Phase 7.4 — QISWaveJIT 运行时编译 ━━━\u001b[0m": {
+          "ok": 4,
+          "fail": 0
+        },
+        "\u001b[94m━━━ Phase 7.5 — 测试与 C API ━━━\u001b[0m": {
+          "ok": 6,
+          "fail": 0
+        },
+        "\u001b[94m━━━ Phase 7.6 — 设计文档 ━━━\u001b[0m": {
+          "ok": 1,
+          "fail": 0
+        }
+      },
+      "exit_code": 0
+    },
+    "reference_properties": {
+      "passed": 33,
+      "total": 33,
+      "tests": [
+        "QWT preserves PSI",
+        "QWT increments PC",
+        "QWT bounded to u32",
+        "WCONV advances PC",
+        "WNORM magnitude decreases",
+        "WNORM no div-by-zero",
+        "BARRIER terminates",
+        "PC monotonic",
+        "QFT(0) = 0",
+        "QENT(x, x) = 0",
+        "MAC accumulator correct",
+        "MRT route in [0, 8)",
+        "WPOOL preserves PC",
+        "QWT^2 algebraic identity",
+        "QWT step1 = Gray encode",
+        "QWT(0) = 0",
+        "NOP is identity",
+        "HLT freezes PC",
+        "NOP idempotent (PC monoid)",
+        "WNORM idempotent on unit vec",
+        "Gray encode involutive",
+        "QENT commutative",
+        "QENT involutive (XOR self-inverse)",
+        "MAC accumulator grows monotonically",
+        "BARRIER counter strictly increasing",
+        "WPOOL max extraction",
+        "MRT route uniform distribution",
+        "Each simple inst advances PC by 1",
+        "Instruction does not touch unused regs",
+        "QTM entropy tunneling deterministic",
+        "QFT seed-invariant (deterministic)",
+        "WCONV seed-invariant (deterministic)",
+        "WPOOL preserves non-PSI state"
+      ],
+      "exit_code": 0
+    },
+    "coq_structure": {
+      "requires": 4,
+      "definitions": 25,
+      "inductives": 2,
+      "theorems": 60,
+      "qed": 60,
+      "errors": 0,
+      "warnings": 0,
+      "coq_compile": "success",
+      "exit_code": 0
+    },
+    "coq_cross_verify": {
+      "properties_passed": 53,
+      "properties_total": 53,
+      "proof_tactics": 59,
+      "proof_tactics_total": 59,
+      "exit_code": 0
+    }
+  }
+}

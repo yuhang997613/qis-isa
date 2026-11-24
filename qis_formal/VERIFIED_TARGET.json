@@ -1,0 +1,122 @@
+{
+  "rocq_version": [
+    "The Rocq Prover, version 9.0.1"
+  ],
+  "target_files": [
+    {
+      "file": "QIS_Formal_Core.v",
+      "compiles": true,
+      "theorems_lemmas": 60,
+      "qed_closures": 60,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "5ffe85bf26fc641c"
+    },
+    {
+      "file": "QIS_Full_ISA_Coq.v",
+      "compiles": true,
+      "theorems_lemmas": 112,
+      "qed_closures": 112,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "130194794123f0cc"
+    },
+    {
+      "file": "QIS_Extension_Instructions_Coq.v",
+      "compiles": true,
+      "theorems_lemmas": 72,
+      "qed_closures": 26,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "c9ea2b0cb19f216c"
+    },
+    {
+      "file": "QIS_5Domain_Invariance.v",
+      "compiles": true,
+      "theorems_lemmas": 40,
+      "qed_closures": 38,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "3437425c41f3301e"
+    },
+    {
+      "file": "QIS_Hybrid_Coq.v",
+      "compiles": true,
+      "theorems_lemmas": 22,
+      "qed_closures": 21,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "cc1f1162968aefce"
+    },
+    {
+      "file": "QIS_Energy_Budget.v",
+      "compiles": true,
+      "theorems_lemmas": 6,
+      "qed_closures": 1,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "b6ee62168e7ea72a"
+    },
+    {
+      "file": "QIS_Contract_Predicates.v",
+      "compiles": true,
+      "theorems_lemmas": 6,
+      "qed_closures": 1,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "d8847e60af3347e6"
+    },
+    {
+      "file": "QIS_Qext_Semantics.v",
+      "compiles": true,
+      "theorems_lemmas": 14,
+      "qed_closures": 0,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "8d4268a876f25a2c"
+    },
+    {
+      "file": "PEMQT_Domain_Folding_Coq.v",
+      "compiles": true,
+      "theorems_lemmas": 12,
+      "qed_closures": 12,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "d7e4bf111704f69b"
+    },
+    {
+      "file": "QSL_Failure_Contract.v",
+      "compiles": true,
+      "theorems_lemmas": 6,
+      "qed_closures": 5,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "8ff0dd1f9437cb85"
+    },
+    {
+      "file": "QSL_Lowering_Refinement.v",
+      "compiles": true,
+      "theorems_lemmas": 23,
+      "qed_closures": 17,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "8fde01695043d843"
+    },
+    {
+      "file": "spec\\QIS_Formal_text_spec.v",
+      "compiles": true,
+      "theorems_lemmas": 44,
+      "qed_closures": 18,
+      "admit_sites": 0,
+      "axioms": 0,
+      "sha256_16": "8181120e46d92df7"
+    }
+  ],
+  "files_compiling": 12,
+  "files_total": 12,
+  "theorems_lemmas_total": 417,
+  "admit_sites_total": 0,
+  "axioms_total": 0,
+  "note": "comment text is stripped before counting; earlier naive counter reported 2 phantom admits from the phrase '0 admitted' in documentation comments",
+  "claim": "verified target = the 12 files above; every number machine-checked by this script"
+}

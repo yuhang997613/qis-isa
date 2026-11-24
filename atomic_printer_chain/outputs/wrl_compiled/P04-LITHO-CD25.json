@@ -1,0 +1,82 @@
+{
+  "job": "P04-LITHO-CD25",
+  "source": "p04_litho.wrl",
+  "wafer": "300mm",
+  "chamber": "CH-L",
+  "steps": [
+    {
+      "index": 1,
+      "name": "EXPOSE",
+      "params": {
+        "dose": "32.0mJ/cm2",
+        "focus": "0.1um"
+      }
+    },
+    {
+      "index": 2,
+      "name": "PEB",
+      "params": {
+        "temperature": "110.0°C"
+      }
+    },
+    {
+      "index": 3,
+      "name": "DEVELOP",
+      "params": {
+        "chemistry": "TMAH-2.38"
+      }
+    }
+  ],
+  "accept": [
+    {
+      "metric": "cd",
+      "op": ">=",
+      "value": "23.75nm"
+    },
+    {
+      "metric": "cd",
+      "op": "<=",
+      "value": "26.25nm"
+    },
+    {
+      "metric": "overlay",
+      "op": "<=",
+      "value": "6.0nm"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "preview": {
+    "trials": 300,
+    "pass_rate": 0.99,
+    "metrics": {
+      "cd": {
+        "mean": 25.0303,
+        "sigma3": 1.4862,
+        "pass_rate": 0.99
+      },
+      "overlay": {
+        "mean": 4.5137,
+        "sigma3": 1.8252,
+        "pass_rate": 1.0
+      }
+    },
+    "state": {
+      "cd_nm": 26.2136,
+      "thickness_nm": 0.0,
+      "tmr_pct": 100.0,
+      "coverage_pct": 99.5,
+      "remaining_nm": 0.0,
+      "overlay_nm": 4.593,
+      "sidewall_damage_nm": 0.0,
+      "cd_3s_nm": 0.98,
+      "tmr_retain": 100.0,
+      "cd_3s": 3.7385
+    },
+    "note": ""
+  },
+  "_verdict": "✅ 通过"
+}

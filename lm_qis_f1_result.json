@@ -1,0 +1,14 @@
+{
+ "check": "lm_qis_f1_eval",
+ "date": "2026-09-06",
+ "device": "cuda",
+ "classify_acc_real_families": 0.9185,
+ "classify_n": 135,
+ "decode_acc_real_words": 1.0,
+ "decode_n": 55,
+ "encode_field_acc": 0.995,
+ "encode_exact_str_acc": 0.995,
+ "encode_loader_closure_acc": 0.975,
+ "encode_n": 200,
+ "wall_s": 42.5
+}

@@ -1,0 +1,69 @@
+{
+  "job": "C05-ALE-BARRIER-FINISH",
+  "source": "c05_ale_finish.wrl",
+  "wafer": "300mm",
+  "chamber": "CH-Q",
+  "steps": [
+    {
+      "index": 1,
+      "name": "ALE_FINISH",
+      "params": {
+        "cycles": "4.0",
+        "mod": "BCl3",
+        "remove": "Ar-lowE"
+      }
+    }
+  ],
+  "accept": [
+    {
+      "metric": "remaining",
+      "op": ">=",
+      "value": "0.45nm"
+    },
+    {
+      "metric": "remaining",
+      "op": "<=",
+      "value": "0.55nm"
+    },
+    {
+      "metric": "sidewall_damage",
+      "op": "<",
+      "value": "1.0nm"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "preview": {
+    "trials": 300,
+    "pass_rate": 1.0,
+    "metrics": {
+      "remaining": {
+        "mean": 0.5,
+        "sigma3": 0.0,
+        "pass_rate": 1.0
+      },
+      "sidewall_damage": {
+        "mean": 0.05,
+        "sigma3": 0.0,
+        "pass_rate": 1.0
+      }
+    },
+    "state": {
+      "cd_nm": 70.0,
+      "thickness_nm": 0.0,
+      "tmr_pct": 100.0,
+      "coverage_pct": 99.5,
+      "remaining_nm": 0.5,
+      "overlay_nm": 4.5,
+      "sidewall_damage_nm": 0.05,
+      "cd_3s_nm": 0.245,
+      "tmr_retain": 99.85,
+      "cd_3s": 0.35
+    },
+    "note": ""
+  },
+  "_verdict": "✅ 通过"
+}

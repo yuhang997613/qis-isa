@@ -1,0 +1,102 @@
+{
+  "generated_by": "atomic_printer_chain/scripts/apqi_eda_integration.py",
+  "integration_points": [
+    {
+      "stage": "G0",
+      "name": "ISA v3.3 INJ/CFG 10 条入 SSOT",
+      "status": "⚠️",
+      "note": "草案，A19/A24 口径待审批"
+    },
+    {
+      "stage": "G1",
+      "name": "apqi_unit.v 挂入 pcu_domain_wrapper",
+      "status": "⚠️",
+      "note": "设计态（14 章 §6）"
+    },
+    {
+      "stage": "G2",
+      "name": "依赖闭包自动纳入 apqi_unit.v",
+      "status": "✅",
+      "note": "weda_flow 闭包机制已验证"
+    },
+    {
+      "stage": "G3",
+      "name": "综合预算 +1,500 cells",
+      "status": "⚠️",
+      "note": "估算，需实测"
+    },
+    {
+      "stage": "G4",
+      "name": "扫描链 707→850；ATPG 注入端口测试",
+      "status": "⚠️",
+      "note": "估算 +143 DFF"
+    },
+    {
+      "stage": "G5",
+      "name": "INJ/CFG 解码等价性",
+      "status": "✅",
+      "note": "apqi_spec 10/10 对拍为前置证据"
+    },
+    {
+      "stage": "G6",
+      "name": "注入指令测试向量",
+      "status": "⚠️",
+      "note": "INJQ 保真度/QIP 响应待写"
+    },
+    {
+      "stage": "G7",
+      "name": "注入网络布线（3D NoC 挂载）",
+      "status": "⚠️",
+      "note": "设计态"
+    },
+    {
+      "stage": "G8",
+      "name": "PTBA 编程电源域 IR 预算",
+      "status": "⚠️",
+      "note": "STT 电流路径"
+    },
+    {
+      "stage": "G9",
+      "name": "PTBA 器件规则入自研 DRC",
+      "status": "⚠️",
+      "note": "待实现"
+    },
+    {
+      "stage": "G10",
+      "name": "GDS 26→27 层（+PTBA 结构层）",
+      "status": "⚠️",
+      "note": "估算"
+    },
+    {
+      "stage": "G11",
+      "name": "PTBA 掩模数据 → WAP-1 CH-M/CH-Q",
+      "status": "⚠️",
+      "note": "I-1 接口，待 WAP-1"
+    },
+    {
+      "stage": "G12",
+      "name": "config_image.bin 纳入流片包",
+      "status": "✅",
+      "note": "apqi_spec 已生成 262,192 B"
+    },
+    {
+      "stage": "G13",
+      "name": "APQI_DBG 并入链 C（追踪/断点）",
+      "status": "✅",
+      "note": "15 章 TAP 复用设计"
+    },
+    {
+      "stage": "G14",
+      "name": "配置镜像双库激活/回滚",
+      "status": "✅",
+      "note": "apqi_spec 仿真通过"
+    }
+  ],
+  "budget": {
+    "cells": 7995,
+    "scan": 850,
+    "area_share": 0.0454,
+    "layers": 27,
+    "domains": 8
+  }
+}

@@ -1,0 +1,246 @@
+{
+ "layer": "weave_summer_os",
+ "date": "2026-09-07",
+ "title": "neuro cross-stack: local NN inference engaged in every subsystem",
+ "subsystems": {
+  "bios": {
+   "status": "PASS",
+   "nn_selftest": {
+    "microcode_decode": {
+     "ok": true,
+     "fields": "op=0x14 rd=3 rs1=2 rs2=5 imm=0x008",
+     "word": "0x14325008"
+    },
+    "policy_mult": {
+     "ok": true,
+     "mult": [
+      1.6825,
+      1.4122,
+      1.8133,
+      2.0878,
+      1.7551,
+      1.6213
+     ],
+     "domains": [
+      "E",
+      "T",
+      "M",
+      "P",
+      "Th",
+      "Q"
+     ],
+     "weights": "wave_policy_full.npz"
+    },
+    "llm": true
+   },
+   "summary": "[BIOS/PASS] PCU 256/256 | eMRAM 64MB OK | NoC 32 links | QTM 256 qubits | 2311.2ms | NN microcode=OK policy=OK llm=on",
+   "dt_s": 2.31
+  },
+  "scheduler": {
+   "neuro_mult": [
+    1.6825,
+    1.4122,
+    1.8133,
+    2.0878,
+    1.7551,
+    1.8641
+   ],
+   "neural_default_mult": [
+    1.6825,
+    1.4122,
+    1.8133,
+    2.0878,
+    1.7551,
+    1.8641
+   ],
+   "stats": {
+    "total": 256,
+    "free": 248,
+    "allocated": 8,
+    "policies": {
+     "WAVE_MOE": 1,
+     "ROUND_ROBIN": 0,
+     "PRIORITY": 0,
+     "ENTROPY_AWARE": 0,
+     "NEURO_WAVE": 1
+    },
+    "decisions": 2
+   }
+  },
+  "driver": {
+   "watt_wop": {
+    "ok": true,
+    "op": "0x14",
+    "family": "WOP",
+    "nn_family": "WOP",
+    "nn_hits": 3
+   },
+   "hmac_sec": {
+    "ok": true,
+    "op": "0xa0",
+    "family": "SEC",
+    "nn_family": "SEC",
+    "nn_hits": 3
+   },
+   "unknown": {
+    "ok": false,
+    "op": "0x2d",
+    "note": "unknown op: not in real ISA table (45 ops/12 fams)"
+   }
+  },
+  "loader": {
+   "files": 20,
+   "checked": 115,
+   "mismatches": 0,
+   "degraded_any": false,
+   "per_file": {
+    "qslc\\test_builtins.qis2": {
+     "checked": 12,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_discard.qis2": {
+     "checked": 3,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_fs.qis2": {
+     "checked": 3,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_full_stack.qis2": {
+     "checked": 8,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_graphics_pipeline.qis2": {
+     "checked": 10,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_hello_wave.qis2": {
+     "checked": 4,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_hyb_log_chain.qis2": {
+     "checked": 7,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_if_else_branch.qis2": {
+     "checked": 2,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_loop_unroll.qis2": {
+     "checked": 4,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_matmul.qis2": {
+     "checked": 3,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_moe_routing.qis2": {
+     "checked": 4,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_pipe_chain.qis2": {
+     "checked": 5,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_quantum_pipeline.qis2": {
+     "checked": 4,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_sample.qis2": {
+     "checked": 3,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_sec_hyb_mix.qis2": {
+     "checked": 11,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_sec_hybrid_core.qis2": {
+     "checked": 13,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_sec_ops_chain.qis2": {
+     "checked": 7,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_swizzle.qis2": {
+     "checked": 7,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_vec_types.qis2": {
+     "checked": 5,
+     "ok": true,
+     "mismatches": 0
+    },
+    "qslc\\test_vs.qis2": {
+     "checked": 0,
+     "ok": true,
+     "mismatches": 0
+    }
+   }
+  },
+  "compiler": {
+   "nn_audit_param": true,
+   "artifact_nn_audit_field": true
+  },
+  "agent": {
+   "external_llm_disabled": true,
+   "chat_ok": true,
+   "reply": "[LLM 不可用] 外部 LLM (LM Studio/Ollama) 已禁用 — 2026-09-07 全自主训练决策"
+  },
+  "runtime": {
+   "off": false,
+   "available": {
+    "microcode": true,
+    "policy": true,
+    "llm": true
+   },
+   "degraded": 0,
+   "last_error": null,
+   "calls": [
+    {
+     "name": "microcode",
+     "method": "classify",
+     "calls": 2,
+     "ok": 2,
+     "fail": 0,
+     "ms": 765.0587558746338
+    },
+    {
+     "name": "microcode",
+     "method": "decode",
+     "calls": 116,
+     "ok": 116,
+     "fail": 0,
+     "ms": 3768.749237060547
+    },
+    {
+     "name": "policy",
+     "method": "mult_for_loads",
+     "calls": 3,
+     "ok": 3,
+     "fail": 0,
+     "ms": 11.013507843017578
+    }
+   ]
+  }
+ },
+ "issues": []
+}

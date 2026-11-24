@@ -1,0 +1,91 @@
+{
+  "job": "C04-MTJ-PILLAR-70NM",
+  "source": "c04_mtj_pillar.wrl",
+  "wafer": "300mm",
+  "chamber": "CH-M",
+  "steps": [
+    {
+      "index": 1,
+      "name": "HARDMASK_ETCH",
+      "params": {
+        "chemistry": "Cl2/HBr",
+        "bias": "120.0W"
+      }
+    },
+    {
+      "index": 2,
+      "name": "IBE_MAIN",
+      "params": {
+        "energy": "300.0V",
+        "angle": "0.0deg",
+        "endpoint": "SIMS-MgO"
+      }
+    },
+    {
+      "index": 3,
+      "name": "ALE_FINISH",
+      "params": {
+        "cycles": "4.0",
+        "mod": "BCl3",
+        "remove": "Ar-lowE"
+      }
+    }
+  ],
+  "accept": [
+    {
+      "metric": "cd_3s",
+      "op": "<=",
+      "value": "±5.0%"
+    },
+    {
+      "metric": "tmr_retain",
+      "op": ">=",
+      "value": "95.0%"
+    },
+    {
+      "metric": "sidewall_damage",
+      "op": "<",
+      "value": "1.0nm"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "preview": {
+    "trials": 300,
+    "pass_rate": 1.0,
+    "metrics": {
+      "cd_3s": {
+        "mean": 2.15,
+        "sigma3": 0.0,
+        "pass_rate": 1.0
+      },
+      "tmr_retain": {
+        "mean": 99.34,
+        "sigma3": 0.0,
+        "pass_rate": 1.0
+      },
+      "sidewall_damage": {
+        "mean": 0.22,
+        "sigma3": 0.0,
+        "pass_rate": 1.0
+      }
+    },
+    "state": {
+      "cd_nm": 70.0,
+      "thickness_nm": 0.0,
+      "tmr_pct": 100.0,
+      "coverage_pct": 99.5,
+      "remaining_nm": 0.5,
+      "overlay_nm": 4.5,
+      "sidewall_damage_nm": 0.22,
+      "cd_3s_nm": 1.505,
+      "tmr_retain": 99.34,
+      "cd_3s": 2.15
+    },
+    "note": ""
+  },
+  "_verdict": "✅ 通过"
+}
