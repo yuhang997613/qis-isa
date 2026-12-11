@@ -43,7 +43,7 @@ What was done, in order:
    - `count_probe.py` — instruction counts per source.
 6. Wrote the documents, then re-ran the gate.
 
-Environment: Windows, Python 3.13.5 (`D:\soft\anaconda3`), cargo present, pandoc
+Environment: Windows, Python 3.13.5 (Conda), cargo present, pandoc
 present, make **absent**, ruff **absent**, torch present. No network, no installs.
 
 ## 2. Commands and exit codes
@@ -70,7 +70,7 @@ quoted from the actual output.
 | 15 | `python qis_spec/qis_spec_build.py --format html --output-dir %TEMP%\qis_spec_out` | **0** | `[OK] 成功 html → QIS-1_v1.0_spec.html (38.0 KB)` |
 | 16 | `cargo test --offline` in a copy of `wop-llvm` under `%TEMP%` | **0** | `test result: ok. 9 passed; 0 failed` |
 | 17 | `python -m pytest tests_qis_spec -q` | **2** | `ERROR collecting test session` — `FileNotFoundError: …WeaveSummer\.dsh_tmp` |
-| 18 | `python -m pytest <trivial test> -q` in `%TEMP%` | **2** | same shape — `FileNotFoundError: C:\Users\lenovo\pytorch` |
+| 18 | `python -m pytest <trivial test> -q` in `%TEMP%` | **2** | same shape — `FileNotFoundError: <home>\pytorch` |
 | 19 | `python -m pytest tests -q` | **2** | same collection failure as #17 |
 | 20 | `cargo check --offline` in `wop-llvm` **in place** | **101** | `current package believes it's in a workspace when it's not` (parent monorepo `Cargo.toml`) |
 | 21 | `git log --oneline -5` / `git status --porcelain` | **0** | one commit `aee927a`; clean tree |

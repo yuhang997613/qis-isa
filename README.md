@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yuhang997613/qis-isa/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/qis-isa/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> One repository, one subproject — part of a [29-repository research portfolio](https://github.com/yuhang997613?tab=repositories).
+> One repository, one subproject — part of a [open research portfolio](https://github.com/yuhang997613/research-portfolio).
 
 QIS-1 is a variable-length instruction set for a wave-field / quantum hybrid
 architecture. This repository is the **ISA definition and encoding snapshot** for
